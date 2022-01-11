@@ -1,4 +1,4 @@
-![test](/images/icon.png)
+![test](images/icon.png)
 
 Welcome to the OS-DPI wiki!
 

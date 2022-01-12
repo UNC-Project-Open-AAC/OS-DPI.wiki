@@ -11,4 +11,4 @@ Colors can be specified several ways:
     * rgb(255,0,0) is red
     * rgb(255,192,203) is pink
 
-Lot's of sites online will help you find the codes for colors.
+Many sites online will help you find the codes for colors.

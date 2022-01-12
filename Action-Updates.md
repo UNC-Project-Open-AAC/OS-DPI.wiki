@@ -8,7 +8,7 @@ The `New value` field can be:
 * An expression involving state variables and constants such as `$page + 1`.
 * A [function](Action-update-functions) call.
 
-<img src="../images/actions.png" width="600" align="right">
+<img src="images/actions.png" width="600" align="right">
 
 Consider some actions from this screenshot of the Actions tab in the `60.osdpi` example.
 

@@ -1,0 +1,1 @@
+Sets the background [color](Color) for the component.

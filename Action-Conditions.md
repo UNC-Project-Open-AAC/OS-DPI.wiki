@@ -1,6 +1,6 @@
 Conditions allow us to limit when an action can be activated. Each condition is an expression that if true or not empty will allow the rule to activate if the origin and event fields match. 
 
-<img src="../images/actions.png" align="right" width="600">
+<img src="images/actions.png" align="right" width="600">
 
 Consider this screenshot from the `60.osdpi` example. 
 

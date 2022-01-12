@@ -6,4 +6,4 @@ The `New value` field can be:
 * Another State variable to copy its value.
 * A constant such as a number or a string. Strings are surrounded by either single or double quote marks. 
 * An expression involving state variables and constants such as `$page + 1`.
-* A [function](Action update functions) call.
+* A [function](Action-update-functions) call.

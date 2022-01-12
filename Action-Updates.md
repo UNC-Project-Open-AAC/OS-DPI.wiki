@@ -1,0 +1,1 @@
+When an action is triggered it applies the updates specified here. Each update consists of a [State](State) and a New value field.

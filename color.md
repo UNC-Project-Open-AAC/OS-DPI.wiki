@@ -1,4 +1,4 @@
-Use this control to set the color you want for the background.
+Use this control to set the color you want.
 
 Colors can be specified several ways:
 

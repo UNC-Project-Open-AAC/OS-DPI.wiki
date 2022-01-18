@@ -22,7 +22,7 @@ Consider this screenshot from the `60.osdpi` example.
 
 When an action is triggered it applies the updates specified here. Each update consists of a [State](State) and a `New value` field. 
 
-In the State field you'll enter the name of a state variable you want to update.
+In the `State` field you'll enter the name of a state variable you want to update. The editor will offer a list of variables that it knows about; you can select choices from this list using the arrow keys, Enter will finish typing the highlighted entry.
 
 The `New value` field can be:
 * Another State variable to copy its value.

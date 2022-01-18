@@ -1,4 +1,4 @@
-The Grid component can be used to display items in a rectangular format.  The placement of items in the grid is determined by the [Item placement](#Item-placement) property. Items to be displayed are selected from the [content](Content) based on the [Tags](#Tags) and [Match](#Match) properties. 
+The Grid component can be used to display items in a rectangular format.  The placement of items in the grid is determined by the [Item placement](#Item-placement) property. Items to be displayed are selected from the [content](Content) based on the [Tags](#tags) and [Match](#match) properties. 
 
 ## Item placement
 
@@ -6,7 +6,7 @@ The item placement property allows you to specify where items are placed in the 
 
 - `fill`: simply places items left to right, top to bottom. 
 - `use row and column from content` looks at [fields](Content#fields) named `row`, `column`, and optionally `page` to place the items.
-In this mode, items without valid `row` and `column` values are skipped. If multiple items specify the same `row` and `column` the first one (after selection by the [tags](#Tags)) wins.
+In this mode, items without valid `row` and `column` values are skipped. If multiple items specify the same `row` and `column` the first one (after selection by the tags) wins.
 
 ## Tags
 

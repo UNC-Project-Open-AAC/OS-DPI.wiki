@@ -12,3 +12,7 @@ Colors can be specified several ways:
     * rgb(255,192,203) is pink
 
 Many sites online will help you find the codes for colors.
+
+##Background color
+
+Sets the background color for the component. The default is white.

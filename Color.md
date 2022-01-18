@@ -13,6 +13,6 @@ Colors can be specified several ways:
 
 Many sites online will help you find the codes for colors.
 
-##Background color
+## Background color
 
 Sets the background color for the component. The default is white.

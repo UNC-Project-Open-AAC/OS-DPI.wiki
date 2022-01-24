@@ -11,4 +11,4 @@
 
 ##### 📚 Table of Contents:
 
-<<GlobalTOC()>>
+<<GlobalTOC(All pages)>>

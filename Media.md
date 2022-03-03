@@ -14,7 +14,7 @@ To enable the playback of audio files, one must first upload the desired audio c
 
 Switch over to the "Layout" tab, select the "Page" item, select the dropdown labeled "Add," and select the item on the dropdown menu labeled "audio." A new entry should appear in the tree, labeled "Audio."
 
-![layout_tab_page_annotated](https://user-images.githubusercontent.com/54729858/156489306-0c8f14a6-81df-44f9-b44a-82e51d20dfea.png)
+![layout_tab_page_annotated](https://user-images.githubusercontent.com/54729858/156489306-0c8f14a6-81df-44f9-b44a-82e51d20dfea.png | width=50 | height=50)
 
 #### Modify your Content spreadsheet and Actions to enable playback
 

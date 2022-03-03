@@ -8,7 +8,7 @@
 
 To enable the playback of audio files, one must first upload the desired audio clips to be implemented in the "Content" tab of the editor. Currently, only ".mp3" and ".wav" formats are supported.
 
-<img src="https://user-images.githubusercontent.com/54729858/156485360-37375f97-7df3-4427-a7a8-4a72f8160c03.png" width=50% height=50%>
+<img style="margin-left:auto;margin-right:auto" src="https://user-images.githubusercontent.com/54729858/156485360-37375f97-7df3-4427-a7a8-4a72f8160c03.png" width=50% height=50%>
 
 #### Add an "Audio" component
 

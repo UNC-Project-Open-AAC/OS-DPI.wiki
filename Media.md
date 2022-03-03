@@ -24,7 +24,7 @@ Now you need to modify your Content spreadsheet and Actions to enable playback f
 
 Let's start with the rules:
 
-![audio_actions](https://user-images.githubusercontent.com/54729858/156489907-48af85bb-5b1c-4b73-8a51-f60cd19332a2.png)
+<img src="https://user-images.githubusercontent.com/54729858/156489907-48af85bb-5b1c-4b73-8a51-f60cd19332a2.png" width=50% height=50%></img>
 
 We can add the ability for the audio playback to occur by adding a new Action that sets the `$Audio` variable. In the above example, we change the `$Audio` variable only when, in the Content spreadsheet, a given entry has an associated `#audio` field. `$Audio` is merely the default name for the state variable associated with the audio player, and can be changed at any time in the layout tab. Additionally, any field can be used--I just happened to choose `#audio` as the field to compare it to.
 
@@ -34,7 +34,7 @@ It's important to note that, in the example that is being shown so far, the audi
 
 Now, with the rule set, we need to make it explicit which audio clip plays when the associated Action goes off. With the rule set above, the following is an example that causes the file named "look.mp3" that I uploaded earlier to play whenever the button labeled "Play Audio" is pressed:
 
-![audio_content](https://user-images.githubusercontent.com/54729858/156490579-9d3aa253-9bf0-42f7-b657-20f9065680a9.png)
+<img src="https://user-images.githubusercontent.com/54729858/156490579-9d3aa253-9bf0-42f7-b657-20f9065680a9.png" width=50% height=50%></img>
 
 Essentially, what we did was create a column in my spreadsheet labeled "audio" which aligns with the field name we used when creating the Action in the previous subsection. Again, using the field name "audio" is not required--you can use any field name you want. Then, we set the name of the filename that I uploaded to the database in the first step ("look.mp3") on the same row as the button I wanted to audio clip associated with. This should allow playback now.
 

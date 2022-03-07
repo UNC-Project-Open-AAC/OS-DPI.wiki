@@ -4,7 +4,6 @@ Project Open is aimed at improving in-person expressive communication for indivi
 
 The Research Track will produce a (a) catalog of the problems individuals with CCN and a range of etiologies experience using AAC-T to replace or support speech and other modes of communication; and (b) the strategies individuals with CCN and their communication partners employ to address problems and support successful in-person interactions. The catalog of problems and strategies will be shared within the Project Open Design Community to help fill the research-to-practice gap.
 
-
 The Development Track will produce an [Open-Source Design and Programmer Interface (OS-DPI)](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/About-Project-Open#open-source-design-and-programmer-interface-os-dpi)).
 
 ## Commitment to Accessibility

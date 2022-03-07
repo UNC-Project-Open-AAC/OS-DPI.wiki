@@ -1,4 +1,4 @@
-[Project Open](https://project-openaac.com/) is a joint effort between researchers at the University of North Carolina at Chapel Hill and the University at Buffalo. Funding is provided by a grant from the National Institute on Disability, Independent Living, and Rehabilitation Research. 
+**Project Open** is a joint effort between researchers at the University of North Carolina at Chapel Hill and the University at Buffalo. Funding is provided by a grant from the National Institute on Disability, Independent Living, and Rehabilitation Research. 
 
 Project Open is aimed at improving in-person expressive communication for individuals who use AAC technology (AAC-T) to mediate interactions. We use the term AAC-T to refer specifically to aided AAC systems that are computer technology-based, permit the storage and retrieval of messages, and produce voice output. Project Open is focused specifically on older adolescents and adults with complex communication needs (CCN). The project has integrated research and development tracks.
 

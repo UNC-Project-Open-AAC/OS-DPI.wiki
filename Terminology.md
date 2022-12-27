@@ -21,7 +21,7 @@ Running list of terms that are being used or proposed for the OS-DPI:
 
 * **state:** a variable that is shared among  controls. Their names begin with dollar sign; for example $Display is the default state for the display content.
 
-* **field:** a named column from the spreadsheet containing the content. The values from the row of the content associated with the current event are available in the conditions or updates in your actions. Field names are written with a dot (period) as the first character. For example ".icon" refers to the column named "icon". 
+* **field:** a named column from the spreadsheet containing the content. The values from the row of the content associated with the current event are available in the conditions or updates in your actions. Field names are written with a hash sign as the first character. For example "#icon" refers to the column named "icon". 
 
 * **action:** a user initiated event such as pressing a button in a named control (the origin) will trigger changes to the state (an update) if any given conditions are met.
 

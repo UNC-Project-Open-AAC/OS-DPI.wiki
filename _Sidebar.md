@@ -1,14 +1,25 @@
 ## OS-DPI Documentation
 
-##### 📚 Introduction:
+### Introduction:
 
-- [Fragment](Fragment)
-- [Tags on Civilizer](Tag)
-- [File Box](File-Box)
-- [Panels on Civilizer](Panels)
-- [Searching Fragments on Civilizer](Search)
-- [Private Home Directory for Civilizer](Private-Home-Directory)
+- [About](About-Project-Open)
+- [Grid Tutorial](Tutorial-to-Create-a-Simple-Grid-plus-Display-Bar)
+- [Terminology](Terminology)
 
-##### 📚 Table of Contents:
+### Panels
+
+- [Layout](Layout)
+- [Actions](Actions)
+- [Cues](Cues)
+- [Patterns](Patterns)
+- [Methods](Methods)
+- [Content](Content)
+
+### Components
+
+- [Color](Color)
+- [Grid](Grid)
+
+### Table of Contents:
 
 <<GlobalTOC(All pages)>>

@@ -3,6 +3,7 @@
 ### Introduction:
 
 - [About](About-Project-Open)
+- [Getting started](Getting-Started)
 - [Terminology](Terminology)
 
 ### Panels

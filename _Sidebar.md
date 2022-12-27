@@ -19,7 +19,3 @@
 
 - [Color](Color)
 - [Grid](Grid)
-
-### Table of Contents:
-
-<<GlobalTOC(All pages)>>

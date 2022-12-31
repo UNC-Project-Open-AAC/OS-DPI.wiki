@@ -1,21 +1,23 @@
 # Cue Circle
 
-Description goes here
+Define a Cue that is a progress circle that gradually closes. This is a hacky demonstration of the sort of thing that is possible with CSS.
+
+The Cues that fill depend on a [Timer](Timer) to enable them to gradually fill and then trigger an [Action](Action).
 
 ## Properties
 
 ### Name
-String
+A name to help you identify the Cue.
 
 ### Cue Type
-TypeSelect
+The types include: Cue Overlay, Cue Fill, Cue Circle and Cue CSS.
 
 ### Default
-OneOfGroup
+A checkbox that determines which of the Cues will be the default. Only one is checked at a time.
 
 ### Color
-Color
+The [Color](Color) of the circle.
 
 ### Opacity
-Float
+A number between 0 and 1 that determines how opaque the circle appears. Lower numbers are more transparent.
 

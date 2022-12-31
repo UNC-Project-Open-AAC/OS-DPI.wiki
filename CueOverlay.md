@@ -1,21 +1,21 @@
 # Cue Overlay
 
-Description goes here
+Define a Cue with a color and opacity.
 
 ## Properties
 
 ### Name
-String
+A name to help you identify the Cue.
 
 ### Cue Type
-TypeSelect
+The types include: Cue Overlay, Cue Fill, Cue Circle and Cue CSS.
 
 ### Default
-OneOfGroup
+A checkbox that determines which of the Cues will be the default. Only one is checked at a time.
 
 ### Color
-Color
+The [Color](Color) of the overlay.
 
 ### Opacity
-Float
+A number between 0 and 1 that determines how opaque the overlay appears. Lower numbers are more transparent.
 

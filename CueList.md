@@ -4,4 +4,7 @@ Description goes here
 
 ## Components you may add
 
-- [Cue](Cue)
+- [Cue Circle](CueCircle)
+- [Cue](CueCss)
+- [Cue](CueFill)
+- [Cue Overlay](CueOverlay)

@@ -10,6 +10,3 @@ Float
 ### Name
 String
 
-### Key
-UID
-

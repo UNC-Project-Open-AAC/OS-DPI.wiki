@@ -7,9 +7,6 @@ Description goes here
 ### Name
 String
 
-### Key
-UID
-
 ### Active
 Boolean
 

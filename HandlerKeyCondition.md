@@ -4,6 +4,3 @@ Description goes here
 
 ## Properties
 
-### Key
-Select
-

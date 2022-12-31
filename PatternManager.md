@@ -13,9 +13,6 @@ Select
 ### Name
 String
 
-### Key
-UID
-
 ### Active
 OneOfGroup
 

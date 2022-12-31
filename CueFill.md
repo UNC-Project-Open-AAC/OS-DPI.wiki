@@ -1,27 +1,27 @@
 # Cue
 
-Description goes here
+Define a cue that fills over time.
 
 ## Properties
 
 ### Name
-String
+A name to help you identify the Cue.
 
 ### Cue Type
-TypeSelect
+The types include: Cue Overlay, Cue Fill, Cue Circle and Cue CSS.
 
 ### Default
-OneOfGroup
+A checkbox that determines which of the Cues will be the default. Only one is checked at a time.
 
 ### Color
-Color
+The [Color](Color) of the fill.
 
 ### Opacity
-Float
+A number between 0 and 1 that determines how opaque the overlay appears. Lower numbers are more transparent.
 
 ### Direction
-Select
+One of up, down, left to right or right to left.
 
 ### Repeat
-Boolean
+A checkbox to determine if the Fill will repeat after it completes. This is a hack that should be fixed.
 

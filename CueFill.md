@@ -2,6 +2,8 @@
 
 Define a cue that fills over time.
 
+The Cues that fill depend on a [Timer](Timer) to enable them to gradually fill and then trigger an [Action](Action).
+
 ## Properties
 
 ### Name

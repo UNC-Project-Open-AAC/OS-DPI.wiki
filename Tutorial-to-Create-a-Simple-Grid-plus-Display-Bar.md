@@ -3,3 +3,5 @@ Just starting out in the OS-DPI? This tutorial includes step-by-step directions 
 [Download Content and Symbols Files](https://github.com/UNC-Project-Open-AAC/OS-DPI/files/10468339/OS-DPI_Tutorial.1.zip)
 
 [Step-by-Step Instructions](https://app.tango.us/app/workflow/OS-DPI-Tutorial--Simple-Grid-e75bc34f26974584bbf99030c6bca31f)
+
+[OS-DPI Tutorial_ Simple Grid.pdf](https://github.com/UNC-Project-Open-AAC/OS-DPI/files/10473240/OS-DPI.Tutorial_.Simple.Grid.pdf)

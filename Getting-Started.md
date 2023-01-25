@@ -3,6 +3,7 @@
 The OS-DPI leverages declarative programming in an effort to empower designers without computer science or related technical backgrounds. Declarative programming is a non-imperative style of programming that requires users to describe the intended results without requiring they list the specific commands or steps that must be performed. The OS-DPI uses declarative programming to provide expressive power for exploring novel design ideas without requiring expertise in writing in a conventional programming language. 
 
 **Menus and Features**
+
 File, Edit and Add menus are available at the top of the design window across environments. 
 
 File provides access to file management functions, such as opening designs, loading content and media, and saving usage logs. 

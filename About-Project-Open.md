@@ -8,4 +8,8 @@ The Research Track will produce a (a) catalog of the problems individuals with C
 
 The Development Track will produce an [Open-Source Design and Programmer Interface (OS-DPI).
 
+Funding is provided from the National Institute on Disability, Independent Living, and Rehabilitation Research (NIDILRR grant number 90DPCP0007). NIDILRR is a Center within the Administration for Community Living (ACL), Department of Health and Human Services (HHS).  The contents of this presentation do not necessarily represent the policy of NIDILRR, ACL, or HHS, and you should not assume endorsement by the Federal Government.
+
+
+
 

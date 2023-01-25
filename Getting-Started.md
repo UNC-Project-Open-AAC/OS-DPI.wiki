@@ -1,4 +1,4 @@
-## Prototypes and Demos
+**Prototypes and Demos**
 
 Please visit: [https://github.com/UNC-Project-Open-AAC/OS-DPI/blob/main/README.md](https://github.com/UNC-Project-Open-AAC/OS-DPI/blob/main/README.md)
 

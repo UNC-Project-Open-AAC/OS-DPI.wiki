@@ -4,14 +4,8 @@ The OS-DPI leverages declarative programming in an effort to empower designers w
 
 **Menus and Features**
 
-File, Edit and Add menus are available at the top of the design window across environments. 
+**File, Edit** and **Add** menus are available at the top of the design window across environments. **File** provides access to file management functions, such as opening designs, loading content and media, and saving usage logs. **Edit** supports access to common functions such as undo, copy, cut, and paste. **Add** provides access to all of the available design and function components across the design environments available through the tab menus. 
 
-File provides access to file management functions, such as opening designs, loading content and media, and saving usage logs. 
-
-Edit supports access to common functions such as undo, copy, cut, and paste. 
-
-Add provides access to all of the available design and function components across the design environments available through the tab menus. 
-
-All menus and features are fully accessible using keyboard commands and alternate input devices.
+All menus and features are accessible using keyboard commands. Use Option (Mac) or Alt (Windows) to show keyboard commands.
 
 New designs and changes will be persisted locally in your browser but are not saved externally until you choose to do so.

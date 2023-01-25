@@ -1,4 +1,4 @@
-##**Project Open** is a joint effort between researchers at the University of North Carolina at Chapel Hill and the University at Buffalo. 
+## Project Open is a joint effort between researchers at the University of North Carolina at Chapel Hill and the University at Buffalo. 
 
 Funding is provided by a grant from the National Institute on Disability, Independent Living, and Rehabilitation Research. 
 

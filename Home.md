@@ -4,7 +4,7 @@ This space will provide access to working models, source code, and early documen
 
 **Project Open** is a joint effort between researchers at the University of North Carolina at Chapel Hill and the University at Buffalo. Funding is provided by a grant from the National Institute on Disability, Independent Living, and Rehabilitation Research. 
 
-The Development Track will produce an [Open-Source Design and Programmer Interface (OS-DPI).
+The Development Track will produce an Open-Source Design and Programmer Interface (OS-DPI).
 
 ## Commitment to Accessibility
 

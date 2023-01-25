@@ -2,7 +2,16 @@
 
 The Actions tab allows modifying the response of the system to user inputs. A growing list of actions can be assigned to buttons through declarative programming.  An Action is an event that occurs when changes to the State match any programmed Conditions. For example, when a CLEAR button is pressed the State of the display window is changed to have the contents erased, when the Condition of button text = ‘CLEAR’ matches. 
 
+<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-5843f88b-7fff-454f-bf82-5cb3434e0c17"><h3 dir="ltr" style="line-height:1.38;margin-top:16pt;margin-bottom:4pt;"><span style="font-size:13.999999999999998pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Example Declarative Programming for Common Actions</span></h3><br /><div dir="ltr" style="margin-left:0pt;" align="left">
 
+Origin | Condition | State | New Value
+-- | -- | -- | --
+grid | #label = 'Speak' | $Speak | $Display
+space |   | $Display | add_letter('')
+keyboard |   | $prefix$Display | add_letter(#label)add_letter(#label)
+predict | $prefix | $Display$prefix | replace_last(#label + ' ')''
+
+</div></b>
 
 ## Components you may add
 

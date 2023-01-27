@@ -1,28 +1,68 @@
 
 Running list of terms that are being used or proposed for the OS-DPI: 
 
-* **Programmer interface:** the level computer scientist types work.
+Audio - customizable component within Layout. Compatible formats are: mp4, ogg, webM, WAV.
 
-* **Designer interface:** the level researchers work. You can design the layout and program responses in the DSL (domain specific language). 
+Abbreviation expansion - feature where one types in an abbreviation and the program automatically expands it.
 
-* **User interface:** the intended user.
+Action - a user-initiated event. For example, pressing a button in a named control (the origin) will trigger changes to the state (an update) if any given conditions are met. 
 
-* **Modal dialog:** a pop up window that forces users to interact with it before they can return to previous/parent application 
+Button - minimally customizable component within Layout. Can customize label, scale, and background color.
 
-* **Sequenced data:** where order matters  
+CSS - (cascading style sheets); a style sheet language used for creating a document written in a markup language such as HTML
 
-* **Abbreviation expansion:** feature where one types in an abbreviation and program automatically expands it 
+Conditions - a comparison involving states and fields that determines whether the action gets triggered
 
-* **Declarative programming:** programs describe their desired results without explicitly listing commands or steps that must be performed
+Content - tab that lists the media and spreadsheet linked and uploaded to the current design. 
 
-* **stack:** elements placed adjacent either in a row or column.
+Cues - what visual things happen when you are selecting something, e.g., a colored overlay, icon fills up, a circle appears.
 
-* **scale:** the share of space when controls share a stack. If the first control has scale=1 and the second has scale=3 then the first will get 1/4 of the space and the second will get 3/4. 
+Declarative programming - a non-imperative style of programming that requires users to describe the intended results without requiring they list the specific commands or steps that must be performed
 
-* **state:** a variable that is shared among  controls. Their names begin with dollar sign; for example $Display is the default state for the display content.
+Designer Interface - the level at which researchers work, uses declarative programming. This is where most members of OS-DPI will be working. You can design the layout and program responses in the DSL (domain specific language).
 
-* **field:** a named column from the spreadsheet containing the content. The values from the row of the content associated with the current event are available in the conditions or updates in your actions. Field names are written with a hash sign as the first character. For example "#icon" refers to the column named "icon". 
+Display - blank space that may function as a “message window” for any desirable text
 
-* **action:** a user initiated event such as pressing a button in a named control (the origin) will trigger changes to the state (an update) if any given conditions are met.
+Event - see definition of Action
 
-* **condition:** a comparison involving states and fields. For example an action may have a condition that requires the pronunciation field to be non-empty.
+Field - a named column from a spreadsheet containing content. Names begin with # (e.g., #label)
+
+Gap - blank space between components
+
+Grid- any combination of rows and columns that can be filled with text, images, etc.
+
+Layout - arrangement of varying components that the designer can manipulate to create a design. Components can be added, deleted, moved up and down (e.g., audio, buttons, grids, etc).
+
+Logger
+
+Methods - this is about mapping the low-level browser events into things that activate the rules and actions
+
+Modal dialogue -  a pop up window that forces users to interact with it before returning to previous (parent) application
+
+Origin - Located within the Action tab of OS-DPI, names the component of the Layout to be edited to perform an action.
+
+OS-DPI - acronym, Open-Source Design and Programmer Interface, a robust AAC design platform that supports simulation and testing of UI designs common across AAC software applications and exploration of novel interface configurations for research purposes.
+
+Patterns - primarily intended for switch access. How things are grouped on the screen.
+
+Predict - an action that can be utilized if the intended event is to predict text under set conditions
+
+Programmer Interface - the level at which computer scientists (coders) work
+
+Radio
+
+Sequenced data - where order matters
+
+Speech - component in layout that allows the designer to program speech into the design
+
+Stack - elements placed adjacent either in a row or column
+
+State variable - a variable that is shared among controls. Their names start with $ symbol (e.g., $Display)
+
+Tab Control- Layout component that allows the designer to create one design with multiple tabs to toggle between.
+
+User interface (UI) -  the intended user
+
+Value - state variables have a value. The value is determined in the columns of excel spreadsheets (e.g., column labeled Speak has values that differ among rows).
+
+VSD - acronym, visual scene display; an interactive image with hotspots that can be activated to produce any combination of actions (e.g., speech, text).

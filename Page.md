@@ -5,14 +5,10 @@ Description goes here
 ## Properties
 
 ### Direction
-Select
+Select Row or Column stacking for added components.
 
 ### Background
 The [color](Color) of the background in the Page.
-
-### Scale
-The size of the Page relative to the other components in the
-same [stack](Stack).
 
 ## Components you may add
 

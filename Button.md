@@ -2,9 +2,10 @@
 
 A button is a component that can be added to the Layout. A button is minimally customizable in that you may customize the button's label, scale, and background color.
 
-See below example:
+See below example in which the button color and label are customized:
 
-<img width="583" alt="Screenshot 2023-03-23 at 3 13 29 PM" src="https://user-images.githubusercontent.com/113473933/227323443-47abfc99-5aeb-4655-8790-de8e6355cb66.png">
+<img width="583" alt="Screenshot 2023-03-23 at 3 14 32 PM" src="https://user-images.githubusercontent.com/113473933/227323727-7c677ebb-d7be-43e9-b569-6469db0e9690.png">
+
 
 ## Properties
 

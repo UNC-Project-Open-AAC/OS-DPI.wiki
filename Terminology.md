@@ -1,5 +1,5 @@
 
-Running list of terms that are being used or proposed for the OS-DPI: 
+This is a running list of terms that are being used or proposed for use in the OS-DPI. 
 
 **Audio** - customizable component within Layout. Compatible formats are: mp4, ogg, webM, WAV.
 

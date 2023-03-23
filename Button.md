@@ -1,6 +1,6 @@
 # Button
 
-Description goes here
+A button is a component that can be added to the Layout. A button is minimally customizable in that you may customize the button's label, scale, and background color.
 
 ## Properties
 

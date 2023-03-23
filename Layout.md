@@ -20,10 +20,6 @@ To build a visual scene display (VSD), you will need to add [VSD](VSD) to the al
 - [Speech](Speech)
 - [Stack](Stack)
 - [Tab Control](Tab Control)
-- [Page](Page)
-- [Speech](Speech)
-- [Stack](Stack)
-- [Tab Control](Tab Control)
 - [VSD](VSD)
 
 

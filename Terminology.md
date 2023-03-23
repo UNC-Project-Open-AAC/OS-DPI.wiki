@@ -33,13 +33,13 @@ This is a running list of terms that are being used or proposed for use in the O
 
 **Layout** - arrangement of varying components that the designer can manipulate to create a design. Components can be added, deleted, moved up and down (e.g., audio, buttons, grids, etc).
 
-**Logger** (in need of definition)
+**Logger** - a component that allows tracking of any $State or #Field to log. An example might be choosing to log content output. 
 
 **Methods** - this is about mapping the low-level browser events into things that activate the rules and actions
 
 **Modal dialogue** -  a pop up window that forces users to interact with it before returning to previous (parent) application
 
-**Origin** - Located within the Action tab of OS-DPI, names the component of the Layout to be edited to perform an action.
+**Origin** - located within the Action tab of OS-DPI, names the component of the Layout to be edited to perform an action.
 
 **OS-DPI** - acronym, Open-Source Design and Programmer Interface, a robust AAC design platform that supports simulation and testing of UI designs common across AAC software applications and exploration of novel interface configurations for research purposes.
 
@@ -49,13 +49,13 @@ This is a running list of terms that are being used or proposed for use in the O
 
 **Programmer Interface** - the level at which computer scientists (coders) work
 
-**Radio** - (in need of definition)
+**Radio** - a component that may be added within a Page on the Layout tab
 
 **Sequenced data** - where order matters
 
-**Speech** - component in layout that allows the designer to program speech into the design
+**Speech** - component in Layout that allows the designer to program speech into the design
 
-**Stack** - elements placed adjacent either in a row or column
+**Stack** - elements placed adjacent either in a row or column. Found under Layout tab.
 
 **State variable** - a variable that is shared among controls. Their names start with $ symbol (e.g., $Display)
 

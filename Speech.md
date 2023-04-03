@@ -7,7 +7,7 @@ The OS-DPI allows many customizable changes to the speech output. Clicking on th
 ### State Name
 String
 
-### Voice Uri
+### Voice 
 All available voices on your own machine are listed here. Be sure that the language being used in the design matches the Voice language so that the OS-DPI interprets the text correctly into speech. Currently, the OS-DPI knows nothing of language. Ideally in the future, Natural Language Processing (NLP) components will do that. For now, characters that are input are interpreted by the text-to-speech engine are entirely determined by the Voice you choose.
 
 ### Pitch

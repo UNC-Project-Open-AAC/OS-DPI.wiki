@@ -1,6 +1,6 @@
 # Speech
 
-The OS-DPI allows many customizable changes to the speech output. Clicking on the Voice menu will display all available voices on your own machine. 
+The OS-DPI allows many customizable changes to the speech output. 
 
 ## Properties
 

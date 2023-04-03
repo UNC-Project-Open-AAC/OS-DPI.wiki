@@ -1,6 +1,6 @@
 # VSD
 
-Description goes here
+A visual scene display is a highly contextualized form of AAC. Typical components include real photographs, often depicting social interactions, and hotspots that when selected allow access to language. VSDs are typically individualized to the AAC user and can be used at any age levels or abilities.
 
 ## Properties
 

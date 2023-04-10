@@ -1,13 +1,13 @@
 # Customize
 
-Description goes here
+An opportunity to tweak the appearance of a design further. 
 
 ## Properties
 
 ### Name
 The name of the Customize component, for your information only.
 
-### Css
+### CSS
 You can write CSS code here to customize elements. For example, you might write
 ```CSS
 button[#label="want"] { background-color: red; }

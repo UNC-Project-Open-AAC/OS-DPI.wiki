@@ -1,6 +1,6 @@
 # Layout
 
-The Layout tab supports modifying the visual design. A broad range of layout options are possible, such as common row-column grids, tab-control pages and visual scene designs. 
+The Layout tab supports modifying the visual design. A broad range of layout options are possible, such as common row-column grids, tab-control pages and visual scene displays. 
 
 To build out a Layout, consider which components you would like to see visually represented. If you want a grid design, you will may need to add a [Grid](Grid), [Stack](Stack), and [Display](Display) to the already existing [Page](Page).
 

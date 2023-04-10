@@ -1,6 +1,6 @@
 # Gap
 
-Description goes here
+The Gap component creates negative space between other components. Color and scale are customizable.
 
 ## Properties
 

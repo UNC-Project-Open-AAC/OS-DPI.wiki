@@ -4,14 +4,14 @@ Cues refers to visual cues that appear when components (e.g., symbol) of the dis
 
 Existing Cue options include:
 
-* 1. Yellow overlay 
-* 2. Red overlay 
-* 3. Fill 
-* 4. Circle  
+* Yellow overlay 
+* Red overlay 
+* Fill 
+* Circle  
 
 ***
 
-## Yellow overlay - display component is overlayed with yellow 
-## Red overlay - display component is overlayed with red 
-## Fill - display component gradually fills. 
-## Circle -  a circle appears over the display component
+### Yellow overlay - display component is overlayed with yellow 
+### Red overlay - display component is overlayed with red 
+### Fill - display component gradually fills. 
+### Circle -  a circle appears over the display component

@@ -6,10 +6,10 @@ Existing Cue options include:
 
 
 ## Yellow overlay 
-### The display component (e.g., a symbol) is overlayed with yellow. 
+The display component (e.g., a symbol) is overlayed with yellow.
 ## Red overlay
-### The display component (e.g., a symbol) is overlayed with red.  
+The display component (e.g., a symbol) is overlayed with red.  
 ## Fill 
-### The display component (e.g., a symbol) gradually fills. The fill can be customized by color, direction, opacity, and option to repeat.
+The display component (e.g., a symbol) gradually fills. The fill can be customized by color, direction, opacity, and option to repeat.
 ## Circle 
-### A circle appears over the display component. The circle can be customized by color and opacity. 
+A circle appears over the display component. The circle can be customized by color and opacity. 

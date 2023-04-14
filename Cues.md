@@ -4,12 +4,11 @@ Cues refers to visual cues that appear when components (e.g., symbol) of the dis
 
 Existing Cue options include:
 
-
-## Yellow overlay 
+### Yellow overlay 
 The display component (e.g., a symbol) is overlayed with yellow.
-## Red overlay
+### Red overlay
 The display component (e.g., a symbol) is overlayed with red.  
-## Fill 
+### Fill 
 The display component (e.g., a symbol) gradually fills. The fill can be customized by color, direction, opacity, and option to repeat.
-## Circle 
+### Circle 
 A circle appears over the display component. The circle can be customized by color and opacity. 

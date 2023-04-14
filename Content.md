@@ -1,4 +1,4 @@
-Content is managed in [spreadsheets.](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Using-Excel). Content updates can be made on-the-fly as you are designing. With the content spreadsheet initially loaded, changes can be made and quickly reflected using File > Reload. 
+Content is managed in [spreadsheets.](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Using-Excel) Content updates can be made on-the-fly as you are designing. With the content spreadsheet initially loaded, changes can be made and quickly reflected using File > Reload. 
 
 <img width="782" alt="Screenshot 2023-04-14 at 11 49 56 AM" src="https://user-images.githubusercontent.com/113473933/232092849-631a9a50-4c1b-48b8-91e6-caebd8dc0ab2.png">
 

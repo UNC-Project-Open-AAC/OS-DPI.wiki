@@ -1,8 +1,6 @@
 # Grid
 
-The most common arrangement in AAC, the Grid component will organize data into rows and columns. In order for the Grid to know how to arrange the data, you will need to add Filters specifying which column to pull from in your spreadsheet. To add a Filter, select Add --> Filter from the top menu bar. Then, select from the dropdown menu to specify the Field (denoted with a # and then column name).  
-
-<img width="608" alt="Screenshot 2023-04-25 at 8 31 45 PM" src="https://user-images.githubusercontent.com/113473933/234436622-9b606597-59b1-4bb8-8e86-2d64b3842b4a.png">
+A grid is the most common arrangement in AAC. In the OS-DPI, the Grid component organizes data into rows and columns. In order for the Grid to know how to arrange the data, you will need to add Filters specifying which column to pull from in your spreadsheet. To add a Filter, select Add --> Filter from the top menu bar. Then, select from the dropdown menu to specify the Field (denoted with a # and then column name).  
 
 ## Properties
 

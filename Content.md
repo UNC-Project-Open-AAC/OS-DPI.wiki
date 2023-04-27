@@ -1,6 +1,8 @@
 Content is managed in [spreadsheets.](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Using-Excel) Content updates can be made on-the-fly as you are designing. With the content spreadsheet initially loaded, changes can be made and quickly reflected using File > Reload. 
 
-<img width="782" alt="Screenshot 2023-04-14 at 11 49 56 AM" src="https://user-images.githubusercontent.com/113473933/232092849-631a9a50-4c1b-48b8-91e6-caebd8dc0ab2.png">
+<img width="671" alt="Screenshot 2023-04-27 at 11 01 14 AM" src="https://user-images.githubusercontent.com/113473933/234904115-9d7e3e27-059d-4df0-8131-89fe8e7c21b4.png">
+
+
 
 
 The OS-DPI references Fields (typically defined in columns across one or more sheets) and Values such as letters, words, phrases and media files (e.g., graphic symbols, photos, audio recordings). 

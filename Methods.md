@@ -2,6 +2,6 @@
 
 The Methods component determines which access method(s) will be compatible with the user interface (UI).
 
-## Three methods are pre-loaded in the OS-DPI: **2 switch,** **pointer dwell,** and **mouse**. The access method that has the "Active" box checked is the one that will be activated. 
+> Three methods are pre-loaded in the OS-DPI: **2 switch,** **pointer dwell,** and **mouse**. The access method that has the "Active" box checked is the one that will be activated. 
 
 <img width="589" alt="Screenshot 2023-04-27 at 11 08 29 AM" src="https://user-images.githubusercontent.com/113473933/234905890-a30f7ee6-c5df-4e45-b8a2-ab283da144e6.png">

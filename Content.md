@@ -5,7 +5,8 @@ Content is managed in [spreadsheets.](https://github.com/UNC-Project-Open-AAC/OS
 
 
 
+
 The OS-DPI references Fields (typically defined in columns across one or more sheets) and Values such as letters, words, phrases and media files (e.g., graphic symbols, photos, audio recordings). 
 
-The Content tab provides an overview of the fields included in the content spreadsheet and lists the media files that are loaded into the design. 
+The Content tab provides an overview of the fields included in the content of the spreadsheet and lists the media files that are loaded into the design. 
 

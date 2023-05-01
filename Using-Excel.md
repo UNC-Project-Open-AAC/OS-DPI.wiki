@@ -32,7 +32,7 @@ In this UI, the row **Field** defines the row number, the column **Field** defin
 
 The row and column **Fields** are ignored if ‘Fill Items’ box is selected in the OS-DPI Layout tab, in which case the content is loaded in the order it is listed in the spreadsheet. 
 
-The pronounce Field is used to specify a special pronunciation. In this case, the word ‘it’ is creatively spelled to attempt to represent a southern drawl. 
+The pronounce **Field** is used to specify a special pronunciation. In this case, the word ‘it’ is creatively spelled to attempt to represent a southern drawl. 
 
 <img width="614" alt="Screenshot 2023-05-01 at 2 16 33 PM" src="https://user-images.githubusercontent.com/113473933/235504601-30327921-ade9-4d9f-ac83-d6f1f78bcd8a.png">
 

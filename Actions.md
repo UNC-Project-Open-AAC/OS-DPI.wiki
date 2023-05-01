@@ -15,7 +15,7 @@ predict | $prefix | $Display$prefix | replace_last(#label + ' ')''
 
 </div></b>
 
-> Note: _The rule is the first action in the list always wins. _In the screenshot below, the Action that uses #pronounce must be listed first, otherwise the first action of speaking the label (i.e., “it”) will be triggered first. 
+> Note: The rule is the first action in the list always wins. In the screenshot below, the Action that uses #pronounce must be listed first, otherwise the first action of speaking the label (i.e., “it”) will be triggered. 
 
 <img width="548" alt="Screenshot 2023-05-01 at 2 18 19 PM" src="https://user-images.githubusercontent.com/113473933/235504904-f2b5e2b2-3f08-436d-8e65-0881ba0553dd.png">
 

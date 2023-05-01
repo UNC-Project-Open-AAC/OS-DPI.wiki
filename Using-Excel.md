@@ -15,7 +15,7 @@ The OS-DPI is designed to pull data from any spreadsheet. There are infinite way
 * Begin with a new spreadsheet.
 * Name columns according to the **Fields** that you want to represent in the UI (e.g., symbol, label, message, pronounce, etc.)
 * Organize the content  in separate sheets to prevent unwanted interactions.
- > Although using multiple sheets is a useful way to organize your date, you do not have to use this method. Multiple sheets can be combined into one. Start with a column to distinguish the sheets, maybe call it SheetName. Then add all the columns (and data) from the first sheet with that first column set its sheet name. Repeat for all the remaining sheets taking care to merge columns with the same name. 
+ > Although using multiple sheets is a useful way to organize your date, you do not have to use this method. 
 
 ## Demonstration UIs
 
@@ -36,4 +36,17 @@ The pronounce **Field** is used to specify a special pronunciation. In this case
 
 <img width="614" alt="Screenshot 2023-05-01 at 2 16 33 PM" src="https://user-images.githubusercontent.com/113473933/235504601-30327921-ade9-4d9f-ac83-d6f1f78bcd8a.png">
 
+**2. Single words with morphs**
+> The intent of this UI is to simulate a dynamic display of a core word board with various forms of the words.
 
+Content data: 3301 rows with these fields: #sheetName, #role, #row, #column, #morph, #label, #display, #symbol, #changepg, #controls, #pronounce, #case, #changecase, #punctuation, #value, #group
+
+<img width="648" alt="Screenshot 2023-05-01 at 2 28 01 PM" src="https://user-images.githubusercontent.com/113473933/235506505-97259d5d-c469-429b-abad-65ad022a3c6c.png">
+
+The content for this UI is organized across multiple sheets, including Home, kb (for keyboard), num (for numbers), predict (for prediction data), Morph (for the various forms of the words in the data). 
+
+Organizing across multiple sheets is not a requirement, but for many UIs it can be an effective approach to managing across categories of data.
+
+The role **Field** (i.e., #role) is used to define the content that should be presented on the page (e.g., #role = “hp”), rows and columns **Fields** are included to define location in the 10x6 UI grid, a label **Field** (#label) and symbol **Field** (#symbol) define what should be presented on each button in that row/column location. 
+
+<img width="709" alt="Screenshot 2023-05-01 at 2 30 02 PM" src="https://user-images.githubusercontent.com/113473933/235506840-91671b57-9472-4a8b-9ae6-87cb100aeb66.png">

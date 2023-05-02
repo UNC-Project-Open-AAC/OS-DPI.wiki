@@ -1,6 +1,6 @@
 ## OS-DPI Documentation
 
-### Introduction:
+### Introduction
 
 - [About](About-Project-Open)
 - [Getting started](Getting-Started)

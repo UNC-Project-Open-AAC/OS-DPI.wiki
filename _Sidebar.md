@@ -5,7 +5,7 @@
 - [About](About-Project-Open)
 - [Getting started](Getting-Started)
 - [Terminology](Terminology)
-- [Using Spreadsheets](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Using-Excel)
+- [Using Spreadsheets](Using-Spreadsheets)
 ### Panels
 
 - [Layout](Layout)

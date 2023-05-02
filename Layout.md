@@ -17,11 +17,11 @@ To build a visual scene display (VSD), you will need to add [VSD](VSD) to the al
 - [Gap](Gap)
 - [Grid](Grid)
 - [Logger](Logger)
-- [model dialog](Model Dialog)
+- [Modal Dialog](ModalDialog)
 - [Radio](Radio)
 - [Speech](Speech)
 - [Stack](Stack)
-- [tab control](Tab Control)
+- [Tab Control](TabControl)
 - [VSD](VSD)
 
 

@@ -1,6 +1,6 @@
 # Actions
 
-The Actions tab allows modifying the response of the system to user inputs. A growing list of actions can be assigned to buttons through declarative programming.  An Action is an event that occurs when changes to the State match any programmed Conditions. For example, when a CLEAR button is pressed the State of the display window is changed to have the contents erased, when the Condition of button text = ‘CLEAR’ matches. 
+The Actions tab allows modifying the response of the system to user inputs. A growing list of actions can be assigned to buttons through declarative programming.  An Action is an event that occurs when changes to the [State](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Terminology) match any programmed [Conditions](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Terminology). For example, when a CLEAR button is pressed the State of the display window is changed to have the contents erased, when the Condition of button text = ‘CLEAR’ matches. 
 
 <img width="771" alt="Screenshot 2023-04-14 at 11 48 33 AM" src="https://user-images.githubusercontent.com/113473933/232092555-d0ca53ac-f580-4bcf-976d-a8d1a1f9ed31.png">
 

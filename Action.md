@@ -1,0 +1,1 @@
+**Action** is a component that may be added within the Actions tab panel.  

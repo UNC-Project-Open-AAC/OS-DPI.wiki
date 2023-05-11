@@ -8,17 +8,17 @@ Description goes here
 String
 
 ### Background
-The [[color]] of the background in the TabControl.
+The [[color]] of the background in the Tab Control.
 
 ### Scale
-The size of the TabControl relative to the other components in the
+The size of the Tab Control relative to the other components in the
 same [[stack]].
 
 ### Tab Edge
 Select
 
 ### Name
-The name of the TabControl. This property is used in
+The name of the Tab Control. This property is used in
 [[actions]] to specify the [origin](Acions#Origin) of an event.
 
 ## Components you may add

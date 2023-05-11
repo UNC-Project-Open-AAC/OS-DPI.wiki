@@ -4,6 +4,8 @@ This component in Layout creates a pop up window that forces users to interact w
 
 ## Properties
 
+This box should correspond to State variable (denoted with $) in design spreadsheet.
+
 ### State Name
 
 

@@ -7,11 +7,8 @@ Description goes here
 ### Name
 String
 
-### Key
-UID
-
 ### Cue Type
-TypeSelect
+[[Cue Circle]], [[Cue Css]], [[Cue Fill]] or [[Cue Overlay]].
 
 ### Default
 OneOfGroup

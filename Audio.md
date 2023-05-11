@@ -6,5 +6,6 @@ A full list of compatible formats can be found [here](https://www.chromium.org/a
 ## Properties
 
 ### State Name
-String
+
+This box should correspond to State variable (denoted with $) in design spreadsheet. 
 

@@ -11,6 +11,8 @@ space |   | $Display | add_letter('')
 keyboard |   | $prefix$Display | add_letter(#label)add_letter(#label)
 predict | $prefix | $Display$prefix | replace_last(#label + ' ')''
 
+Origin refers to the 
+
 </div></b>
 
 > Note: The rule is the first action in the list always wins. In the screenshot below, the Action that uses #pronounce must be listed first, otherwise the first action of speaking the label (i.e., “it”) will be triggered. 

@@ -9,9 +9,12 @@ For example, in the design pictured below there are two Actions defined.
 
 2. If the Action originates in the CLEAR button, when CLEAR is selected, the display window contents will be cleared. 
 
-<img width="639" alt="Screenshot 2023-05-11 at 10 06 27 AM" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/830441e0-e025-4cc0-aba9-5c3367e661ed">
+<img width="474" alt="image" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/09f81b87-9939-454b-9bc0-1d46d7169b92">.
 
-<img width="603" alt="Screenshot 2023-05-11 at 10 08 16 AM" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/346413f2-91b4-4d87-9d07-fd619dc4ef73">
+<img width="474" alt="image" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/79da15ce-dd74-46cf-a526-9285efadb723">
+
+
+
 
 
 ## Components you may add

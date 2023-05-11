@@ -37,7 +37,7 @@ This is a running list of terms that are being used or proposed for use in the O
 
 **[[Methods]]** - this is about mapping the low-level browser events into things that activate the rules and actions. The Methods component determines which access method(s) will be compatible with the user interface (UI).
 
-**[[Modal Dialogue]]** -  a pop up window that forces users to interact with it before returning to previous (parent) application
+**[[Modal Dialog]]** -  a pop up window that forces users to interact with it before returning to previous (parent) application
 
 **Origin** - located within the Action tab, names the component of the Layout to be edited to perform an action.
 

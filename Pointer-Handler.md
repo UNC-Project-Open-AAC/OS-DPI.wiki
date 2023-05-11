@@ -15,5 +15,5 @@ Boolean
 
 ## Components you may add
 
-- [Condition](HandlerCondition)
-- [Response](HandlerResponse)
+- [[Condition]]
+- [[Response]]

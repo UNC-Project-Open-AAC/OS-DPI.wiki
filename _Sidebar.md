@@ -4,16 +4,16 @@
 
 - [About](About-Project-Open)
 - [Getting started](Getting-Started)
-- [Terminology](Terminology)
+- [[Terminology]]
 - [Using Spreadsheets](Using-Spreadsheets)
 ### Panels
 
-- [Layout](Layout)
-- [Actions](Actions)
-- [Cues](Cues)
-- [Patterns](Patterns)
-- [Methods](Methods)
-- [Content](Content)
+- [[Layout]]
+- [[Actions]]
+- [[Cues]]
+- [[Patterns]]
+- [[Methods]]
+- [[Content]]
 
 ### Tutorials
 

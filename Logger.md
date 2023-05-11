@@ -1,6 +1,6 @@
 # Logger
 
-Use the Logger component to create a timestamped log of OS-DPI States and Fields. When logging is active a small pulsing dot will appear in the upper right of the display. You may tweak the appearance of the dot using the [Customize](Customize) component.
+Use the Logger component to create a timestamped log of OS-DPI States and Fields. When logging is active a small pulsing dot will appear in the upper right of the display. You may tweak the appearance of the dot using the [[Customize]] component.
 
 You may download the log entries using the menu File -> Save logs. You may clear the logs using File -> Clear logs.
 

@@ -6,7 +6,7 @@ Description goes here
 
 ### Scale
 The size of the Radio relative to the other components in the
-same [stack](Stack).
+same [[stack]].
 
 ### Label
 String
@@ -22,5 +22,5 @@ Color
 
 ## Components you may add
 
-- [Filter](GridFilter)
-- [Option](Option)
+- [[Filter]]
+- [[Option]]

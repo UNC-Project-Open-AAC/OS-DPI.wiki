@@ -4,6 +4,12 @@ Description goes here
 
 ## Properties
 
-### Filter
-Expression
+### Field
+Field
+
+### Operator
+Select
+
+### Value
+String
 

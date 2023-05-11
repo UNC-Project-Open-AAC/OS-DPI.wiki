@@ -8,19 +8,19 @@ Description goes here
 Select Row or Column stacking for added components.
 
 ### Background
-The [color](Color) of the background in the Page.
+The [[color]] of the background in the Page.
 
 ## Components you may add
 
-- [Audio](Audio)
-- [Button](Button)
-- [Customize](Customize)
-- [Display](Display)
-- [Gap](Gap)
-- [Grid](Grid)
-- [Logger](Logger)
-- [Radio](Radio)
-- [Speech](Speech)
-- [Stack](Stack)
-- [Tab Control](TabControl)
-- [VSD](VSD)
+- [[Audio]]
+- [[Button]]
+- [[Customize]]
+- [[Display]]
+- [[Gap]]
+- [[Grid]]
+- [[Logger]]
+- [[Radio]]
+- [[Speech]]
+- [[Stack]]
+- [[Tab Control]]
+- [[VSD]]

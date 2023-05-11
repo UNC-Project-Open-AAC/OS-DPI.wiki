@@ -18,5 +18,5 @@ OneOfGroup
 
 ## Components you may add
 
-- [Group](PatternGroup)
-- [Selector](PatternSelector)
+- [[Group]]
+- [[Selector]]

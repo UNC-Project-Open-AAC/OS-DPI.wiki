@@ -12,6 +12,6 @@ Float
 
 ## Components you may add
 
-- [Condition](HandlerCondition)
-- [Handler Key Condition](HandlerKeyCondition)
-- [Response](HandlerResponse)
+- [[Condition]]
+- [[Handler Key Condition]]
+- [[Response]]

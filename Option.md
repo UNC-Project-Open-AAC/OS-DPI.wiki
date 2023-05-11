@@ -6,7 +6,7 @@ Description goes here
 
 ### Name
 The name of the Option. This property is used in
-[actions](Actions) to specify the [origin](Acions#Origin) of an event.
+[[actions]] to specify the [origin](Acions#Origin) of an event.
 
 ### Value
 String

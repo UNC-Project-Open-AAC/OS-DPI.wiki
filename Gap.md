@@ -12,8 +12,8 @@ The Gap component creates negative space between other components. Color and sca
 
 ### Scale
 The size of the Gap relative to the other components in the
-same [stack](Stack).
+same [[stack]].
 
 ### Background
-The [color](Color) of the background in the Gap.
+The [[color]] of the background in the Gap.
 

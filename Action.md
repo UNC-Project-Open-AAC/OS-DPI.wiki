@@ -1,4 +1,4 @@
-Action is a component that may be added within the Actions tab panel. An Action is an event that occurs when changes to the [State](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Terminology) match any programmed [Conditions](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Terminology). For example, when a CLEAR button is pressed the State of the display window is changed to have the contents erased, when the Condition of button text = ‘CLEAR’ matches. 
+Action is a component that may be added within the Actions tab panel. An Action is an event that occurs when changes to the [State](Terminology) match any programmed [Conditions](Terminology). For example, when a CLEAR button is pressed the State of the display window is changed to have the contents erased, when the Condition of button text = ‘CLEAR’ matches. 
 
 <img width="771" alt="Screenshot 2023-04-14 at 11 48 33 AM" src="https://user-images.githubusercontent.com/113473933/232092555-d0ca53ac-f580-4bcf-976d-a8d1a1f9ed31.png">
 

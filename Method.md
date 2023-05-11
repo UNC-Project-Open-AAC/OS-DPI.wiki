@@ -12,7 +12,7 @@ Boolean
 
 ## Components you may add
 
-- [Key Handler](KeyHandler)
-- [Pointer Handler](PointerHandler)
-- [Timer](Timer)
-- [Timer handler](TimerHandler)
+- [[Key Handler]]
+- [[Pointer Handler]]
+- [[Timer]]
+- [[Timer handler]]

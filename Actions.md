@@ -2,7 +2,7 @@
 
 The Actions tab allows modifying the response of the system to user inputs. A growing list of actions can be assigned to buttons through declarative programming. 
 
-An Action is an event that occurs when changes to the [State](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Terminology) match any programmed [Conditions](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Terminology). 
+An Action is an event that occurs when changes to the [State](Terminology) match any programmed [Conditions](Terminology). 
 
 For example, in the design pictured below there are two Actions defined.
 1. If the Action originates in the grid, when an icon is selected the display window will add the #label and the label text will appear in the display window. Selecting the icon "I" will add "I" to the display window.
@@ -19,4 +19,4 @@ For example, in the design pictured below there are two Actions defined.
 
 ## Components you may add
 
-- [Action](Action)
+- [[Action]]

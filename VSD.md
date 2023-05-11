@@ -9,9 +9,9 @@ A visual scene display is a highly contextualized form of AAC. Typical component
 
 ### Name
 The name of the VSD can be any name you choose.  This property is used in
-[actions](Actions) to specify the [origin](Actions#Origin) of an event.
+[[actions]] to specify the [origin](Actions#Origin) of an event.
 
 ### Scale
 The size of the VSD relative to the other components in the
-same [stack](Stack).
+same [[stack]].
 

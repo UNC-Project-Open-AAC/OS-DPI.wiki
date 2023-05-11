@@ -1,4 +1,4 @@
-**Action** is a component that may be added within the Actions tab panel. An **Action** is an event that occurs when changes to the [State](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Terminology) match any programmed [Conditions](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Terminology). For example, when a CLEAR button is pressed the State of the display window is changed to have the contents erased, when the Condition of button text = ‘CLEAR’ matches. 
+Action is a component that may be added within the Actions tab panel. An Action is an event that occurs when changes to the [State](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Terminology) match any programmed [Conditions](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Terminology). For example, when a CLEAR button is pressed the State of the display window is changed to have the contents erased, when the Condition of button text = ‘CLEAR’ matches. 
 
 <img width="771" alt="Screenshot 2023-04-14 at 11 48 33 AM" src="https://user-images.githubusercontent.com/113473933/232092555-d0ca53ac-f580-4bcf-976d-a8d1a1f9ed31.png">
 
@@ -11,9 +11,9 @@ space |   | $Display | add_letter('')
 keyboard |   | $prefix$Display | add_letter(#label)add_letter(#label)
 predict | $prefix | $Display$prefix | replace_last(#label + ' ')''
 
-Origin refers to the 
-
 </div></b>
+
+Origin refers to where the action originates in the design (e.g., layout, grid, homepage).
 
 > Note: The rule is the first action in the list always wins. In the screenshot below, the Action that uses #pronounce must be listed first, otherwise the first action of speaking the label (i.e., “it”) will be triggered. 
 

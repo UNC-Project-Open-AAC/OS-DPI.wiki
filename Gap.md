@@ -17,3 +17,14 @@ same [[stack]].
 ### Background
 The [[color]] of the background in the Gap.
 
+## Backlinks
+* [[Stack]]
+	* [[Gap]]
+* [[Tab Panel]]
+	* [[Gap]]
+* [[Page]]
+	* [[Gap]]
+* [[Layout]]
+	* [[Gap]]
+* [[Terminology]]
+	* **[[Gap]]** - blank space between components

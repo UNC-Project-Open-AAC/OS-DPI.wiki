@@ -51,5 +51,3 @@ The role **Field** (i.e., #role) is used to define the content that should be pr
 A label **Field** (#label) and symbol **Field** (#symbol) define what should be presented on each button in that row/column location. 
 
 <img width="709" alt="Screenshot 2023-05-01 at 2 30 02 PM" src="https://user-images.githubusercontent.com/113473933/235506840-91671b57-9472-4a8b-9ae6-87cb100aeb66.png">
-
-

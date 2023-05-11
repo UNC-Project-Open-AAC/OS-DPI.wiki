@@ -23,4 +23,14 @@ The [[color]] of the background in the Button.
 The size of the Button relative to the other components in the
 same [[stack]].
 
-
+## Backlinks
+* [[Stack]]
+	* [[Button]]
+* [[Tab Panel]]
+	* [[Button]]
+* [[Page]]
+	* [[Button]]
+* [[Layout]]
+	* [[Button]]
+* [[Terminology]]
+	* **[[Button]]** - minimally customizable component within Layout. Can customize label, scale, and background color.

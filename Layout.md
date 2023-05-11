@@ -24,4 +24,6 @@ To build a visual scene display (VSD), you will need to add [[VSD]] to the alrea
 - [[Tab Control]]
 - [[VSD]]
 
-
+## Backlinks
+* [[Terminology]]
+	* **[[Layout]]** - arrangement of varying components that the designer can manipulate to create a design. Components can be added, deleted, moved up and down (e.g., audio, buttons, grids, etc).

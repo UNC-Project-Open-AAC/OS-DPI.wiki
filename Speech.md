@@ -17,4 +17,12 @@ You can adjust the pitch of the voice output to be higher or lower.
 You can adjust the rate of the voice output to be faster or slower. 
 
 ### Volume
-You can adjust the loudness, or volume of the voice outuput. 
+You can adjust the loudness, or volume of the voice outuput.
+
+## Backlinks
+* [[Page]]
+	* [[Speech]]
+* [[Layout]]
+	* [[Speech]]
+* [[Terminology]]
+	* **[[Speech]]** - component in Layout that allows the designer to program speech into the design

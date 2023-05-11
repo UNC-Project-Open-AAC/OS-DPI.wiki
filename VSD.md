@@ -15,3 +15,15 @@ The name of the VSD can be any name you choose.  This property is used in
 The size of the VSD relative to the other components in the
 same [[stack]].
 
+## Backlinks
+* [[Stack]]
+	* [[VSD]]
+* [[Tab Panel]]
+	* [[VSD]]
+* [[Page]]
+	* [[VSD]]
+* [[Layout]]
+	* To build a visual scene display (VSD), you will need to add [[VSD]] to the already existing [[Page]].
+	* [[VSD]]
+* [[Terminology]]
+	* **[[VSD]]** - acronym, visual scene display; an interactive image with hotspots that can be activated to produce any combination of actions (e.g., speech, text).

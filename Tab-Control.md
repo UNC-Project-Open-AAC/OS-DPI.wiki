@@ -24,3 +24,15 @@ The name of the Tab Control. This property is used in
 ## Components you may add
 
 - [[Tab Panel]]
+
+## Backlinks
+* [[Stack]]
+	* [[Tab Control]]
+* [[Tab Panel]]
+	* [[Tab Control]]
+* [[Page]]
+	* [[Tab Control]]
+* [[Layout]]
+	* [[Tab Control]]
+* [[Terminology]]
+	* **[[Tab Control]]** - Layout component that allows the designer to create one design with multiple tabs to toggle between.

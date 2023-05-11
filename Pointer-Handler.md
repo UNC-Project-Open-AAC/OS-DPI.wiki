@@ -17,3 +17,7 @@ Boolean
 
 - [[Condition]]
 - [[Response]]
+
+## Backlinks
+* [[Method]]
+	* [[Pointer Handler]]

@@ -10,3 +10,8 @@ This box should correspond to State variable (denoted with $) in design spreadsh
 ### Open
 When box is selected, dialog box will be shown.
 
+## Backlinks
+* [[Layout]]
+	* [[Modal Dialog]]
+* [[Terminology]]
+	* **[[Modal Dialog]]** -  a pop up window that forces users to interact with it before returning to previous (parent) application

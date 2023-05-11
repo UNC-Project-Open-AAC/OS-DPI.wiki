@@ -12,4 +12,3 @@ String
 
 ### Default
 OneOfGroup
-

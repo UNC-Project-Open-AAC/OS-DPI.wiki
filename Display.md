@@ -24,3 +24,15 @@ Float
 The size of the Display relative to the other components in the
 same [[stack]].
 
+## Backlinks
+* [[Stack]]
+	* [[Display]]
+* [[Tab Panel]]
+	* [[Display]]
+* [[Page]]
+	* [[Display]]
+* [[Layout]]
+	* To build out a Layout, consider which components you would like to see visually represented. If you want a grid design, you will may need to add a [[Grid]], [[Stack]], and [[Display]] to the already existing [[Page]].
+	* [[Display]]
+* [[Terminology]]
+	* **[[Display]]** - blank space that may function as a “message window” for any desirable text

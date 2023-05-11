@@ -1,6 +1,6 @@
 # Stack
 
-Description goes here
+Stack refers to how content is placed adjacent either in a row or column. This component is found under Layout tab.
 
 ## Properties
 

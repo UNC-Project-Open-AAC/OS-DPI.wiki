@@ -1,6 +1,6 @@
 # Tab Control
 
-Layout component that allows the designer to create one design with multiple tabs to toggle between.
+Description goes here
 
 ## Properties
 

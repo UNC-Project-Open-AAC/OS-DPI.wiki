@@ -43,7 +43,7 @@ This is a running list of terms that are being used or proposed for use in the O
 
 **OS-DPI** - acronym, Open-Source Design and Programmer Interface, a robust AAC design platform that supports simulation and testing of UI designs common across AAC software applications and exploration of novel interface configurations for research purposes.
 
-[**Patterns** ](Patterns)- primarily intended for switch access. Think, how scanning patterns will occur. 
+**[[Patterns]]** - primarily intended for switch access. Think, how scanning patterns will occur. 
 
 **Predict** - an action that can be utilized if the intended event is to predict text under set conditions
 

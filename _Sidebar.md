@@ -2,10 +2,10 @@
 
 ### Introduction
 
-- [About](About-Project-Open)
-- [Getting started](Getting-Started)
+- [[About Project Open]]
+- [[Getting started]]
 - [[Terminology]]
-- [Using Spreadsheets](Using-Spreadsheets)
+- [[Using Spreadsheets]]
 ### Panels
 
 - [[Layout]]

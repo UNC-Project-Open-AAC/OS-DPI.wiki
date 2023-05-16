@@ -2,7 +2,7 @@ Cues refers to visual cues that appear when components (e.g., symbol) of the dis
 
 <img width="754" alt="Screenshot 2023-04-14 at 11 53 15 AM" src="https://user-images.githubusercontent.com/113473933/232094116-28cf3ca4-b8e1-4470-bad2-de64340c0194.png">
 
-Existing Cue options include:
+The predefined Cue options include:
 
 ### Yellow overlay 
 The display component (e.g., a symbol) is overlayed with yellow.
@@ -12,3 +12,9 @@ The display component (e.g., a symbol) is overlayed with red.
 The display component (e.g., a symbol) gradually fills. The fill can be customized by color, direction, opacity, and option to repeat.
 ### Circle 
 A circle appears over the display component. The circle can be customized by color and opacity.
+
+## Components you may add
+* [[Cue Circle]]
+* [[Cue CSS]]
+* [[Cue Fill]]
+* [[Cue Overlay]]

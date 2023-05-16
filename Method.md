@@ -16,3 +16,7 @@ Boolean
 - [[Pointer Handler]]
 - [[Timer]]
 - [[Timer handler]]
+
+## Backlinks
+* [[Methods]]
+	* [[Method]]

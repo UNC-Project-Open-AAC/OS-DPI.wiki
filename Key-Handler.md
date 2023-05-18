@@ -13,7 +13,7 @@ Float
 ## Components you may add
 
 - [[Condition]]
-- [[Handler Key Condition]]
+- [[Key]]
 - [[Response]]
 
 ## Backlinks

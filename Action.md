@@ -8,7 +8,8 @@ Origin | Condition | State | New Value
 -- | -- | -- | --
 grid | #label = 'Speak' | $Speak | $Display
 space |   | $Display | add_letter('')
-keyboard |   | $prefix$Display | add_letter(#label)add_letter(#label)
+keyboard |   | $prefix | add_letter(#label)
+|   | | $Display | add_letter(#label)
 predict | $prefix | $Display$prefix | replace_last(#label + ' ')''
 
 </div></b>

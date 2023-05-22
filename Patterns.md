@@ -3,8 +3,93 @@
 The Patterns panel allows creating a new Pattern of access. The currently active Pattern will have a blue dot.
 
 ## Components you may add
-* [[Pattern]]
+* [Pattern](#Pattern)
 
-## Backlinks
-* [[Terminology]]
-	* **[[Patterns]]** - primarily intended for switch access. Think, how scanning patterns will occur. 
+# Pattern
+
+Describes a single Pattern for switch access. Example patterns include:
+* None: scan from left to right and top to bottom in order the buttons appear on
+  the screen.
+* Row Column: Scan rows then columns within the row. Cycle through the columns
+  of a row 2 times before returning to row scanning.
+* Column Row: Scan columns then rows within the column. Cycle through the rows
+  of a column 2 times before returning to column scanning.
+
+## Properties
+
+### Cycles
+Number of times to repeat the scan before popping up one level.
+
+### Cue
+The Cue to use to indicate the currently selected button or group. 
+
+### Name
+The name of the Pattern.
+
+### Active
+A checkbox indicating if this is the currently active Pattern.
+
+## Components you may add
+
+- [Selector](#Selector)
+- [Group](#Group)
+
+# Selector
+A selector allows you to choose buttons to be included in the scan. Adjacent
+selectors are catenated allowing you to produce patterns that scan through some
+buttons and then continue with others.
+
+## Components you may add
+
+- [Filter](#Filter): Include a subset of the buttons.
+- [Group By](#Group-By): Group them by the value of a Field.
+- [Order By](#Order-By): Order them by the value of a Field.
+
+# Group
+A group allows you to create a hierarchical scan pattern made from
+[Selector](#Selector)s or other [Group](#Group)s.
+
+## Properties
+
+### Name
+The name of the group. This may be used by Audio Cues.
+
+### Cycles
+Number of times to repeat the contained elements before popping up one level.
+
+### Cue
+The Cue to use to indicate the currently selected button or group.
+
+### Components you may add
+
+- [Selector](#Selector)
+- [Group](#Group)
+
+# Filter
+
+A Filter allows you to select a subset of the buttons based on the values of the
+Fields from the Content associated with the buttons.
+
+Enter an expression using a Field name such as `#row`. For example `#row = 1`
+would select buttons on the first row.
+
+# Group By
+
+Group buttons by the value of a Field.
+
+## Properties
+
+### Name
+The name of the group. Field names in this string will be replaced by
+their value.
+
+### Cue
+The Cue to use for this Group.
+
+### Cycles
+The number of times to repeat the scan through the group.
+
+# Order By
+
+Order buttons by the value of a Field.
+

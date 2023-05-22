@@ -9,13 +9,14 @@ Grids can look like [this](https://unc-project-open-aac.github.io/OS-DPI/#Core_w
 ## Properties
 
 ### Fill Items
-Boolean
+When checked the row and column fields from the content are ignored and the items are filled into
+the grid left to right and top down.
 
 ### Rows
-Integer
+Integer number of rows in the grid when Fill Items is checked.
 
 ### Columns
-Integer
+Integer number of columns in the grid with Fill Items is checked.
 
 ### Scale
 The size of the Grid relative to the other components in the
@@ -23,14 +24,31 @@ same [[stack]].
 
 ### Name
 The name of the Grid. This property is used in
-[[actions]] to specify the [origin](Acions#Origin) of an event.
+[[actions]] to specify the [origin](Actions#Origin) of an event.
 
 ### Background
 The [[color]] of the background in the Grid.
 
 ## Components you may add
 
-- [[Filter]]
+### Filter
+
+Filters allow you to limit the rows from your content that will be displayed in this Grid.
+
+#### Field
+The field from the content to test. For example `#label.
+
+#### Operator
+The comparison operator to apply to the field. Possible values include:
+* `equals`: select rows where the field equals the value.
+* `less than`: select rows where the field is less than the value.
+* `greater than`: select rows where the field is greater than the value.
+* `starts with`: select rows where the field starts with the value.
+* `empty`: select rows where the field is empty.
+* `not empty`: select rows where the field is not empty.
+
+#### Value
+The value to compare. It can be a string like `"Clear"`, a **State** like `$mode`, another **Field** like `#name`, or a combination of these.
 
 ## Backlinks
 * [[Stack]]

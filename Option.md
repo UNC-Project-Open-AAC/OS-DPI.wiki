@@ -10,7 +10,3 @@ The name of the Option. This property is used in
 
 ### Value
 String
-
-## Backlinks
-* [[Radio]]
-	* [[Option]]

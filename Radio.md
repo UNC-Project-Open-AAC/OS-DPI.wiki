@@ -22,15 +22,13 @@ The color when the option is selected.
 
 ## Components you may add
 
-- [Filter](Grid#Filter) the button will be enabled if the filter selects any
+- [Filter](Grid#Filter): the button will be enabled if the filter selects any
   rows.
 - ### Option
-
-#### Name
-The label on the option button.
-
-#### Value
-The value that will be assigned to the **State Name**.
+    #### Name
+    The label on the option button.
+    #### Value
+    The value that will be assigned to the **State Name**.
 
 ## Backlinks
 * [[Stack]]

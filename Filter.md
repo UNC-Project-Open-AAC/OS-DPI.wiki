@@ -14,8 +14,6 @@ Select
 String
 
 ## Backlinks
-* [[Grid]]
-	* [[Filter]]
 * [[Radio]]
 	* [[Filter]]
 * [[Pattern Selector]]

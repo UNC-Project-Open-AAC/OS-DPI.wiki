@@ -75,7 +75,8 @@ would select buttons on the first row.
 
 # Group By
 
-Group buttons by the value of a Field.
+Group buttons by the value of a Field. This component will automatically create
+named groups from the buttons that are selected.
 
 ## Properties
 

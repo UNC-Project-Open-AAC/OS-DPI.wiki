@@ -22,8 +22,14 @@ Color
 
 ## Components you may add
 
-- [[Filter]]
-- [[Option]]
+- [Filter](Grid#Filter)
+- ### Option
+
+#### Name
+The label on the option button.
+
+#### Value
+The value that will be assigned to the **State Name**.
 
 ## Backlinks
 * [[Stack]]

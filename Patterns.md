@@ -94,3 +94,6 @@ The number of times to repeat the scan through the group.
 
 Order buttons by the value of a Field.
 
+## Backlinks
+* [[Terminology]]
+	* **[[Patterns]]** - primarily intended for switch access. Think, how scanning patterns will occur. 

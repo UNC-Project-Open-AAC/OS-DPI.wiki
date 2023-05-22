@@ -15,14 +15,15 @@ String
 String
 
 ### Unselected
-Color
+The color when the option is not selected.
 
 ### Selected
-Color
+The color when the option is selected.
 
 ## Components you may add
 
-- [Filter](Grid#Filter)
+- [Filter](Grid#Filter) the button will be enabled if the filter selects any
+  rows.
 - ### Option
 
 #### Name

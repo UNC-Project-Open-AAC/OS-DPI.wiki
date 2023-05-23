@@ -1,6 +1,6 @@
 The OS-DPI is designed to pull data from any spreadsheet. There are infinite ways to arrange the data, with each designer coming up with their own ideas.
 
-## The Basics
+# The Basics
 * Columns define the **Fields** you intend to use in your UI (e.g., symbol, label, message). 
 * Data within the cells define the **Values**.
 * The **Fields** (and associated **Values**) are used to set **State** variables. 
@@ -9,14 +9,17 @@ The OS-DPI is designed to pull data from any spreadsheet. There are infinite way
 * Naming conventions may be unique to each design, with some common **Fields** and likely names.
 * The Content tab in the OS-DPI lists the number of rows of content data and the **Fields** that are defined. You can explore the content data and approach to organization for each of the demonstration UIs. Go to File > Save Sheet. 
 
-## Getting Started
+# Getting Started
 * Begin with a new spreadsheet.
 * Name columns according to the **Fields** that you want to represent in the UI (e.g., symbol, label, message, pronounce, etc.)
 * Organize the content  in separate sheets to prevent unwanted interactions. Although using multiple sheets is a useful way to organize your date, you do not have to use this method. 
 
-## Demonstration UIs
+# Demonstration UIs
 
-**1. Single Words**
+1. [Single words](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Using-Spreadsheets/_edit#1-single-words)
+2. Single words with morphs
+
+## **1. Single words**
 
 The intent of this UI is to simulate a dynamic display of a 36 core word board. The content data for this UI includes 36 rows with these Fields: #sheetName, #row, #column, #label, #symbol, #pronounce
 
@@ -36,8 +39,8 @@ The pronounce **Field** is used to specify a special pronunciation. In this case
 
 ***
 
-**2. Single words with morphs**
-> The intent of this UI is to simulate a dynamic display of a core word board with various forms of the words.
+## **2. Single words with morphs**
+The intent of this UI is to simulate a dynamic display of a core word board with various forms of the words.
 
 The content for this UI is organized across multiple sheets, including Home, kb (for keyboard), num (for numbers), predict (for prediction data), Morph (for the various forms of the words in the data). Organizing across multiple sheets is not a requirement, but for many UIs it can be an effective approach to managing across categories of data.
 
@@ -46,8 +49,30 @@ The content for this UI is organized across multiple sheets, including Home, kb 
 The content data for this UI includes 3301 rows with these **fields**: 
 #sheetName, #role, #row, #column, #morph, #label, #display, #symbol, #changepg, #controls, #pronounce, #case, #changecase, #punctuation, #value, #group
 
-The role **Field** (i.e., #role) is used to define the content that should be presented on the page. For example, #role = “hp” in this UI. The designer of this UI decided that "hp" would stand for "homepage" to decide the location of the content. Rows and columns (**Fields**) are included in the spreadsheet to define location in the 10x6 UI grid. 
+The role **Field** (i.e., #role) is used to define the content that should be presented on the page. For example, #role = “hp” in this UI. The designer of this UI decided that "hp" would stand for "homepage" to decide the location of the content. Rows and columns (**Fields**) are included in the spreadsheet to define location in the 10x6 grid. 
 
 A label **Field** (#label) and symbol **Field** (#symbol) define what should be presented on each button in that row/column location. 
-
+<br>
 <img width="709" alt="Screenshot 2023-05-01 at 2 30 02 PM" src="https://user-images.githubusercontent.com/113473933/235506840-91671b57-9472-4a8b-9ae6-87cb100aeb66.png">
+<br>
+There is also a display **Field** (#display) included, with data that is largely consistent with the label **Field**, but allows differences to be defined between what is presented on the button and what the designer would like to have added to the display window when selected. 
+<br>
+
+The changepg **Field** (#changepg) is used to define page names and support declarative programming statements that change the page when a Condition is met.
+
+For example, if the button selected has a value (i.e., data) in the corresponding #changepg cell, then change the State variable of the role ($role) to the value in the #changepg cell.
+
+<img width="611" alt="Screenshot 2023-05-23 at 2 06 40 PM" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/d613f7e2-29a9-46e6-b4ca-1a966606471b">
+
+When the button with the #label = “Things” is selected, the role State ($role) is changed to “things" because "things" is the value for the **Field** changepg. 
+
+When the role State value = “things” load the associated values for the label, display, symbol Fields, etc. 
+
+<img width="902" alt="Screenshot 2023-05-23 at 2 11 15 PM" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/87ea5328-2f9b-4f38-a30c-5b4ee135181c">
+
+### Taking it further
+
+Let’s look at how the various word morphs are organized in the content data, and programmed in the OS-DPI. On the Home sheet there is a morph Field. This Field is used to note, with a simple “yes” value, if the associated word has additional word forms (i.e., morphs) defined in the content data.
+
+
+

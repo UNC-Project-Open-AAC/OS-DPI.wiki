@@ -2,7 +2,16 @@
 
 A grid is the most common arrangement in AAC. As expected, the OS-DPI Grid component organizes data into rows and columns. In order for the Grid to know how to arrange the data, you will need to add Filters specifying which column to pull from in your spreadsheet. To add a Filter, select **Add** --> **Filter** from the top menu bar. Then, select from the dropdown menu to specify the Field (denoted with a # and then column name).  
 
-Grids can look like [this](https://unc-project-open-aac.github.io/OS-DPI/#Core_with_MP4s_Sophie) 6x6 grid with text and an icon or [this](https://unc-project-open-aac.github.io/OS-DPI/#e_tranv3) 4-quadrant keyboard. The goal of the OS-DPI is to allow simulation of any UI the designer intends to create. 
+Grids can look like this 6x6 grid with text and an icon.
+<br>
+ 
+<img width="592" alt="Screenshot 2023-05-23 at 11 16 01 AM" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/07347a2f-9861-4834-b0c4-d8f1cd72d6ae">
+<br>
+<br>
+Designs using a grid could even look like the 4-quadrant keyboard below. The goal of the OS-DPI is to allow simulation of any UI the designer intends to create. 
+<br>
+<br>
+<img width="592" alt="Screenshot 2023-05-23 at 11 16 11 AM" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/85d97f95-619e-4377-92a6-a5f5acb60229">
 
 
 

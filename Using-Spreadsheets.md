@@ -16,8 +16,8 @@ The OS-DPI is designed to pull data from any spreadsheet. There are infinite way
 
 # Demonstration UIs
 
-1. [Single words](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Using-Spreadsheets/_edit#1-single-words)
-2. Single words with morphs
+1. [Single words](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Using-Spreadsheets#1-single-words)
+2. [Single words with morphs](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Using-Spreadsheets#2-single-words-with-morphs)
 
 ## **1. Single words**
 
@@ -73,3 +73,6 @@ When the role State value = “things” load the associated values for the labe
 ### Taking it further
 
 Let’s look at how the various word morphs are organized in the content data, and programmed in the OS-DPI. On the Home sheet there is a morph Field. This Field is used to note, with a simple “yes” value, if the associated word has additional word forms (i.e., morphs) defined in the content data.
+
+
+

@@ -73,6 +73,3 @@ When the role State value = “things” load the associated values for the labe
 ### Taking it further
 
 Let’s look at how the various word morphs are organized in the content data, and programmed in the OS-DPI. On the Home sheet there is a morph Field. This Field is used to note, with a simple “yes” value, if the associated word has additional word forms (i.e., morphs) defined in the content data.
-
-
-

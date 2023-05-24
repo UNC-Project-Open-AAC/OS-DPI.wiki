@@ -1,12 +1,12 @@
-**Prototypes and Demos**
+# **Prototypes and Demos**
 
 Please visit: [https://github.com/UNC-Project-Open-AAC/OS-DPI/blob/main/README.md](https://github.com/UNC-Project-Open-AAC/OS-DPI/blob/main/README.md)
 
-**Declarative Programming**
+# **Declarative Programming**
 
 The OS-DPI leverages declarative programming in an effort to empower designers without computer science or related technical backgrounds. Declarative programming is a non-imperative style of programming that requires users to describe the intended results without requiring they list the specific commands or steps that must be performed. The OS-DPI uses declarative programming to provide expressive power for exploring novel design ideas without requiring expertise in writing in a conventional programming language. 
 
-**Key Declarative Programming Terms**
+## **Key Declarative Programming Terms**
 Term | Definition | Programming | Example
 -- | -- | -- | --
 State | a variable that is shared among controls | begin with $ | $Display is the default state for the display content
@@ -15,7 +15,7 @@ Condition | a comparison involving States and Fields intended to produce an acti
 
 </div></b>
 
-**Menus and Features**
+# **Menus and Features**
 
 **File, Edit** and **Add** menus are available at the top of the design window across environments. **File** provides access to file management functions, such as opening designs, loading content and media, and saving usage logs. **Edit** supports access to common functions such as undo, copy, cut, and paste. **Add** provides access to all of the available design and function components across the design environments available through the tab menus. 
 

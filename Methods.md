@@ -1,8 +1,8 @@
 <img width="851" alt="Screenshot 2023-04-14 at 11 53 50 AM" src="https://user-images.githubusercontent.com/113473933/232094017-7fe84b1a-0e8a-4116-acd7-e4de40b232d5.png">
 
-The Methods component determines which access method(s) will be compatible with the user interface (UI). Three methods are pre-loaded in the OS-DPI: 2 switch, pointer dwell, and mouse.
+The Methods component determines which access method(s) will be compatible with the user interface (UI). Three methods are pre-loaded in the OS-DPI: 2 switch, pointer dwell, and mouse (i.e., clicking the mouse).
 
-1. 2 switch - 
+1. 2 switch - allows the designer to designate which keys (or series of keys) will activate a button.
 2. Pointer dwell - button is activated by hovering over the button for the determined dwell time
 3. Mouse - button is activated through direct selection
 

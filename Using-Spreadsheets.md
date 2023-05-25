@@ -64,12 +64,32 @@ For example, if the button selected has a value (i.e., data) in the correspondin
 
 <img width="611" alt="Screenshot 2023-05-23 at 2 06 40 PM" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/d613f7e2-29a9-46e6-b4ca-1a966606471b">
 
-When the button with the #label = “Things” is selected, the role State ($role) is changed to “things" because "things" is the value for the **Field** changepg. 
-
-When the role State value = “things” load the associated values for the label, display, symbol Fields, etc. 
+When the button with the #label = “Things” is selected, the role State ($role) is changed to “things" because "things" is the value for the **Field** changepg.  
 
 <img width="902" alt="Screenshot 2023-05-23 at 2 11 15 PM" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/87ea5328-2f9b-4f38-a30c-5b4ee135181c">
 
 ### Taking it further
 
 Let’s look at how the various word morphs are organized in the content data, and programmed in the OS-DPI. On the Home sheet there is a morph Field. This Field is used to note, with a simple “yes” value, if the associated word has additional word forms (i.e., morphs) defined in the content data.
+<br>
+<img width="673" alt="Screenshot 2023-05-25 at 3 28 37 PM" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/78808908-a7b4-4489-bc35-8828e188bd31">
+
+This supports programming that if the Condition is met that there is something defined in the #morph **field** AND the **Condition** is met that the **State** of the lastToken (i.e., $lastToken; last selection made) matches the **value** in the #display (i.e, display column of data), then change the **State** of the tabControl ($tabControl) to the “Morph” tab AND change the State of the group ($group) to what was defined in the **State** of the lastToken.
+<br>
+<img width="770" alt="Screenshot 2023-05-25 at 3 31 34 PM" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/ef0f2c8f-0c0a-4539-b2d1-61da0cfaa0e9">
+
+Let’s look at an example:
+<br>
+<img width="887" alt="Screenshot 2023-05-25 at 3 31 47 PM" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/86e1aba0-a38d-4e1b-afea-56e212509289">
+
+When the stop button is selected, the word "stop" is added to the display. The **Condition** is met that there is data defined in the morph Field for ‘stop’. 
+<br>
+<img width="819" alt="Screenshot 2023-05-25 at 3 33 09 PM" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/a538e0c8-4bc3-41c3-a427-14a396aa8317">
+
+Selecting stop again, meets the **Condition** that there is data in the morph **Field** AND the $lastToken matches the display field (i.e., the word was selected twice). This triggers the action to change the tabControl State ($tabControl) to Morph and present content data based on the State of the $lastToken (i.e., $group = ‘stop’).
+<br>
+<img width="819" alt="Screenshot 2023-05-25 at 3 33 48 PM" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/d82b0004-68dd-410d-9d1a-556811964783">
+<br>
+<img width="894" alt="Screenshot 2023-05-25 at 3 33 54 PM" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/87a6926b-c32e-49b2-9568-fa68e07a621c">
+
+

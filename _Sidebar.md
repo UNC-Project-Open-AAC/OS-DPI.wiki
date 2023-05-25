@@ -6,7 +6,7 @@
 - [[Getting started]]
 - [[Terminology]]
 - [[Using Spreadsheets]]
-### Panels
+### Tabs
 
 - [[Layout]]
 - [[Actions]]

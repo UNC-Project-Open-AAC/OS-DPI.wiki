@@ -91,5 +91,3 @@ Selecting stop again, meets the **Condition** that there is data in the morph **
 <img width="819" alt="Screenshot 2023-05-25 at 3 33 48 PM" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/d82b0004-68dd-410d-9d1a-556811964783">
 <br>
 <img width="894" alt="Screenshot 2023-05-25 at 3 33 54 PM" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/87a6926b-c32e-49b2-9568-fa68e07a621c">
-
-

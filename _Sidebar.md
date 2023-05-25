@@ -9,11 +9,12 @@
 ### Tabs
 
 - [[Layout]]
+- [[Content]]
 - [[Actions]]
 - [[Cues]]
 - [[Patterns]]
 - [[Methods]]
-- [[Content]]
+
 
 ### Tutorials
 

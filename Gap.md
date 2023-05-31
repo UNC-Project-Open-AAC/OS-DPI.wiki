@@ -22,9 +22,9 @@ The [[color]] of the background in the Gap.
 	* [[Gap]]
 * [[Tab Panel]]
 	* [[Gap]]
-* [[Page]]
-	* [[Gap]]
 * [[Layout]]
+	* [[Gap]]
+* [[Page]]
 	* [[Gap]]
 * [[Terminology]]
 	* **[[Gap]]** - blank space between components

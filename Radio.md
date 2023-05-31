@@ -35,9 +35,9 @@ The color when the option is selected.
 	* [[Radio]]
 * [[Tab Panel]]
 	* [[Radio]]
-* [[Page]]
-	* [[Radio]]
 * [[Layout]]
+	* [[Radio]]
+* [[Page]]
 	* [[Radio]]
 * [[Terminology]]
 	* **[[Radio]]** - a component that may be added within a Page on the Layout tab

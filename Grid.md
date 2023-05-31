@@ -64,10 +64,9 @@ The value to compare. It can be a string like `"Clear"`, a **State** like `$mode
 	* [[Grid]]
 * [[Tab Panel]]
 	* [[Grid]]
-* [[Page]]
-	* [[Grid]]
 * [[Layout]]
-	* To build out a Layout, consider which components you would like to see visually represented. If you want a grid design, you will may need to add a [[Grid]], [[Stack]], and [[Display]] to the already existing [[Page]].
+	* [[Grid]]
+* [[Page]]
 	* [[Grid]]
 * [[Terminology]]
 	* **[[Grid]]** - any combination of rows and columns that can be filled with text, images, etc.

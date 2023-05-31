@@ -20,10 +20,10 @@ same [[stack]].
 	* [[VSD]]
 * [[Tab Panel]]
 	* [[VSD]]
-* [[Page]]
-	* [[VSD]]
 * [[Layout]]
-	* To build a visual scene display (VSD), you will need to add [[VSD]] to the already existing [[Page]].
+	* To build a visual scene display (VSD), you will need to add [[VSD]] to the already existing [[page]].
+	* [[VSD]]
+* [[Page]]
 	* [[VSD]]
 * [[Terminology]]
 	* **[[VSD]]** - acronym, visual scene display; an interactive image with hotspots that can be activated to produce any combination of actions (e.g., speech, text).

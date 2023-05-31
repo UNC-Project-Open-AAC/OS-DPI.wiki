@@ -20,9 +20,9 @@ You can adjust the rate of the voice output to be faster or slower.
 You can adjust the loudness, or volume of the voice outuput.
 
 ## Backlinks
-* [[Page]]
-	* [[Speech]]
 * [[Layout]]
+	* [[Speech]]
+* [[Page]]
 	* [[Speech]]
 * [[Terminology]]
 	* **[[Speech]]** - component in Layout that allows the designer to program speech into the design

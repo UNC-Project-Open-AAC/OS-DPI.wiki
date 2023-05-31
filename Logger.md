@@ -16,9 +16,9 @@ Enter the date on which logging will cease.
 Enter the names of State variables and Fields which you want logged.
 
 ## Backlinks
-* [[Page]]
-	* [[Logger]]
 * [[Layout]]
+	* [[Logger]]
+* [[Page]]
 	* [[Logger]]
 * [[Terminology]]
 	* **[[Logger]]** - a component that allows tracking of any $State or #Field to log. An example might be choosing to log content output. 

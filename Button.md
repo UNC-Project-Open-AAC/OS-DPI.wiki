@@ -28,9 +28,9 @@ same [[stack]].
 	* [[Button]]
 * [[Tab Panel]]
 	* [[Button]]
-* [[Page]]
-	* [[Button]]
 * [[Layout]]
+	* [[Button]]
+* [[Page]]
 	* [[Button]]
 * [[Terminology]]
 	* **[[Button]]** - minimally customizable component within Layout. Can customize label, scale, and background color.

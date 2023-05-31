@@ -52,8 +52,3 @@ keyboard |   | $prefix | add_letter(#label)
 predict | $prefix | $Display$prefix | replace_last(#label + ' ')''
 
 </div></b>
-
-
-
-
-

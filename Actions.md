@@ -25,15 +25,19 @@ In the design pictured below there are two Actions defined.
 
 2. Fill in the Origin box. Origin refers to where the action originates in the design (e.g., layout, grid, homepage).
 
-3. Fill in the State box. State refers to shared variables (i.e., a variable that is shared among controls. State variables start with $ symbol (e.g., $Display). 
+3. Fill in the State box. State refers to shared variables (i.e., a variable that is shared among controls. State variables start with $ symbol (e.g., $Display). A single Action can have multiple States. To add more States, click Add > Update.
 
 4. Fill in the New Value box. New Value refers to the updated Condition for the action. 
-> Example: If you wanted to design a grid-based UI where icons with text are treated as words and added to the display window when selected, then the New Value box would need to be filled with "add_word(#fill_display). This will tell the OS-DPI system to treat the data in your spreadsheet as a word. When the word is added to the display window a space will automatically be placed after the word. In this example, #fill_display is the name of a column in the spreadsheet that lists all of the words that could be added to the display window.
+> Example: If you want to design a grid-based UI where icons with text are treated as words and added to the display window when selected, then the New Value box would need to be filled with "add_word(#fill_display). This will tell the OS-DPI system to treat the data in your spreadsheet as a word. When the word is added to the display window a space will automatically be placed after the word. In this example, #fill_display is the name of a column in the spreadsheet that lists all of the words that could be added to the display window.
 
-5. If there is a Condition, fill that box in. Condition refers to the comparison between States and Fields that determines whether the Action gets triggered. If the Condition box is left blank, the Action will occur anytime the button is selected.
+5. If there is a Condition, fill that box in. Condition refers to the comparison between States and Fields that determines whether the Action gets triggered. If the Condition box is left blank, the Action will occur anytime the button is selected. A single Action can have multiple Conditions. To add more Conditions, click Add > Condition.
+> Example: If you want to design a UI where words in the display window are spoken when the Speak button is selected, then add you have to specify the Condition. For Condition insert #label='Speak'. The Condition here is that we only want this Action to occue when the Condition is met that the button #label = Speak. 
 
- 
+**Note:** The rule is the first Action in the list always wins. In the screenshot below, the Action that uses #pronounce must be listed first, otherwise the first action of speaking the label (i.e., “it”) will be triggered. 
 
+<img width="548" alt="Screenshot 2023-05-01 at 2 18 19 PM" src="https://user-images.githubusercontent.com/113473933/235504904-f2b5e2b2-3f08-436d-8e65-0881ba0553dd.png">
+
+For more detail on creating Actions, check out [this tutorial](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Tutorial-to-Create-a-Simple-Grid-plus-Display-Bar) for creating a simple grid. 
 
 
 
@@ -53,6 +57,3 @@ predict | $prefix | $Display$prefix | replace_last(#label + ' ')''
 
 
 
-> Note: The rule is the first action in the list always wins. In the screenshot below, the Action that uses #pronounce must be listed first, otherwise the first action of speaking the label (i.e., “it”) will be triggered. 
-
-<img width="548" alt="Screenshot 2023-05-01 at 2 18 19 PM" src="https://user-images.githubusercontent.com/113473933/235504904-f2b5e2b2-3f08-436d-8e65-0881ba0553dd.png">

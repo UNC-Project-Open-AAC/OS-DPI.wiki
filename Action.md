@@ -25,7 +25,5 @@ Origin refers to where the action originates in the design (e.g., layout, grid, 
 	* The Cues that fill depend on a [[Timer]] to enable them to gradually fill and then trigger an [[Action]].
 * [[Cue Fill]]
 	* The Cues that fill depend on a [[Timer]] to enable them to gradually fill and then trigger an [[Action]].
-* [[Actions]]
-	* [[Action]]
 * [[Terminology]]
 	* **[[Action]]** - a user-initiated event. For example, pressing a button in a named control (the origin) will trigger changes to the state (an update) if any given conditions are met. 

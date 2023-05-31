@@ -1,18 +1,24 @@
-The Patterns panel allows creating a new Pattern of access, commonly referred to as _scanning_. Within the Patterns panel, the designer can decide what pattern and arrangement of access will occur across the display. The Project Open team has allowed research with participants to inform Pattern decisions. 
+# Patterns
+
+The Patterns panel allows creating a patterns of access, commonly referred to as _scanning_. Within the Patterns panel, the designer can decide what pattern and arrangement of access will occur across the display. The Project Open team has allowed research with participants to inform Pattern decisions. For example, one participant demonstrated the need for a unique scanning pattern to cycle through a grid design row by row x2 and then to the control icons of the display. The OS-DPI is built to simulate any conceivable scanning Pattern that the designer intends to create.
 
 <img width="754" alt="Screenshot 2023-04-14 at 11 54 18 AM" src="https://user-images.githubusercontent.com/113473933/232093927-d7a46ba6-f11c-47a9-b9cc-c9a259727bf2.png">
 
-The currently active Pattern will have a blue dot.
+Default Patterns in a new design include:
+* None
+* Controls and rows
+* Fill page order
 
-## Components you may add
-* [Pattern](#Pattern)
+<img width="616" alt="Screenshot 2023-05-31 at 3 28 23 PM" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/cf0e2cbe-3140-49ba-b46b-283e3a00168c">
 
-# Pattern
+The currently active Pattern will have a blue dot. In the screenshot above, Controls and rows is active.
 
-Describes a single Pattern for switch access. Example patterns include:
-* None: scan from left to right and top to bottom in order the buttons appear on
-  the screen.
-* Row Column: Scan rows then columns within the row. Cycle through the columns
+## How to Implement Patterns
+
+1. Decide what patterns of scanning you are intending to simulate.
+2. If you want icons to be cued from left to right and top to bottom in order the buttons appear on
+  the screen, ___
+*** Row Column:** Scan rows then columns within the row. Cycle through the columns
   of a row 2 times before returning to row scanning.
 * Column Row: Scan columns then rows within the column. Cycle through the rows
   of a column 2 times before returning to column scanning.

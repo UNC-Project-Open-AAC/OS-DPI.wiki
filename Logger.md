@@ -1,6 +1,6 @@
 # Logger
 
-Use the Logger component to create a timestamped log of OS-DPI States and Fields. When logging is active a small pulsing dot will appear in the upper right of the display. You may tweak the appearance of the dot using the [[Customize]] component.
+Use the Logger component to create a timestamped log of OS-DPI States, Fields and low-level browser events. When logging is active a small pulsing dot will appear in the upper right of the display. You may tweak the appearance of the dot using the [[Customize]] component.
 
 You may download the log entries using the menu File -> Save logs. You may clear the logs using File -> Clear logs.
 
@@ -14,6 +14,11 @@ Enter the date on which logging will cease.
 
 ### Log These
 Enter the names of State variables and Fields which you want logged.
+
+### Log These Events
+Enter the names of low-level browser events you'd like logged. This is an advanced feature for researchers wanting to log the details of
+user interactions. Examples of events you might want to log are: [pointer events](https://developer.mozilla.org/en-US/docs/Web/API/Pointer_events) and [keyboard events](https://developer.mozilla.org/en-US/docs/Web/API/KeyboardEvent). Each logged event will
+include all the properties of the event that are strings, numbers or booleans.
 
 ## Backlinks
 * [[Layout]]

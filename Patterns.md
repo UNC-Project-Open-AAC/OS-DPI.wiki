@@ -17,11 +17,11 @@ The currently active Pattern will have a blue dot. In the screenshot above, Cont
 
 1. Decide what patterns of scanning you are intending to simulate.
 2. If you want icons to be cued from left to right and top to bottom in order the buttons appear on
-  the screen, ___
-*** Row Column:** Scan rows then columns within the row. Cycle through the columns
+  the screen, use **Row Column** 
+3. If you want icons to be cued by column starting from left to right on the screen, use **Column Row** 
+Scan rows then columns within the row. Cycle through the columns
   of a row 2 times before returning to row scanning.
-* Column Row: Scan columns then rows within the column. Cycle through the rows
-  of a column 2 times before returning to column scanning.
+4. If you want icons to be cued by control buttons (e.g., Home, Clear, Backspace, etc.) use **Controls and Rows** 
 
 ## Properties
 

@@ -15,18 +15,16 @@ The currently active Pattern will have a blue dot. In the screenshot above, Cont
 
 ## How to Implement Patterns
 
-1. Decide what patterns of scanning you are intending to simulate.
-2. If you want icons to be cued from left to right and top to bottom in order the buttons appear on
-  the screen, use **Row Column** 
-3. If you want icons to be cued by column starting from left to right on the screen, use **Column Row** 
-Scan rows then columns within the row. Cycle through the columns
-  of a row 2 times before returning to row scanning.
-4. If you want icons to be cued by control buttons (e.g., Home, Clear, Backspace, etc.) use **Controls and Rows** 
+1. Decide what pattern of scanning you are intending to simulate.
+2. Use **Row Column** if you want each row of icons to be cued top to bottom on the screen.
+3. Use **Column Row** if you want each column of icons to be cued left to right on the screen.
+4. Use **Controls and Rows** if you want icons to be cued by control buttons (e.g., Home, Clear, Backspace, etc.).
+
 
 ## Properties
 
 ### Cycles
-Number of times to repeat the scan before popping up one level.
+Number of times to repeat the scan before popping up one level. Example: input "2" is you want the cycling to occur twice before stopping.
 
 ### Cue
 The Cue to use to indicate the currently selected button or group. 

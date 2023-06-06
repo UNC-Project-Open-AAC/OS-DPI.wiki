@@ -17,7 +17,7 @@ attributes you can use to select elements.
 
 ## Backlinks
 * [[Logger]]
-	* Use the Logger component to create a timestamped log of OS-DPI States and Fields. When logging is active a small pulsing dot will appear in the upper right of the display. You may tweak the appearance of the dot using the [[Customize]] component.
+	* Use the Logger component to create a timestamped log of OS-DPI States, Fields and low-level browser events. When logging is active a small pulsing dot will appear in the upper right of the display. You may tweak the appearance of the dot using the [[Customize]] component.
 * [[Layout]]
 	* [[Customize]]
 * [[Page]]

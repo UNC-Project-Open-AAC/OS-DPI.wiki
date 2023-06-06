@@ -20,6 +20,9 @@ The currently active Pattern will have a blue dot. In the screenshot above, Cont
 3. Use **Column Row** if you want each column of icons to be cued left to right on the screen.
 4. Use **Controls and Rows** if you want icons to be cued by control buttons (e.g., Home, Clear, Backspace, etc.).
 
+**Row Column**, **Column Row**, and **Controls and Rows** are default scanning patterns. These default patterns are named for the Fields that are defined within the spreadsheet. The OS-DPI scans **Rows** because #row is what is entered into the field Group By. You can create a unique scanning pattern by defining the Field from your spreadsheet in the Group By box.
+
+<img width="883" alt="Screenshot 2023-06-06 at 5 02 00 PM" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/67836cd4-9e4e-4fdb-8b44-3b34b3577773">
 
 ## Properties
 

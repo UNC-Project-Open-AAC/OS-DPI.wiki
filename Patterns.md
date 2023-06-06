@@ -24,7 +24,8 @@ The currently active Pattern will have a blue dot. In the screenshot above, Cont
 ## Properties
 
 ### Cycles
-Number of times to repeat the scan before popping up one level. Example: input "2" is you want the cycling to occur twice before stopping.
+Number of times to repeat the scan before popping up one level. 
+> Example: Fill in "2" if you want the cycling to occur twice before stopping.
 
 ### Cue
 The Cue to use to indicate the currently selected button or group. 

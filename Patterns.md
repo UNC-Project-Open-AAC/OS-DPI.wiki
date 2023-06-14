@@ -17,7 +17,7 @@ The currently active Pattern will have a blue dot. In the screenshot above, Cont
 
 First, you will need to decide what pattern of scanning you are intending to simulate.
 
-_Want the display to scan row by row?_
+### _Want the display to scan row by row?_
 
 1. Click on **Row Column** (you can rename this anything you'd like in the Name box)
 2. Check the **Active** box
@@ -25,7 +25,7 @@ _Want the display to scan row by row?_
 4. Use the **Cue** dropdown box to select which visual cue will be used to make the user aware that scanning is occurring. 
 5. In Selector, you to choose buttons to be included in the scan, determined by **Fields** in your spreadsheet.  Be sure to select #row so that the OS-DPI selects by rows for the scanning pattern.  
 
-_Want the display to scan column by column?_
+### _Want the display to scan column by column?_
 
 1. Click on **Column Row**
 2. Check the **Active** box
@@ -33,10 +33,9 @@ _Want the display to scan column by column?_
 4. Use the **Cue** dropdown box to select which visual cue will be used to make the user aware that scanning is occurring. 
 5. In Selector, you to choose buttons to be included in the scan, determined by **Fields** in your spreadsheet. Be sure to select #column so that the OS-DPI selects by rows for the scanning pattern.  
 
+### _Want the display to scan in a new pattern?_
 
-Use **Controls and Rows** if you want icons to be cued by control buttons (e.g., Home, Clear, Backspace, etc.).
-
-**Row Column**, **Column Row**, and **Controls and Rows** are default scanning patterns. These default patterns are named for the Fields that are defined within the spreadsheet. The OS-DPI scans **Rows** because #row is what is entered into the field Group By. You can create a unique scanning pattern by defining the Field from your spreadsheet in the Group By box.
+**Row Column**, **Column Row**, and **Controls and Rows** are the OS-DPI default scanning patterns. These default patterns are named for the Fields that are defined within the spreadsheet. You can create any unique scanning pattern by simply defining the **Field** from your spreadsheet in the Group By box.
 
 <img width="883" alt="Screenshot 2023-06-06 at 5 02 00 PM" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/67836cd4-9e4e-4fdb-8b44-3b34b3577773">
 

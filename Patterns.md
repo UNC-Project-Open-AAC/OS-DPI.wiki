@@ -15,10 +15,26 @@ The currently active Pattern will have a blue dot. In the screenshot above, Cont
 
 ## How to Implement Patterns
 
-1. Decide what pattern of scanning you are intending to simulate.
-2. Use **Row Column** if you want each row of icons to be cued top to bottom on the screen.
-3. Use **Column Row** if you want each column of icons to be cued left to right on the screen.
-4. Use **Controls and Rows** if you want icons to be cued by control buttons (e.g., Home, Clear, Backspace, etc.).
+First, you will need to decide what pattern of scanning you are intending to simulate.
+
+_Want the display to scan row by row?_
+
+1. Click on **Row Column** (you can rename this anything you'd like in the Name box)
+2. Check the **Active** box
+3. In **Cycles**, enter the number of times you'd like the scanning to cycle through the pattern before stopping.
+4. Use the **Cue** dropdown box to select which visual cue will be used to make the user aware that scanning is occurring. 
+5. In Selector, you to choose buttons to be included in the scan, determined by **Fields** in your spreadsheet.  Be sure to select #row so that the OS-DPI selects by rows for the scanning pattern.  
+
+_Want the display to scan column by column?_
+
+1. Click on **Column Row**
+2. Check the **Active** box
+3. In **Cycles**, enter the number of times you'd like the scanning to cycle through the pattern before stopping.
+4. Use the **Cue** dropdown box to select which visual cue will be used to make the user aware that scanning is occurring. 
+5. In Selector, you to choose buttons to be included in the scan, determined by **Fields** in your spreadsheet. Be sure to select #column so that the OS-DPI selects by rows for the scanning pattern.  
+
+
+Use **Controls and Rows** if you want icons to be cued by control buttons (e.g., Home, Clear, Backspace, etc.).
 
 **Row Column**, **Column Row**, and **Controls and Rows** are default scanning patterns. These default patterns are named for the Fields that are defined within the spreadsheet. The OS-DPI scans **Rows** because #row is what is entered into the field Group By. You can create a unique scanning pattern by defining the Field from your spreadsheet in the Group By box.
 

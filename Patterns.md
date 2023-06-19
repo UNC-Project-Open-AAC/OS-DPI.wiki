@@ -25,7 +25,7 @@ First, you will need to decide what pattern of scanning you are intending to sim
 4. Use the **Cue** dropdown box to select which visual cue will be used to make the user aware that scanning is occurring. 
 5. In Selector, you to choose buttons to be included in the scan, determined by **Fields** in your spreadsheet.  Be sure to select #row so that the OS-DPI selects by rows for the scanning pattern.  
 
-The Project Open team has an example of a single word grid design that uses row by row scanning [here](https://github.com/UNC-Project-Open-AAC/OS-DPI/blob/main/README.md#demonstrations). Take a look!
+_**The Project Open team has an example of a single word grid design that uses row by row scanning [here](https://github.com/UNC-Project-Open-AAC/OS-DPI/blob/main/README.md#demonstrations). Take a look!**_
 
 ***
 

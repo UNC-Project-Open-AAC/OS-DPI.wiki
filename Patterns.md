@@ -2,7 +2,9 @@
 
 The Patterns panel allows creating patterns of access, commonly referred to as _scanning_. Within the Patterns panel, the designer can decide what pattern and arrangement of access will occur across the display. The Project Open team has allowed research with participants to inform Pattern decisions. For example, one participant demonstrated the need for a unique scanning pattern to cycle through a grid design row by row x2 and then to the control icons of the display (i.e., the Clear button to clear the display window). The OS-DPI is built to simulate any conceivable scanning Pattern that the designer intends to create.
 
-<img width="754" alt="Screenshot 2023-04-14 at 11 54 18 AM" src="https://user-images.githubusercontent.com/113473933/232093927-d7a46ba6-f11c-47a9-b9cc-c9a259727bf2.png">
+<img width="654" alt="image" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/bdabb044-6384-4ee6-88bb-922fc4440de2">
+
+<br>
 
 Default Patterns in a new design include:
 * None

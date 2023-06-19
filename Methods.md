@@ -14,10 +14,13 @@ Three methods are pre-loaded in the OS-DPI:
 
 3. Mouse - button is activated through direct selection. 
 
-***
+<img width="558" alt="image" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/01e5fe2c-0ffa-416b-a922-16f2960dc9ce">
+
+
 The method that has the blue "Active" box checked will be activated. Multiple methods can be active at the same time.
 
-<img width="589" alt="Screenshot 2023-04-27 at 11 08 29 AM" src="https://user-images.githubusercontent.com/113473933/234905890-a30f7ee6-c5df-4e45-b8a2-ab283da144e6.png">
+## How to Implement Methods
+
 
 ## Components you may add
 * [[Method]]

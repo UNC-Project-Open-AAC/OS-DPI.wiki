@@ -75,11 +75,18 @@ so that the yellow overlay cue appears and the timer for the dwell starts counti
 ### Indirect Selection Methods
 
 
-**_Does the intended user use scanning?_**
+**_Does the intended user utilize scanning?_**
 
-2. Select Mouse - button is activated through direct selection. 
-1. 2 switch - allows the designer to designate which keys (or series of keys) will activate a button, or sections of buttons through scanning patterns. The default name is "2 switch" but can be renamed.
+Follow along with this UI example created by the Project Open team. The intended user for this design utilizes indirect selection with scanning row by row as their access method. 
 
+<img width="956" alt="image" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/5931e1a6-7c32-45e0-9375-e16cd6c332c1">
+
+1.  In the Methods tab, select 2 switch. This Method allows the designer to designate which keys (or series of keys) will activate a button, or sections of buttons through scanning patterns. The default name is "2 switch" but can be renamed to anything you choose.
+2. Decide how you want the scanning Patterns to be handled. This means that the designer decides which keys will cycle through the scanning pattern. The OS-DPI has two Key Handlers as a default in this Method. 
+* The first Key Handler signal in the example UI has the signal set to "Key Up" and the Keys to perform this function are set to Space and Right Arrow. These can be customized according to your design.
+* The second Key Handler signal in the example UI pictured above has the signal set to 
+
+<img width="474" alt="image" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/6b16f095-4cb1-4529-aab7-82b2198b249c">
 
 
 

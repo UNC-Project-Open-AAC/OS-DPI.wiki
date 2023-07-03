@@ -37,9 +37,10 @@ Follow along with this UI example created by the Project Open team. The intended
 2. Check the Active box.
 3. You may change the name to anything you like. 
 4. You may also edit the Pointer Handler components to change the debounce time to faster or slower. This will require the user to touch and hold (or click and hold) on an icon/button to respond. In the UI example above, all Pointer Handler debounce times are the same. 
-5. The first Pointer Handler in the example UI signals "Pointer down". This registers as a mouse click or finger press in the OS-DPI. The response is set to "Activate" so that the icon or button is selected and activated when pressed.
-6. The second Pointer Handler in the example UI signals "Pointer enter". When the mouse cursor enters into the perimeter of the icon, the cue (which is set to yellow overlay) is activated and the icon turns yellow. 
-7. The last Pointer Handler in the example UI signals "Pointer leave". When the mouse cursor leaves into the perimeter of the icon, the cue is cleared.
+5. Decide what you want the mouse to do.
+*  The first Pointer Handler in the example UI signals "Pointer down". This registers as a mouse click or finger press in the OS-DPI. The response is set to "activate" so that the icon or button is selected and activated when pressed.
+*  The second Pointer Handler in the example UI signals "Pointer enter". When the mouse cursor enters into the perimeter of the icon, the cue (which is set to yellow overlay) is activated and the icon turns yellow. 
+* The last Pointer Handler in the example UI signals "Pointer leave". When the mouse cursor leaves the perimeter of the icon, the cue is cleared.
 
 <img width="474" alt="image" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/fb2479af-f0e8-4c07-868a-c2a1dc153e00">
 
@@ -54,11 +55,20 @@ Follow along with this UI example created by the Project Open team. The intended
 <img width="910" alt="image" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/1523fcf4-f276-413b-936d-efb7298feecd">
 
 
-1. In the Methods tab, select Pointer dwell. This method will activate buttons by hovering over the button for the determined dwell time.
+1. In the Methods tab, select Pointer dwell. This method will activate icons by hovering over the icon for the determined dwell time.
 2. Check the Active box.
 3. You may change the name to anything you like. 
+4. You may also edit the Pointer Handler components to change the debounce time to faster or slower. This will require the user to hover over the icon or button to respond. In the UI example above, all Pointer Handler debounce times are the same. 
+5. Decide what you want the pointer to do.
+*  The first Pointer Handler in the example UI signals "Pointer enter". This registers as a mouse click in the OS-DPI, as the OS-DPI does not distinguish between mouse clicking and eye gaze selection. The response is set to "cue" and "start timer"
+so that the yellow overlay cue appears and the timer for the dwell starts counting.
+*  The second Pointer Handler in the example UI signals "Pointer leave". When the mouse cursor leaves the perimeter of the icon, the cue is cleared.
+* The third Pointer Handler in the example UI signals "Pointer down". This allows the user (or designer) to press down on the mouse to activate an icon.  
+* Lastly, this design has a Timer Handler component. 
 
-<img width="435" alt="image" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/34a3040b-1692-46bf-8466-61783ac7e8b1">
+<img width="474" alt="image" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/1f1177a1-0a4c-4f5c-92de-ada7bfef5006">
+
+***
 
 
 **_Does the intended user use indirect selection?_**

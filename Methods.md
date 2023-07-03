@@ -72,13 +72,12 @@ so that the yellow overlay cue appears and the timer for the dwell starts counti
 
 ***
 
-
-**_Does the intended user use indirect selection?_**
-
-2. Select Mouse - button is activated through direct selection. 
-
 ### Indirect Selection Methods
 
+
+**_Does the intended user use scanning?_**
+
+2. Select Mouse - button is activated through direct selection. 
 1. 2 switch - allows the designer to designate which keys (or series of keys) will activate a button, or sections of buttons through scanning patterns. The default name is "2 switch" but can be renamed.
 
 

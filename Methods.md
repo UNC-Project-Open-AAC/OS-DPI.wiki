@@ -17,6 +17,8 @@ The method that has the blue "Active" box checked will be activated. Multiple me
 <img width="558" alt="image" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/01e5fe2c-0ffa-416b-a922-16f2960dc9ce">
 
 
+***
+
 
 
 ## How to Implement Methods
@@ -27,7 +29,7 @@ First, you will need to decide the access methods you are intending to simulate.
 
 **_Does the intended user use direct selection?_**
 
-Follow along with this UI example created by the Project Open team. The intended user for this design utilizes direct selection (finger touch) as their access method. 
+Follow along with this UI example created by the Project Open team. The intended user for this design utilizes direct selection (mouse) as their access method. 
 
 <img width="933" alt="image" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/ae137feb-a71f-4c69-b8f7-f6a7520ea89d">
 
@@ -41,14 +43,20 @@ Follow along with this UI example created by the Project Open team. The intended
 
 <img width="474" alt="image" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/fb2479af-f0e8-4c07-868a-c2a1dc153e00">
 
+
+***
+
+
 **_Does the intended user use direct selection with a specified dwell time?_**
 
+Follow along with this UI example created by the Project Open team. The intended user for this design utilizes direct selection (eye gaze) as their access method. 
 
-1. Follow the steps above.
-2. Select Pointer dwell. This method will activate buttons by hovering over the button for the determined dwell time.
-2. In the box "Name", we changed the name to Pointer Dwell Home to differentiate it from another pointing method with a quicker dwell time (see discussion below). 
-3. Check the box "Active".
-4. Timers 
+<img width="910" alt="image" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/1523fcf4-f276-413b-936d-efb7298feecd">
+
+
+1. In the Methods tab, select Pointer dwell. This method will activate buttons by hovering over the button for the determined dwell time.
+2. Check the Active box.
+3. You may change the name to anything you like. 
 
 <img width="435" alt="image" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/34a3040b-1692-46bf-8466-61783ac7e8b1">
 

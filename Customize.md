@@ -1,6 +1,27 @@
 # Customize
 
-An opportunity to tweak the appearance of a design further. 
+##### You might want to change the color, size, font or other aspects of your design. Customize is an opportunity to tweak the appearance of a design further. 
+
+#### In [this](https://unc-project-open-aac.github.io/OS-DPI/#halves_v3_colors_7_3_23_23-1) design, the goal was to mimic the colorization of a commercially available layout.
+
+<img width="1277" alt="Screenshot 2023-09-11 at 3 22 30 PM" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/9759da5d-325a-406a-b8f6-30a1c3aa9867">
+
+
+##### To accomplish this, columns were added to the sheet with **#color** and **#font** to specify the background color and font size.
+
+
+<img width="1392" alt="Screenshot 2023-09-11 at 3 27 15 PM" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/d7e222a0-6858-49ea-afb6-ae647e549fb9">
+
+#### The goal of a [different](https://unc-project-open-aac.github.io/OS-DPI/#kb_thirds_v1) design was to change button colors, font sizes, and boldness. 
+
+All the customization is written in CSS, none of the work is in the sheet. 
+
+**CSS** stands for Cascading Style Sheets and is the language used to style an HTML document or a webpage. CSS describes how HTML elements should be displayed.
+
+
+<img width="1280" alt="Screenshot 2023-09-11 at 3 40 24 PM" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/eab687f0-4cf8-4982-8e91-fbe601bb85e3">
+
+These examples show only two ways of customizing the look of a design using the Customize component to incorporate CSS.
 
 ## Properties
 

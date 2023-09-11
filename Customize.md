@@ -4,7 +4,7 @@
 
 #### In [this](https://unc-project-open-aac.github.io/OS-DPI/#halves_v3_colors_7_3_23_23-1) design, the goal was to mimic the colorization of a commercially available layout.
 
-<img width="1277" alt="Screenshot 2023-09-11 at 3 22 30 PM" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/9759da5d-325a-406a-b8f6-30a1c3aa9867">
+![image](https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/af1825b2-6a7d-48d9-b0ad-9f88a14adaba)
 
 
 ##### To accomplish this, columns were added to the sheet with **#color** and **#font** to specify the background color and font size.

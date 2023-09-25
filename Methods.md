@@ -14,7 +14,7 @@ The method that has the blue "Active" box checked will be activated. Multiple me
 
 <br>
 
-<img width="558" alt="image" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/01e5fe2c-0ffa-416b-a922-16f2960dc9ce">
+<img width="720" alt="methods active circled" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/b6b2ba4a-81f3-4994-91a8-0875c2f128c5">
 
 
 ***
@@ -38,11 +38,11 @@ Follow along with this UI example created by the Project Open team. The intended
 3. You may change the name to anything you like. 
 4. You may also edit the Pointer Handler components to change the debounce time to faster or slower. This will require the user to touch and hold (or click and hold) on an icon/button to respond. In the UI example above, all Pointer Handler debounce times are the same. 
 5. Decide what you want the mouse to do by adding and editing Pointer Handlers. Click Add --> Pointer Handler. 
-*  The first Pointer Handler in the example UI signals "Pointer down". This registers as a mouse click or finger press in the OS-DPI. The response is set to "activate" so that the icon or button is selected and activated when pressed.
-*  The second Pointer Handler in the example UI signals "Pointer enter". When the mouse cursor enters into the perimeter of the icon, the cue (which is set to yellow overlay) is activated and the icon turns yellow. 
-* The last Pointer Handler in the example UI signals "Pointer leave". When the mouse cursor leaves the perimeter of the icon, the cue is cleared.
+> *  The first Pointer Handler in the example UI signals "Pointer down". This registers as a mouse click or finger press in the OS-DPI. The response is set to "activate" so that the icon or button is selected and activated when pressed.
+> *  The second Pointer Handler in the example UI signals "Pointer enter". When the mouse cursor enters into the perimeter of the icon, the cue (which is set to yellow overlay) is activated and the icon turns yellow. 
+> * The last Pointer Handler in the example UI signals "Pointer leave". When the mouse cursor leaves the perimeter of the icon, the cue is cleared.
 6. Add a Timer Handler. Click Add --> Timer Handler. 
-* In our example, the signal is set to Timer Complete so that when the user has hovered over the intended icon or button, the timer handler will signal the dwell time threshold has been met and the icon or button can be activated.
+> * In our example, the signal is set to Timer Complete so that when the user has hovered over the intended icon or button, the timer handler will signal the dwell time threshold has been met and the icon or button can be activated.
 
 <img width="474" alt="image" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/fb2479af-f0e8-4c07-868a-c2a1dc153e00">
 

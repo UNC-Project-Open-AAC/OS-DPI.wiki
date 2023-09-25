@@ -6,8 +6,14 @@ The predefined Cue options include:
 
 ### Yellow overlay 
 The display component (e.g., a symbol) is overlayed with yellow.
+
+<img width="480" alt="image" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/a6758425-4ea9-4535-8cf4-7de9085db35f">
+
 ### Red overlay
 The display component (e.g., a symbol) is overlayed with red.  
+
+<img width="480" alt="image" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/91e6e5c2-b864-46bc-aa91-5d2f646e8928">
+
 ### Fill 
 The display component (e.g., a symbol) gradually fills. The fill can be customized by color, direction, opacity, and option to repeat.
 ### Circle 

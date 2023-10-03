@@ -177,4 +177,3 @@ Column”.
 edit an existing Selector. Add a Group by box, Add -->Group By.
 8.	For Group By, select #ComponentName from the dropdown menu. 
 9.	Specify the Cue.
-	

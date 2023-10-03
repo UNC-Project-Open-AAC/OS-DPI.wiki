@@ -1,0 +1,180 @@
+### Simple Patterns Tutorial
+
+##### Here are step-by-step directions to get you started with various scanning patterns in OS-DPI.
+
+First, decide how you want the scanning pattern to operate.
+Examples: 
+1. Every button on the screen gets scanned linearly.
+2. Scanning occurs row by row.
+3. Scanning occurs column by column. 
+4. Scanning occurs in sections (e.g., keyboard, then the control buttons, then the word prediction buttons). 
+> Note: there are countless possibilities and combinations.
+
+##### You might find it helpful to sketch out potential scanning patterns using a tool like [Excalidraw](www.excalidraw.com). Once you have a design in mind, you are ready to start building in OS-DPI.
+
+<img width="480" alt="image" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/27be3620-6468-48c7-9d7c-ed0e93233197">
+
+
+##### For this step-by-step guide, we will be using this [keyboard with word prediction design](https://unc-project-open-aac.github.io/OS-DPI/#keyboard_predict_AE_pattern_examples_1-1). Download and open the file to follow along. 
+
+The spreadsheet for this design is viewable by clicking File --> Save Sheet in the OS-DPI toolbar.
+The spreadsheet is organized into two sheets (1) keyboard; (2) predictions. For a tutorial on 
+setting up a spreadsheet, click [here](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Using-Spreadsheets).
+
+##### Before we get started, let’s get oriented with the design.
+
+There are several layout components for this keyboard with word prediction design: 
+1.	Display (or Message Window)
+2.	Word Prediction grid (i.e., ‘grid predict’)
+3.	Keyboard grid with letters and controls (i.e., ‘grid kb’)
+4.	Button (i.e., ‘Button spacebar)
+
+ 
+<img width="765" alt="Screenshot 2023-10-03 at 3 32 47 PM" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/eccbef69-35f1-4b9b-8f58-5a98d9cb893a">
+
+
+This simple keyboard UI supports use of word prediction, toggling between upper and lower 
+case, adding spaces, and clearing the display. The example is used to emulate multiple scanning 
+patterns, including: 
+
+1.	Scanning Pattern #1 – Every Button Linearly 
+2.	Scanning Pattern #2 –  Keyboard Then Word Prediction
+3.	Scanning Pattern #3 – Keyboard Row by Row
+4.	Scanning Pattern #4 – Grouped Components
+
+### **Scanning Pattern #1 “Linear”**
+ 
+Scanning Pattern #1 enables 2-switch scanning and scans each location on the screen one by one. The scanning pattern starts in the first location in the word prediction grid and then moves linearly through all parts of the layout in this example UI. 
+
+For a more detailed explanation on the settings refer to the Wiki pages [Cues](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Cues) and [Methods](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Methods).
+ 
+
+
+To achieve this scanning pattern:
+
+1.	Click on Patterns tab.
+2.	You can edit any of the pre-loaded patterns, but for this tutorial we will edit “None”.
+3.	Click on None.
+4.	In the Name box, type ‘Linear’.
+5.	Check Default box. Note: This Default pattern will be referenced in the Methods tab. 
+6.	Specify a preferred Cue (e.g., yellow overlay). Note: The Default Cue is specified in the 
+Cues tab. Cue options can be expanded using Cascading Style Sheets (CSS).
+7.	Click on Methods tab.
+8.	Click on Switch.
+9.	Check Default box.
+10.	For this example, we are enabling 2-switch (i.e., 2-key) scanning.  The Key Handler(s) 
+define the signals, keys, conditions and responses used. The Key signal dropdown 
+defines if activation is on the key being released (e.g., Key Up) or when depressed (e.g., 
+Key Down). The Keys dropdown defines the key associated with the specified Responses 
+(e.g., next, activate) and any Conditions that must be met. 
+a.	
+Video tutorial of above steps:
+
+
+?
+SCANNING PATTERN #2
+Next, let’s look at the steps to create a scanning pattern that scans the 
+keyboard (letter-by-letter) and then scans the word prediction bar. 
+
+ 
+
+To achieve this scanning pattern:
+
+1.	Click on Patterns tab.
+2.	You can edit any of the pre-loaded patterns, but for this tutorial we will edit None.
+3.	Click on None.
+4.	In the Name box, type Keyboard then Prediction.
+5.	Check Default box.
+6.	Specify a preferred Cue (e.g., yellow overlay). Note: The Default Cue is specified in the 
+Cues tab. Cue options can be expanded using Cascading Style Sheets (CSS).
+
+This scanning pattern differs from the previous one that we walked through. In this pattern, we 
+need to specify the components of the screen to be scanned by adding Selectors to the pattern. 
+The example UI includes a keyboard grid with letters and controls, a word prediction grid, and a 
+space button. We will define a pattern using Selectors to first scan the keyboard grid, then space 
+bar, then word prediction grid. For this design we need 3 different Selectors. 
+
+1.	Click on Add --> Selector. Repeat one more time so that you have a total of 3 Selectors. 
+2.	We are only using the Filter in this design, not the Group By or Order By pieces. Those 
+can be deleted by clicking on each, then Edit --> Delete.
+3.	Add a Filter by clicking on Add --> Filter.
+4.	In the Filter box, type #ComponentName = 'kb'. “#ComponentName” is a built-in Filter in 
+the OS-DPI which specifies the Name property of the component. Here, “kb” stands for 
+keyboard as it was named “kb” in Layout. (see below)
+
+ 
+5.	In the second Selector box, add another Filter.
+6.	In the Filter box, type #ComponentName = 'spacebar'. In this example layout, the 
+spacebar was defined as a separate 'Button” component, separate from the keyboard 
+and word prediction grids.
+7.	In the third Selector box, add another Filter.
+8.	In the Filter box, type #ComponentName = 'predict'.
+
+Video tutorial of above steps:
+
+SCANNING PATTERN #3
+Next, we will look at how to create a scanning pattern that scans the 
+keyboard grid (row-by-row), then the spacebar button, then the word 
+prediction grid. 
+
+
+ 
+
+To achieve this scanning pattern:
+
+1.	Click on Patterns tab.
+2.	You can edit any of the pre-loaded patterns, but for this tutorial we will edit “Row 
+Column”.
+3.	Click on Row Column.
+4.	In the Name box, type Keyboard with Rows then Prediction.
+5.	Check Default box.
+6.	Specify the Cue according to your own design.
+
+Just like Scanning Pattern #2 described previously, this pattern requires the use of Selectors to 
+determine areas of the screen to be scanned. For this design we again need 3 different 
+Selectors. 
+
+1.	Click on Add --> Selector. Repeat once more for a total of 3 Selectors. 
+2.	Add a Filter by clicking on Add --> Filter.
+3.	In the Filter box, type #ComponentName = 'kb'. 
+4.	Group By – from the dropdown box select #row.
+5.	Specify the Cue according to your own design. You may decide to make the Cues differ 
+so that components are highlighted in different colors. For example, make the Cue for 
+the keyboard yellow and the other cue red. 
+
+ 
+
+6.	In the next Filter box, type #ComponentName = 'spacebar'. 
+7.	In the third Selector box, add another Filter.
+8.	In the Filter box, type #ComponentName = 'predict'.
+NOTE: If you wanted the screen to scan the keyboard grid, then the word prediction grid,
+o	First Selector Filter #ComponentName = ‘kb’
+o	Second Selector Filter #ComponentName = ‘spacebar’
+o	Third Selector Filter #ComponentName = ‘predict’
+
+
+SCANNING PATTERN #4
+Last, we will look at how to create a scanning pattern that scans groups 
+of components within the design. The defined groups include word 
+prediction, keyboard and space. 
+ 
+ 
+
+For this design, we want the keyboard to be scanned as a group, then the spacebar, and then 
+the word prediction grid as a group. 
+
+
+To achieve this scanning pattern:
+
+1.	Click on Patterns tab.
+2.	You can edit any of the pre-loaded patterns, but for this tutorial we will edit “Row 
+Column”.
+3.	Click on Row Column.
+4.	In the Name box, type Components.
+5.	Check Default box.
+6.	Specify the Cue according to your own design.
+7.	You will need a Selector box and a Group By box. Add a Selector box, Add --> Selector, or 
+edit an existing Selector. Add a Group by box, Add -->Group By.
+8.	For Group By, select #ComponentName from the dropdown menu. 
+9.	Specify the Cue.
+	

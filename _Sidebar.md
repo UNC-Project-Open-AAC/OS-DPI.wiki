@@ -19,3 +19,4 @@
 ### Tutorials
 
 - [Create a simple grid](Tutorial-to-Create-a-Simple-Grid-plus-Display-Bar)
+- [Sample scanning patterns](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Patterns-Tutorial)

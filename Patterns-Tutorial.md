@@ -1,4 +1,5 @@
 ### Simple Patterns Tutorial
+(NOTE: THIS DOCUMENT IS IN PROGRESS)
 
 ##### Here are step-by-step directions to get you started with various scanning patterns in OS-DPI.
 

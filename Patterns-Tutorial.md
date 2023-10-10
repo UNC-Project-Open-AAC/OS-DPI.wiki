@@ -47,7 +47,9 @@ patterns, including:
  
 Scanning Pattern #1 enables 2-switch scanning and scans each location on the screen one by one. As illustrated in the screenshot below (icon "a" is scanned first and has a yellow cue), the scanning pattern starts in the first location in the word prediction grid and then moves linearly through all parts of the layout in this example UI. 
  
-<img width="480" alt="image" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/af7c8872-9066-47f1-a799-651c74f7e503">
+<img width="722" alt="Screenshot 2023-10-10 at 2 34 48 PM" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/8cc428bc-a8c9-4570-9a15-ed2d47ddd94b">
+
+
 
 To achieve Scanning Pattern #1:
 
@@ -76,7 +78,7 @@ Video tutorial of above steps: [link needed]
 Next, let’s look at the steps to create a scanning pattern that scans the 
 keyboard (letter-by-letter) and then scans the word prediction bar. 
 
-<img width="480" alt="image" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/5e023d23-2f5d-496d-892b-d8209d2bf51b">
+<img width="704" alt="Screenshot 2023-10-10 at 2 28 51 PM" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/1b2eade0-8ad7-4ada-9ac7-39a4d6a00ec0">
 
 To achieve this scanning pattern:
 

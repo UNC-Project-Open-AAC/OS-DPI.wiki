@@ -26,7 +26,7 @@ setting up a spreadsheet, click [here](https://github.com/UNC-Project-Open-AAC/O
 
 There are several layout components for this keyboard with word prediction design: 
 1.	Display (or Message Window)
-2.	Word Prediction grid (i.e., ‘grid predict’)
+2.	Word prediction grid (i.e., ‘grid predict’)
 3.	Keyboard grid with letters and controls (i.e., ‘grid kb’)
 4.	Button (i.e., ‘Button spacebar)
 
@@ -43,24 +43,23 @@ patterns, including:
 3.	Scanning Pattern #3 – Keyboard Row by Row
 4.	Scanning Pattern #4 – Grouped Components
 
-### **Scanning Pattern #1 “Linear”**
+### **Scanning Pattern #1 - “Linear”**
  
-Scanning Pattern #1 enables 2-switch scanning and scans each location on the screen one by one. The scanning pattern starts in the first location in the word prediction grid and then moves linearly through all parts of the layout in this example UI. 
-
-For a more detailed explanation on the settings refer to the Wiki pages [Cues](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Cues) and [Methods](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Methods).
+Scanning Pattern #1 enables 2-switch scanning and scans each location on the screen one by one. As illustrated in the screenshot below (icon "a" is scanned first and has a yellow cue), the scanning pattern starts in the first location in the word prediction grid and then moves linearly through all parts of the layout in this example UI. 
  
+<img width="480" alt="image" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/af7c8872-9066-47f1-a799-651c74f7e503">
 
-
-To achieve this scanning pattern:
+To achieve Scanning Pattern #1:
 
 1.	Click on Patterns tab.
 2.	You can edit any of the pre-loaded patterns, but for this tutorial we will edit “None”.
 3.	Click on None.
 4.	In the Name box, type ‘Linear’.
-5.	Check Default box. Note: This Default pattern will be referenced in the Methods tab. 
-6.	Specify a preferred Cue (e.g., yellow overlay). Note: The Default Cue is specified in the 
-Cues tab. Cue options can be expanded using Cascading Style Sheets (CSS).
-7.	Click on Methods tab.
+5.	Check Default box. 
+> Note: This Default pattern will be referenced in the [Methods](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Methods) tab. 
+6.	Specify a preferred [Cue](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Cues) (e.g., yellow overlay). 
+> Note: The Default Cue is specified in the Cues tab. Cue options can be expanded using [Cascading Style Sheets](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Customize) (CSS). For a more detailed explanation on the Cues and Methods settings refer to the Wiki pages [Cues](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Cues) and [Methods](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Methods).
+7.	Click on Methods tab. In a new design, there are default Methods for your use. However, these are totally customizable. The default Methods can be deleted and replaced, or adapted to fit your design. For this simple patterns tutorial, we are adapting a default Method. 
 8.	Click on Switch.
 9.	Check Default box.
 10.	For this example, we are enabling 2-switch (i.e., 2-key) scanning.  The Key Handler(s) 
@@ -68,11 +67,10 @@ define the signals, keys, conditions and responses used. The Key signal dropdown
 defines if activation is on the key being released (e.g., Key Up) or when depressed (e.g., 
 Key Down). The Keys dropdown defines the key associated with the specified Responses 
 (e.g., next, activate) and any Conditions that must be met. 
-a.	
-Video tutorial of above steps:
+	
+Video tutorial of above steps: [link needed]
 
 
-?
 SCANNING PATTERN #2
 Next, let’s look at the steps to create a scanning pattern that scans the 
 keyboard (letter-by-letter) and then scans the word prediction bar. 
@@ -111,7 +109,7 @@ and word prediction grids.
 7.	In the third Selector box, add another Filter.
 8.	In the Filter box, type #ComponentName = 'predict'.
 
-Video tutorial of above steps:
+Video tutorial of above steps: [link needed]
 
 SCANNING PATTERN #3
 Next, we will look at how to create a scanning pattern that scans the 

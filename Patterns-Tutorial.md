@@ -92,66 +92,44 @@ Follow these steps to add **Selectors** to the **Pattern**:
 3.	Add a **Filter** by clicking on **Add**, then **Filter**.
 4.	In the **Filter** box, type _#ComponentName = 'kb'_. “#ComponentName” is a built-in **Filter** in the OS-DPI which specifies the Name property of the component. Here, _kb_ stands for keyboard as it was named _kb_ in Layout. (see screenshot below)
 
- 
-<img width="432" alt="image" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/b02a520b-dfd0-4423-89f7-279dea41fe31">
+<img width="804" alt="Screenshot 2023-10-13 at 2 26 35 PM" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/32139dc7-df5e-4f85-86e7-e277f0e5c1e1">
 
-
-5.	In the second Selector box, add another Filter.
-6.	In the Filter box, type #ComponentName = 'spacebar'. In this example layout, the 
-spacebar was defined as a separate 'Button” component, separate from the keyboard 
-and word prediction grids.
-7.	In the third Selector box, add another Filter.
-8.	In the Filter box, type #ComponentName = 'predict'.
+5.	In the second **Selector** box, add another **Filter**.
+6.	In the **Filter** box, type _#ComponentName = 'spacebar'_. In this example layout, the spacebar was defined as a separate **Button** component, separate from the keyboard and word prediction grids.
+7.	In the third **Selector** box, add another **Filter**.
+8.	In the **Filter** box, type _#ComponentName = 'predict'_.
 
 Video tutorial of above steps: [link needed]
 
 SCANNING PATTERN #3
-Next, we will look at how to create a scanning pattern that scans the 
-keyboard grid (row-by-row), then the spacebar button, then the word 
-prediction grid. 
+Next, we will look at how to create a scanning pattern that scans the keyboard grid (row-by-row instead of letter-by-letter as we did previously), then the spacebar button, then the word prediction grid. 
 
-
- 
 
 To achieve this scanning pattern:
 
-1.	Click on Patterns tab.
-2.	You can edit any of the pre-loaded patterns, but for this tutorial we will edit “Row 
-Column”.
-3.	Click on Row Column.
-4.	In the Name box, type Keyboard with Rows then Prediction.
-5.	Check Default box.
-6.	Specify the Cue according to your own design.
+1.	Click on **Patterns** tab.
+2.	You can edit any of the pre-loaded patterns, but for this tutorial we will edit **Row Column**. Click on **Row Column**.
+4.	In the **Name** box, type _Keyboard with Rows then Prediction_.
+5.	Check **Default** box.
+6.	Specify the **Cue** according to your own design.
 
-Just like Scanning Pattern #2 described previously, this pattern requires the use of Selectors to 
-determine areas of the screen to be scanned. For this design we again need 3 different 
-Selectors. 
+Just like Scanning Pattern #2 described previously, this pattern requires the use of **Selectors** to 
+determine areas of the screen to be scanned. For this design we again need 3 different **Selectors**. 
 
-1.	Click on Add --> Selector. Repeat once more for a total of 3 Selectors. 
-2.	Add a Filter by clicking on Add --> Filter.
-3.	In the Filter box, type #ComponentName = 'kb'. 
-4.	Group By – from the dropdown box select #row.
-5.	Specify the Cue according to your own design. You may decide to make the Cues differ 
-so that components are highlighted in different colors. For example, make the Cue for 
-the keyboard yellow and the other cue red. 
-
- 
-
-6.	In the next Filter box, type #ComponentName = 'spacebar'. 
-7.	In the third Selector box, add another Filter.
-8.	In the Filter box, type #ComponentName = 'predict'.
-NOTE: If you wanted the screen to scan the keyboard grid, then the word prediction grid,
-o	First Selector Filter #ComponentName = ‘kb’
-o	Second Selector Filter #ComponentName = ‘spacebar’
-o	Third Selector Filter #ComponentName = ‘predict’
-
+1.	Click on **Add**, then **Selector**. Repeat for a total of 3 **Selectors**. 
+2.	Add a **Filter** by clicking on **Add**, then **Filter**.
+3.	In the **Filter** box, type _#ComponentName = 'kb'_. 
+4.	**Group By** – from the dropdown box select #row.
+5.	Specify the **Cue** according to your own design. You may decide to make the **Cues** differ so that components are highlighted in different colors. For example, make the **Cue** for the keyboard yellow and the other cues red. 
+6.	In the next **Filter** box, type _#ComponentName = 'spacebar'_. 
+7.	In the third **Selector** box, add another **Filter**.
+8.	In the **Filter** box, type _#ComponentName = 'predict'_.
+NOTE: The order of the Filters determines the order of scanning components. 
 
 SCANNING PATTERN #4
-Last, we will look at how to create a scanning pattern that scans groups 
-of components within the design. The defined groups include word 
-prediction, keyboard and space. 
+Last, we will look at how to create a scanning pattern that scans groups of components within the design. The defined groups include word prediction, keyboard and space. 
  
- 
+
 
 For this design, we want the keyboard to be scanned as a group, then the spacebar, and then 
 the word prediction grid as a group. 

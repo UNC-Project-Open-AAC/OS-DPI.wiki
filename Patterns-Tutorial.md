@@ -133,6 +133,7 @@ Lastly, we will look at how to create a scanning pattern that scans groups of co
  
 For this design, we want the keyboard to be scanned as a group, then the spacebar, and lastly the word prediction row as a group. 
 
+<img width="823" alt="Screenshot 2023-10-13 at 3 12 08 PM" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/2ecc08c1-79a0-4eaa-9a49-218eb6722321">
 
 
 To achieve this scanning pattern:

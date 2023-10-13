@@ -65,7 +65,7 @@ To achieve Scanning Pattern #1:
 Video tutorial of above steps: [link needed]
 
 
-### **SCANNING PATTERN #2**
+### **Scanning Pattern #2**
 
 Next, let’s look at the steps to create a scanning pattern that scans the keyboard (letter-by-letter) and then scans the word prediction bar. 
 
@@ -101,7 +101,7 @@ Follow these steps to add **Selectors** to the **Pattern**:
 
 Video tutorial of above steps: [link needed]
 
-### **SCANNING PATTERN #3**
+### **Scanning Pattern #3**
 Next, we will look at how to create a scanning pattern that scans the keyboard grid (row-by-row instead of letter-by-letter as we did previously), then the spacebar button, then the word prediction grid. 
 
 <img width="806" alt="Screenshot 2023-10-13 at 2 55 57 PM" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/25030606-f992-4829-8df8-c0a6571f58fc">
@@ -127,11 +127,12 @@ Just like Scanning Pattern #2 described previously, this pattern requires the us
 8.	In the **Filter** box, type _#ComponentName = 'predict'_.
 NOTE: The order of the Filters determines the order of scanning components. 
 
-### **SCANNING PATTERN #4**
+### **Scanning Pattern #4**
 
-Last, we will look at how to create a scanning pattern that scans groups of components within the design. The defined groups include (1) word prediction, (2) keyboard and (3) space. 
+Lastly, we will look at how to create a scanning pattern that scans groups of components within the design. The defined groups include (1) word prediction, (2) keyboard and (3) space. 
  
 For this design, we want the keyboard to be scanned as a group, then the spacebar, and lastly the word prediction row as a group. 
+
 
 
 To achieve this scanning pattern:

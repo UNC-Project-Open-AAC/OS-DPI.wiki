@@ -5,7 +5,6 @@ This is a running list of terms that are being used or proposed for use in the O
 Term | Definition | Example
 --| -- | -- |
 **[[Audio]]** | Customizable component within Layout. Compatible formats are: mp4, ogg, webM, WAV.
-**Abbreviation expansion** | Feature where one types in an abbreviation and the program automatically expands it.
 **[[Action]]** | A user-initiated event. | Pressing a Button in a named control (the origin) will trigger changes to the state (an update) if any given conditions are met. 
 **[[Button]]** | A minimally customizable component within Layout. Can customize the button's label, scale, and background color.
 **CSS** (cascading style sheets) | A style sheet language used for creating a document written in a markup language such as HTML. | [CSS examples and tutorial](https://www.w3schools.com/css/default.asp) 

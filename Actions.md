@@ -23,7 +23,11 @@ In the design pictured below there are two **Actions** defined.
 
 1. Click on **Add** > **Action** 
 
-2. Fill in the **Origin** box. Origin refers to where the action originates in the design (e.g., layout, grid, homepage).
+2. Fill in the **Origin** box. Origin refers to where the action originates in the design (e.g., layout, grid, homepage) and the **_Name_** that you have given that component. 
+
+> Example: If you want the Action to originate in a grid that you have named "Core". Then in the box for Origin, you would type _core_. 
+
+<img width="480" alt="image" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/ecd0c3f0-d950-4e93-9f2c-5ac91dd65d26">
 
 3. Fill in the **State** box. State refers to shared variables (i.e., a variable that is shared among controls. State variables start with $ symbol (e.g., $Display). A single **Action** can have multiple **States**. To add more **States**, click **Add** > **Update**.
 

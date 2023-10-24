@@ -1,5 +1,4 @@
 ### Simple Patterns Tutorial
-(NOTE: THIS DOCUMENT IS IN PROGRESS)
 
 **There are countless ways to simulate scanning patterns in OS-DPI. Here are step-by-step directions to get you started with a few sample scanning patterns.**
 
@@ -10,7 +9,7 @@ Examples:
 3. Scanning occurs column by column. 
 4. Scanning occurs in sections (e.g., keyboard, then the control buttons, then the word prediction buttons). 
 
-**You might find it helpful to sketch out potential scanning patterns using a tool like [Excalidraw](www.excalidraw.com). **
+**You might find it helpful to sketch out potential scanning patterns using a tool like [Excalidraw](www.excalidraw.com).**
 
 For this step-by-step guide, we will be using this [keyboard with word prediction design](https://unc-project-open-aac.github.io/OS-DPI/#keyboard_predict_AE_pattern_examples_1-1) **(pictured below)**. Download and open the file to follow along. 
 

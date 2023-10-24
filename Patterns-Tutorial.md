@@ -1,7 +1,7 @@
 ### Simple Patterns Tutorial
 (NOTE: THIS DOCUMENT IS IN PROGRESS)
 
-#### There are countless ways to simulate scanning patterns in OS-DPI. Here are step-by-step directions to get you started with a few sample scanning patterns.
+**There are countless ways to simulate scanning patterns in OS-DPI. Here are step-by-step directions to get you started with a few sample scanning patterns.**
 
 First, decide how you want the scanning pattern to operate.
 Examples: 
@@ -10,16 +10,16 @@ Examples:
 3. Scanning occurs column by column. 
 4. Scanning occurs in sections (e.g., keyboard, then the control buttons, then the word prediction buttons). 
 
-##### You might find it helpful to sketch out potential scanning patterns using a tool like [Excalidraw](www.excalidraw.com). 
+**You might find it helpful to sketch out potential scanning patterns using a tool like [Excalidraw](www.excalidraw.com). **
+
+For this step-by-step guide, we will be using this [keyboard with word prediction design](https://unc-project-open-aac.github.io/OS-DPI/#keyboard_predict_AE_pattern_examples_1-1) **(pictured below)**. Download and open the file to follow along. 
 
 <img width="480" alt="image" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/27be3620-6468-48c7-9d7c-ed0e93233197">
-
-##### For this step-by-step guide, we will be using this [keyboard with word prediction design](https://unc-project-open-aac.github.io/OS-DPI/#keyboard_predict_AE_pattern_examples_1-1). Download and open the file to follow along. 
 
 The spreadsheet for this design is viewable by clicking **File**, then **Save Sheet** in the OS-DPI toolbar.
 You will see that the spreadsheet is organized into two sheets (1) keyboard; (2) predictions. The keyboard sheet is where the content for the keyboard is arranged. On the predictions sheet, we've listed possible word predictions that will populate in the design. Check out [this link](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Using-Spreadshets).
 
-##### Before we start, let’s get oriented with the design.
+### **Let’s get oriented with the design.**
 
 There are several layout components for this keyboard with word prediction design: 
 1.	Display (or Message Window)
@@ -79,7 +79,7 @@ To achieve this scanning pattern:
 5.	Check **Default** box to be sure that this pattern is activated. You may have other scanning patterns loaded into the design, but the one specified as **Default** will be activated. 
 6.	Specify a preferred **Cue** (e.g., yellow overlay). 
 
-##### This scanning pattern differs from Scanning Pattern #1 because in this pattern, we need to specify the components of the screen to be scanned by adding **Selectors** to the pattern. 
+_**This scanning pattern differs from Scanning Pattern #1 because in this pattern, we need to specify the components of the screen to be scanned by adding Selectors to the pattern.**_
 
 The example UI includes a keyboard grid with letters and controls, a word prediction grid, and a 
 space button. We will define a **Pattern** using **Selectors** to first scan the keyboard grid, then space 
@@ -115,7 +115,7 @@ To achieve this scanning pattern:
 5.	Check **Default** box.
 6.	Specify the **Cue** according to your own design.
 
-Just like Scanning Pattern #2 described previously, this pattern requires the use of **Selectors** to determine areas of the screen to be scanned. For this design we again need 3 different **Selectors**. 
+_Just like Scanning Pattern #2 described previously, this pattern requires the use of **Selectors** to determine areas of the screen to be scanned. For this design we again need 3 different **Selectors**._
 
 1.	Click on **Add**, then **Selector**. Repeat for a total of 3 **Selectors**. 
 2.	Add a **Filter** by clicking on **Add**, then **Filter**.

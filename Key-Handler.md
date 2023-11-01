@@ -1,14 +1,12 @@
 # Key Handler
 
-Description goes here
+Map browser keyboard events into Responses.
 
 ## Properties
 
 ### Signal
-Select
-
-### Debounce
-Float
+* Key up
+* Key down
 
 ## Components you may add
 

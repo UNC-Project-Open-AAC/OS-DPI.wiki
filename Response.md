@@ -20,5 +20,7 @@ Possible responses include:
 	* [[Response]]
 * [[Pointer Handler]]
 	* [[Response]]
+* [[Socket Handler]]
+	* [[Response]]
 * [[Timer Handler]]
 	* [[Response]]

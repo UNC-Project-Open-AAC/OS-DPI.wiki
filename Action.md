@@ -25,3 +25,5 @@ Origin refers to where the action originates in the design (e.g., layout, grid, 
 	* The Cues that fill depend on a [[Timer]] to enable them to gradually fill and then trigger an [[Action]].
 * [[Cue Fill]]
 	* The Cues that fill depend on a [[Timer]] to enable them to gradually fill and then trigger an [[Action]].
+* [[Socket Handler]]
+	* Allow communicating with an external service via a [WebSocket](https://developer.mozilla.org/en-US/docs/Web/API/WebSocket). Each time

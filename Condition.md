@@ -1,6 +1,5 @@
 # Condition
-
-Description goes here
+The expression is tested on every occurance of the event. If it is false, zero, or empty the Handler will ignore the event.
 
 ## Properties
 

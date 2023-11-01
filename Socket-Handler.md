@@ -12,9 +12,8 @@ an [[Action]] updates the named [[State]] variable the external service will rec
 }
 ```
 
-The service may respond with a UTF-8 JSON encoded message that will be passed to the [[Actions]] as
-[[Fields]] if
-the [Response](Responses) is **emit**. Other responses will ignore the returned values.
+The service may send data back to OS-DPI with a UTF-8 JSON encoded message. Simple values in the JSON will
+be passed as Fields. Arrays of Objects will be prepended to the Content as new Rows of data.
 
 ## Properties
 

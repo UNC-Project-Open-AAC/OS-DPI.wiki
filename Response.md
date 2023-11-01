@@ -9,6 +9,8 @@ The Response describes what the Handler should do when the browser event occurs 
 Any number of [[Response]] components.
 
 ## Backlinks
+* [[Response]]
+	* Any number of [[Response]] components.
 * [[Key Handler]]
 	* [[Response]]
 * [[Pointer Handler]]

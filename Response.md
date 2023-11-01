@@ -6,7 +6,14 @@ The Response describes what the Handler should do when the browser event occurs 
 
 ### Responses
 
-Any number of [[Response]] components.
+Possible responses include:
+* **none**: do nothing
+* **cue**: apply the [Cue](Cues) to the current button or [[Group]]
+* **clear cue**: clear all [[Cues]]
+* **activate**: instruct the active [Pattern](Patterns) to press the current button or enter the current [[Group]]
+* **next**: instruct the [Pattern](Patterns) to move to the next choice
+* **emit**: emit the low-level event so that it can be processed by [[Actions]]
+* **start timer**: active the given [[Timer]]
 
 ## Backlinks
 * [[Response]]

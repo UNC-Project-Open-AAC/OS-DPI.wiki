@@ -1,11 +1,12 @@
 # Response
 
-Description goes here
+The Response describes what the Handler should do when the browser event occurs and all the Conditions are satisfied.
 
 ## Properties
 
-### Response
-TypeSelect
+### Responses
+
+Any number of [[Response]] components.
 
 ## Backlinks
 * [[Key Handler]]

@@ -1,7 +1,7 @@
 # Socket Handler
 
 Allow communicating with an external service via a [WebSocket](https://developer.mozilla.org/en-US/docs/Web/API/WebSocket). Each time
-an [[Action]] updates the named [[State]] variable the external service will receive the following in a UTF-8 JSON encoded message:
+an [[Action]] updates the named State variable the external service will receive the following in a UTF-8 JSON encoded message:
 ```
 {
   method: string -- the name of the Method
@@ -18,7 +18,7 @@ be passed as Fields. Arrays of Objects will be prepended to the Content as new R
 ## Properties
 
 ### State Name
-The [[State]] variable that will trigger sending a message to the external process.
+The State variable that will trigger sending a message to the external process.
 
 ### URL
 The [URL](https://developer.mozilla.org/en-US/docs/Web/API/URL) of the external process.

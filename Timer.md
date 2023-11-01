@@ -11,6 +11,8 @@ Float
 String
 
 ## Backlinks
+* [[Response]]
+	* **start timer**: active the given [[Timer]]
 * [[Method]]
 	* [[Timer]]
 * [[Cue Circle]]

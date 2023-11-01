@@ -16,8 +16,6 @@ Possible responses include:
 * **start timer**: active the given [[Timer]]
 
 ## Backlinks
-* [[Response]]
-	* Any number of [[Response]] components.
 * [[Key Handler]]
 	* [[Response]]
 * [[Pointer Handler]]

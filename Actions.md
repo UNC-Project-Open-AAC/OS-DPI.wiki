@@ -60,6 +60,3 @@ predict | $prefix | $Display$prefix | replace_last(#label + ' ')''
 ## Backlinks
 * [[Response]]
 	* **emit**: emit the low-level event so that it can be processed by [[Actions]]
-* [[Socket Handler]]
-	* The service may respond with a UTF-8 JSON encoded message that will be passed to the [[Actions]] as
-the [Response](Responses) is **emit**. Other responses will ignore the returned values.

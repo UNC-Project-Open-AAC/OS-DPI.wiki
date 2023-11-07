@@ -13,11 +13,14 @@ Let's take a look at different ways a design can be customized.
 
 ### Make the spreadsheet do the work
 
-In [this](https://unc-project-open-aac.github.io/OS-DPI/#halves_v3_colors_7_3_23_23-1) design, the goal was to mimic the colorization of a commercially available layout. 
+In the design below, the goal was to mimic the colorization of a commercially available layout. 
 
-![image](https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/af1825b2-6a7d-48d9-b0ad-9f88a14adaba)
+<img width="772" alt="colored buttons" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/1d34bced-f230-4715-904c-70fe992d80b9">
+
+
 
 To accomplish this, columns were added to the spreadsheet with the fields **#color** and **#font** to specify the background color and font size.
+
 
 <img width="1392" alt="Screenshot 2023-09-11 at 3 27 15 PM" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/d7e222a0-6858-49ea-afb6-ae647e549fb9">
 
@@ -27,14 +30,14 @@ To accomplish this, columns were added to the spreadsheet with the fields **#col
 
 ### Harness the power of CSS
 
-The goal of a [different](https://unc-project-open-aac.github.io/OS-DPI/#kb_thirds_v1) design was to change button colors, font sizes, and boldness. 
+For the below UI, the Project Open team member wanted to change button colors, font sizes, and be able to bold some text. You can see in the screenshot below that all customization is written in CSS, none of the work is in the spreadsheet. 
 
-All the customization is written in CSS, none of the work is in the sheet. 
+<img width="783" alt="Screenshot 2023-11-07 at 4 03 32 PM" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/c51b9bc8-47f9-4a71-a60c-2f866ca014a9">
 
 
-<img width="1280" alt="Screenshot 2023-09-11 at 3 40 24 PM" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/eab687f0-4cf8-4982-8e91-fbe601bb85e3">
 
-These examples show only two ways of customizing the look of a design using the Customize component to incorporate CSS.
+
+These examples show only two ways of customizing the look of a design using the Customize component and incorporating CSS. CSS is a powerful tool with endless opportunities to customize the look of a UI.
 
 ## Properties
 

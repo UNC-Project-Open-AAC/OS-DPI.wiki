@@ -7,16 +7,16 @@ In [this](https://unc-project-open-aac.github.io/OS-DPI/#halves_v3_colors_7_3_23
 ![image](https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/af1825b2-6a7d-48d9-b0ad-9f88a14adaba)
 
 
-##### To accomplish this, columns were added to the sheet with **#color** and **#font** to specify the background color and font size.
+**To accomplish this, columns were added to the sheet with **#color** and **#font** to specify the background color and font size.**
 
 
 <img width="1392" alt="Screenshot 2023-09-11 at 3 27 15 PM" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/d7e222a0-6858-49ea-afb6-ae647e549fb9">
 
-#### The goal of a [different](https://unc-project-open-aac.github.io/OS-DPI/#kb_thirds_v1) design was to change button colors, font sizes, and boldness. 
+The goal of a [different](https://unc-project-open-aac.github.io/OS-DPI/#kb_thirds_v1) design was to change button colors, font sizes, and boldness. 
 
 All the customization is written in CSS, none of the work is in the sheet. 
 
-**CSS** stands for Cascading Style Sheets and is the language used to style an HTML document or a webpage. CSS describes how HTML elements should be displayed.
+**CSS** stands for Cascading Style Sheets and is the language used to style an HTML document or a webpage. CSS describes how HTML elements should be displayed. There are many resources on the web that you can use to learn more about CSS. You can start with Google or this [resource](https://www.w3schools.com/Css/).
 
 
 <img width="1280" alt="Screenshot 2023-09-11 at 3 40 24 PM" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/eab687f0-4cf8-4982-8e91-fbe601bb85e3">

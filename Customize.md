@@ -1,6 +1,6 @@
 # Customize
 
-You might want to change the color, size, font or other aspects of your design. Customize is an opportunity to tweak the appearance of a design further, often using **CSS** (Cascading Style Sheets). This is an advanced tool for those who are interested in delving into the world of CSS. **CSS** is the language used to style an HTML document or a webpage. CSS describes how HTML elements should be displayed. 
+You might want to change the color, size, font or other aspects of your design. Customize is an opportunity to tweak the appearance of a design further, often using **CSS** (Cascading Style Sheets). This is an advanced tool for those who are interested in diving into the world of CSS. **CSS** is the language used to style an HTML document or a webpage. It describes how HTML elements should be displayed. 
 
 We will provide a few examples, but know that there are **_many_** resources out there to get you going. 
 
@@ -28,16 +28,27 @@ To accomplish this, columns were added to the spreadsheet with the fields **#col
 
 
 
+***
+
 ### Harness the power of CSS
 
 For the below UI, the Project Open team member wanted to change button colors, font sizes, and be able to bold some text. You can see in the screenshot below that all customization is written in CSS, none of the work is in the spreadsheet. 
 
 <img width="783" alt="Screenshot 2023-11-07 at 4 03 32 PM" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/c51b9bc8-47f9-4a71-a60c-2f866ca014a9">
 
+For the UI below, a team member used this CSS reference to change the shape of the buttons to circles, and to modify the border radius. 
 
+<img width="492" alt="Screenshot 2023-11-07 at 4 45 01 PM" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/d4a7eaaa-95d9-4ca0-b5cf-99a68529befa">
+
+
+Below is a screenshot of the final UI showing the rounded buttons. 
+
+<img width="773" alt="Screenshot 2023-11-07 at 4 41 04 PM" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/f005e42f-0c3d-48b3-8407-698fa029915a">
 
 
 These examples show only two ways of customizing the look of a design using the Customize component and incorporating CSS. CSS is a powerful tool with endless opportunities to customize the look of a UI.
+
+
 
 ## Properties
 

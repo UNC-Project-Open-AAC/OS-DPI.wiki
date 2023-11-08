@@ -33,7 +33,7 @@ Term | Definition | Example
 **[Speech](../Speech)** | A component in Layout that allows the designer to program speech into the design.
 **[Stack](../Stack)** | Located in the Layout tab, elements are placed adjacent either in a row or column. 
 **State variable** | A variable that is shared among controls. Their names start with $ symbol. | $Display
-**[Tab Control](../Tab Control)** | Layout component that allows the designer to create one design with multiple tabs to toggle between.
+**[Tab Control](../Tab-Control)** | Layout component that allows the designer to create one design with multiple tabs to toggle between.
 **User interface (UI)** |  Design created for an intended user.
 **Value** | State variables have a value. The value is determined in the columns of excel spreadsheets | The column labeled _Speak_ has values that differ among rows.
 **[VSD](../VSD)** | An acronym for visual scene display; an interactive image with hotspots that can be activated to produce any combination of actions (e.g., speech, text).

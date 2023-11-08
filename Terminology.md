@@ -22,7 +22,7 @@ Term | Definition | Example
 **[Layout](../Layout)** | The arrangement of varying components that the designer can manipulate to create a design. Components can be added, deleted, moved up and down (e.g., audio, buttons, grids, etc).
 **[Logger](../Logger)** | A component that allows tracking of any $State or #Field to log. | Choosing to log content output. 
 **[Methods](../Methods)** | Tab that controls which access method(s) will be compatible with the user interface (UI). It is about mapping the low-level browser events into things that activate the rules and actions.  
-**[Modal Dialog](../Modal Dialog)** |  A pop up window that forces users to interact with it before returning to previous (parent) application.
+**[Modal Dialog](../Modal-Dialog)** |  A pop up window that forces users to interact with it before returning to previous (parent) application.
 **Origin** | Located within the Action tab, names the component of the Layout to be edited to perform an action. | The action originates in the keyboard.
 **OS-DPI** | Acronym for Open-Source Design and Programmer Interface, a robust AAC design platform that supports simulation and testing of UI designs common across AAC software applications and exploration of novel interface configurations for research purposes.
 **[Patterns](../Patterns)** | Tab that is primarily intended for switch access. Think, how scanning patterns will occur. Patterns have an endless combination of ways they can be designed. | [Simple patterns examples](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Patterns-Tutorial)

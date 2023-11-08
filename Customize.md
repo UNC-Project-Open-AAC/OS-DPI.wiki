@@ -29,19 +29,23 @@ For the below UI, the Project Open team member wanted to change button colors, f
 
 <img width="783" alt="Screenshot 2023-11-07 at 4 03 32 PM" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/c51b9bc8-47f9-4a71-a60c-2f866ca014a9">
 
+
+***
+
+### Change button shapes and borders
+
 For the UI below, a team member used this CSS reference to change the shape of the buttons to circles, and to modify the border radius. 
 
 <img width="492" alt="Screenshot 2023-11-07 at 4 45 01 PM" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/d4a7eaaa-95d9-4ca0-b5cf-99a68529befa">
 
-
-***
-
-Below is a screenshot of a different UI showing the rounded buttons. 
+Below is a screenshot of how the CSS transformed the shape of the buttons. 
 
 <img width="773" alt="Screenshot 2023-11-07 at 4 41 04 PM" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/f005e42f-0c3d-48b3-8407-698fa029915a">
 
 
-These examples show only two ways of customizing the look of a design using the Customize component and incorporating CSS. CSS is a powerful tool with endless opportunities to customize the look of a UI.
+These examples show only a few ways of customizing the look of a design using the Customize component and incorporating CSS. 
+
+**CSS is a powerful tool with endless opportunities to customize the look of a UI.**
 
 
 

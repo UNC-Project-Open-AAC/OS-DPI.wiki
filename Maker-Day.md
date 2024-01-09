@@ -52,4 +52,3 @@ Everything you need to Choose Your Own AAC Adventure is here, whether you choose
 4. The image and the hotspots should now appear on the left side of the OS-DPI window (see below). 
 
 <img width="818" alt="Screenshot 2024-01-09 at 9 43 25 AM" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/8fd8855e-80dd-4f02-8a56-2809e4df0aff">
-

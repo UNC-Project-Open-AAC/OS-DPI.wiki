@@ -1,10 +1,12 @@
-Join us as we promote Makers' interactions with the open-source AAC research design/development platform called the Open-Source Design and Programmer Interface (OS-DPI), situated for use within an inclusive design community. All aspects of the OS-DPI are available on this public repository in GitHub. 
+**Welcome to Choose Your Own AAC Adventure!**
 
-Everything you need to Choose Your Own AAC Adventure is here, whether you choose to start from scratch or working from an existing UI design listed below. 
+Join us as we promote Makers' interactions with the open-source AAC research design/development platform called the Open-Source Design and Programmer Interface (OS-DPI), situated for use within an inclusive design community. All aspects of the OS-DPI are available on our public [repository](https://github.com/UNC-Project-Open-AAC/OS-DPI) in GitHub.
+
+Everything you need to Choose Your Own AAC Adventure is here, whether you choose to start from scratch or working from an existing UI design listed below.
 
 **Choose Your Own AAC Adventure**
 
-1. Visual scene display
+1. [Visual scene display](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Maker-Day/_edit#final-destination-visual-scene-display)
 2. Static universal core board
 3. Mandarin/English core board
 4. Uppercase/lowercase keyboard
@@ -52,3 +54,23 @@ Everything you need to Choose Your Own AAC Adventure is here, whether you choose
 4. The image and the hotspots should now appear on the left side of the OS-DPI window (see below). 
 
 <img width="818" alt="Screenshot 2024-01-09 at 9 43 25 AM" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/8fd8855e-80dd-4f02-8a56-2809e4df0aff">
+
+**Step 6: Add Speech**
+1. Select the Actions tab
+2. Add --> Action
+
+<img width="324" alt="image" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/6ccece09-c056-4772-b139-e5f2c4ced1bd">
+
+3. Fill out the boxes in this way:
+- under Origin, enter _vsd_
+- leave Conditions blank
+- under State, enter _$speak_
+- under New Value, enter _#speak_
+
+<img width="798" alt="Screenshot 2024-01-09 at 10 57 51 AM" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/0eda407b-ca11-4acb-805c-880771d4f5c2">
+
+# Final Destination: Static universal core board
+
+# Final Destination: Upper/lowercase keyboard
+
+# Final Destination: Mandarin/English core board

@@ -9,8 +9,8 @@ Everything you need to Choose Your Own AAC Adventure is here, whether you choose
 
 2. **Pick your destination.**
 
-- [Visual scene display](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Maker-Day/_edit#final-destination-visual-scene-display)
-- [Static universal core board](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Maker-Day-at-ATIA-2024/_edit#final-destination-static-universal-core-board)
+- [Visual scene display](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Maker-Day/_edit#destination-visual-scene-display)
+- [Static universal core board]
 - [Mandarin/English core board]
 - [Uppercase/lowercase keyboard]
 
@@ -29,7 +29,7 @@ Everything you need to Choose Your Own AAC Adventure is here, whether you choose
 
 7. **Begin adventuring!** Follow along with the directions for your adventure below. 
 
-# Final Destination: Visual scene display
+# Destination: Visual scene display
 
 **Step 1: Create VSD in Layout**
 1. Click on the Layout tab
@@ -80,8 +80,8 @@ a. To find the x and y coordinates hover the cursor over the spot where you wan
 9. The hotspot should now appear over the garland. If you want to change the location of the hotspot, continue adjusting the x,y coordinates in the sheet. After any changes, save the sheet and reload it within the design.
 10. Check to be sure the hotspots are working by clicking on any hotspot.
 
-# Final Destination: Static universal core board
+# Destination: Static universal core board
 
-# Final Destination: Upper/lowercase keyboard
+# Destination: Upper/lowercase keyboard
 
-# Final Destination: Mandarin/English core board
+# Destination: Mandarin/English core board

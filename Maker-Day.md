@@ -47,6 +47,3 @@ Everything you need to Choose Your Own AAC Adventure is here, whether you choose
 2. Click on 
 
 <img width="395" alt="Screenshot 2024-01-09 at 9 39 50 AM" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/2eaff4f6-24d6-4771-acf0-07dfe7385c0d">
-
-
-

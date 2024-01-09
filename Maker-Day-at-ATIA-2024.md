@@ -19,30 +19,19 @@ Everything you need to Choose Your Own AAC Adventure is here, whether you choose
    a. File --> Import
    b. Select file _bedroom_vsd.osdpi_ from desktop
 
-<img width="258" alt="image" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/53e8fb7f-ff74-4564-949e-8928db9f92ca">
-
 **Step 2: Download the sheet for OS-DPI File/UI**
 1. File --> Save sheet
 2. Sheet will automatically save to downloads as an Excel file.
-
-<img width="251" alt="image" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/552c19bd-4950-497a-9780-113cec890c2b">
 
 **Step 3: Open new OS-DPI file/UI and load sheet**
 1. File --> New
 2. In the new window File --> Load sheet
 3. Locate and select downloaded sheet.
 
-<img width="393" alt="Screenshot 2024-01-09 at 9 34 05 AM" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/3bbff5ae-fca2-41b9-a6c8-efa69c8c3145">
-
 **Step 4: Load Image**
 1. File --> Load Media
 2. Select _bedroom.png_ from desktop.
-
-<img width="302" alt="Screenshot 2024-01-09 at 9 35 24 AM" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/3922be9b-1547-4c71-a957-c7687347e81f">
-
 3. Check to see that the image loaded by clicking on Content tab. 
-
-<img width="817" alt="Screenshot 2024-01-09 at 9 36 01 AM" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/7e72b0f8-c726-46f2-b420-8b078335c2c4">
 
 **Step 5: Create VSD in Layout**
 1. Click on the Layout tab

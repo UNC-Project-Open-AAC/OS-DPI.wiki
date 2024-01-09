@@ -1,15 +1,17 @@
-**Welcome to Choose Your Own AAC Adventure!**
+**<p align="center">Welcome to Choose Your Own AAC Adventure!</p>**
 
-Join us as we promote Makers' interactions with the open-source AAC research design/development platform called the Open-Source Design and Programmer Interface (OS-DPI), situated for use within an inclusive design community. All aspects of the OS-DPI are available on our public [repository](https://github.com/UNC-Project-Open-AAC/OS-DPI) in GitHub.
+Join us as we promote Makers' interactions with the open-source AAC research design/development platform called the Open-Source Design and Programmer Interface (OS-DPI), situated for use within an inclusive design community. 
+Everything you need to Choose Your Own AAC Adventure is here, whether you choose to start from scratch or work from an existing user interface (UI) design listed below.  Also, all aspects of the OS-DPI are available on our public [repository](https://github.com/UNC-Project-Open-AAC/OS-DPI) in GitHub for you to refer to any time after Maker Day.
 
-Everything you need to Choose Your Own AAC Adventure is here, whether you choose to start from scratch or working from an existing user interface (UI) design listed below.
+**<p align="center">Getting Started</p>**
 
-**Choose Your Own AAC Adventure**
+1. Download the Maker Day folder (insert link to zip).
 
-1. [Visual scene display](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Maker-Day/_edit#final-destination-visual-scene-display)
-2. Static universal core board
-3. Mandarin/English core board
-4. Uppercase/lowercase keyboard
+2. Pick your destination.
+* [Visual scene display](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Maker-Day/_edit#final-destination-visual-scene-display)
+* [Static universal core board] (https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Maker-Day-at-ATIA-2024/_edit#final-destination-static-universal-core-board)
+* [Mandarin/English core board]
+* [Uppercase/lowercase keyboard]
 
 # Final Destination: Visual scene display
 

@@ -44,6 +44,12 @@ Everything you need to Choose Your Own AAC Adventure is here, whether you choose
 
 **Step 5: Create VSD in Layout**
 1. Click on the Layout tab
-2. Click on 
+2. Click on Add --> Stack
+3. Click Add again --> VSD
 
 <img width="395" alt="Screenshot 2024-01-09 at 9 39 50 AM" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/2eaff4f6-24d6-4771-acf0-07dfe7385c0d">
+
+4. The image and the hotspots should now appear on the left side of the OS-DPI window (see below). 
+
+<img width="818" alt="Screenshot 2024-01-09 at 9 43 25 AM" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/8fd8855e-80dd-4f02-8a56-2809e4df0aff">
+

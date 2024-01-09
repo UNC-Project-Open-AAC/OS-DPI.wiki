@@ -2,7 +2,7 @@
 
 Join us as we promote Makers' interactions with the open-source AAC research design/development platform called the Open-Source Design and Programmer Interface (OS-DPI), situated for use within an inclusive design community. All aspects of the OS-DPI are available on our public [repository](https://github.com/UNC-Project-Open-AAC/OS-DPI) in GitHub.
 
-Everything you need to Choose Your Own AAC Adventure is here, whether you choose to start from scratch or working from an existing UI design listed below.
+Everything you need to Choose Your Own AAC Adventure is here, whether you choose to start from scratch or working from an existing user interface (UI) design listed below.
 
 **Choose Your Own AAC Adventure**
 
@@ -68,6 +68,19 @@ Everything you need to Choose Your Own AAC Adventure is here, whether you choose
 - under New Value, enter _#speak_
 
 <img width="798" alt="Screenshot 2024-01-09 at 10 57 51 AM" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/0eda407b-ca11-4acb-805c-880771d4f5c2">
+
+4. Check to see that the speech is working by clicking on any hotspot within the VSD.
+
+**Optional Step: Change the voice**
+1. Click on Layout
+2. Click on the dropdown Speech
+3. A box will open and you can select from any voices available on your machine. Want a voice that's not currently available? **Bonus Adventure:** See if you can problem solve this step before asking a Project Open team member for assistance!
+
+<img width="737" alt="Screenshot 2024-01-09 at 11 03 43 AM" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/ecbd4313-357a-41e6-82ab-586512117625">
+
+**Step 7: Check to be sure the UI is functioning properly**
+1. On your keyboard, hold Option + D so that the UI fills the screen.
+2. The same command (option + D) will close the full screen and return to the designer interface. 
 
 # Final Destination: Static universal core board
 

@@ -46,7 +46,6 @@ Everything you need to Choose Your Own AAC Adventure is here, whether you choose
 - under State, enter _$speak_
 - under New Value, enter _#speak_
 4. Check to see that the speech is working by clicking on any hotspot within the VSD.
-<img width="798" alt="Screenshot 2024-01-09 at 10 57 51 AM" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/0eda407b-ca11-4acb-805c-880771d4f5c2">
 
 **Optional Step: Change the voice**
 1. Click on Layout

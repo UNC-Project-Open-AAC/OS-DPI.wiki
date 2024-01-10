@@ -60,15 +60,16 @@ Want a voice that's not currently available? **Bonus Adventure:** See if you can
 **Step 4: Add a new hotspot**
 1. Return to the UI sheet. Notice that there is a text for a hotspot but it is not appearing in the user interface. (The garland is rainbow!) This is because it still needs coordinates to be declared. 
 2. To add the hot spot you need:
-- x and y coordinates for the position of the upper left hand corner of the box 
+- x and y coordinates for the position of the upper left corner of the box 
 - The width and length of the box
 3. Let’s add the hot spot over the garland on the wall. 
-- To find the x and y coordinates hover the cursor where you want the left corner of the box to begin. You will see the x and y coordinates change in the upper left hand corner of screen as you move your cursor. When you have the cursor where you want to start, mark those coordinates in the sheet. 
+- To find the x and y coordinates hover the cursor where you want the left corner of the box to begin. You will see the x and y coordinates change in the upper left corner of screen as you move your cursor. When you have the cursor where you want to start, mark those coordinates in the sheet. 
 
 <img width="756" alt="Screenshot 2024-01-09 at 11 11 00 AM" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/b7c4fee7-8ae4-46af-af67-e5c09a9ce379">
 
 4. To figure out width (w) move your cursor across screen until you are at the point where you want your hotspot to end. Note the X coordinate. Subtract the x coordinate in the sheet from this number and enter in sheet under w. 
-5. To figure out height (h) repeat above but find the spot where you want the lower right corner of the hot spot to be. Now subtract y coordinate in sheet from the y coordinate of your cursor and enter into the h column on the sheet. 
+
+5. To figure out height (h) repeat the previous step, finding the location where you want the lower right corner of the hot spot to be. Now subtract y coordinate in sheet from the y coordinate of your cursor and enter into the h column on the sheet. 
 
 <img width="812" alt="Screenshot 2024-01-09 at 11 11 12 AM" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/e3a16a2b-e6f8-41e7-bcad-a60f889dbef1">
 

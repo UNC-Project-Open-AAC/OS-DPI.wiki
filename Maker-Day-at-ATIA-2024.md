@@ -13,7 +13,7 @@ This folder contains all the pieces that you will need to create each of the fou
 2. **Pick your destination.**
 
 - [Visual scene display](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Maker-Day/_edit#destination-visual-scene-display)
-- [Static universal core board]
+- [Static universal core board](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Maker-Day-at-ATIA-2024/_edit#destination-static-universal-core-board)
 - [Mandarin/English core board]
 - [Uppercase/lowercase keyboard]
 
@@ -44,10 +44,10 @@ This folder contains all the pieces that you will need to create each of the fou
 1. Select the Actions tab
 2. Add --> Action
 3. Fill out the boxes in this way:
-- under Origin, enter _vsd_
+- under Origin, type _vsd_
 - leave Conditions blank
-- under State, enter _$speak_
-- under New Value, enter _#speak_
+- under State, type _$speak_
+- under New Value, type _#speak_
 4. Check to see that the speech is working by clicking on any hotspot within the VSD.
 
 **Optional Step: Change the voice**
@@ -83,6 +83,31 @@ Want a voice that's not currently available? **Bonus Adventure:** See if you can
 10. Check to be sure the hotspots are working by clicking on any hotspot.
 
 # Destination: Static universal core board
+
+**Step 1: Open a new OS-DPI window**
+
+**Step 2: Select File --> Load Sheet**
+1. Select _Static_Universal_Core.xlsx_ --> Open
+
+**Step 3: Load Content (media)**
+1. Select File --> Load Media 
+2. Select _ARASAAC_Open_Source_ folder --> select all files --> Open
+
+The words and the symbols needed for this UI have been loaded into the system, now let’s design the page to display this content.
+
+**Step 4: Design the page**
+1. Go to Layout tab
+2. Select Add --> Grid 
+ 
+The loaded words and symbols should display in your UI. Now let’s program an action to speak when each button is selected.
+
+**Step 5: Program a speak action**
+1. Go to Actions tab 
+2. Select Add --> Action
+3. Go to Origin box --> type _‘grid’_
+4. Go to State box --> type _$Speak_
+5. Go to New value box --> type _#label_
+ 
 
 # Destination: Upper/lowercase keyboard
 

@@ -5,7 +5,10 @@ Everything you need to Choose Your Own AAC Adventure is here, whether you choose
 
 # **Getting Started**
 
-1. **Download the Maker Day folder (insert link to zip).**
+1. **Download the Maker Day folder [here](https://github.com/UNC-Project-Open-AAC/OS-DPI/discussions/239).**
+This folder contains all the pieces that you will need to create each of the four UI destinations (i.e. excel sheet and media). We’ve also included the completed UIs as .osdpi files so that you can skip ahead to the end of the adventure and realize the final destination. Or, you may choose to open a completed UI and start there.
+
+
 
 2. **Pick your destination.**
 

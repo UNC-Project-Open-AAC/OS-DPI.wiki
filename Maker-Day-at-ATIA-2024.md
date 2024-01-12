@@ -111,4 +111,3 @@ The loaded words and symbols should display in your UI. Now let’s program an a
 # Destination: Mandarin/English core board
 
 # Destination: Keyboard
-

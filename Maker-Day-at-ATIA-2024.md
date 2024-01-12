@@ -14,8 +14,8 @@ This folder contains all the pieces that you will need to create each of the fou
 
 - [Visual scene display](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Maker-Day-at-ATIA-2024#destination-visual-scene-display)
 - [Static universal core board](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Maker-Day-at-ATIA-2024#destination-static-universal-core-board)
-- [Mandarin/English core board](
-- [Keyboard](
+- [Mandarin/English core board](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Maker-Day-at-ATIA-2024#destination-mandarinenglish-core-board)
+- [Keyboard](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Maker-Day-at-ATIA-2024#destination-keyboard)
 
 3. **Optional Step: Create a [Github](https://github.com/) account** and join the OS-DPI [Repository](https://github.com/UNC-Project-Open-AAC/OS-DPI). Signing up for a Github account is optional for Maker Day, but having one will allow you to be able to interact with this inclusive community by creating discussion posts, commenting on other projects, asking for help with a design, etc.
 
@@ -108,7 +108,7 @@ The loaded words and symbols should display in your UI. Now let’s program an a
 4. Go to State box --> type _$Speak_
 5. Go to New value box --> type _#label_
  
+# Destination: Mandarin/English core board
 
 # Destination: Keyboard
 
-# Destination: Mandarin/English core board

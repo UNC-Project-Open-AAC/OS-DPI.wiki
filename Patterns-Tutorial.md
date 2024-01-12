@@ -1,4 +1,4 @@
-### Simple Patterns Tutorial
+## Simple Patterns Tutorial
 
 **There are countless ways to simulate scanning patterns in OS-DPI. Here are step-by-step directions to get you started with a few sample scanning patterns.**
 
@@ -11,12 +11,14 @@ Examples:
 
 **You might find it helpful to sketch out potential scanning patterns using a tool like [Excalidraw](www.excalidraw.com).**
 
-For this step-by-step guide, we will be using this [keyboard with word prediction design](https://unc-project-open-aac.github.io/OS-DPI/#keyboard_predict_AE_pattern_examples_1-1) **(pictured below)**. Download and open the file to follow along. 
+For this step-by-step guide, we will be working within a [keyboard with word prediction design.](https://unc-project-open-aac.github.io/OS-DPI/#keyboard_predict_AE_pattern_examples_1-1) 
 
 <img width="480" alt="image" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/27be3620-6468-48c7-9d7c-ed0e93233197">
 
-The spreadsheet for this design is viewable by clicking **File**, then **Save Sheet** in the OS-DPI toolbar.
-You will see that the spreadsheet is organized into two sheets (1) keyboard; (2) predictions. The keyboard sheet is where the content for the keyboard is arranged. On the predictions sheet, we've listed possible word predictions that will populate in the design. Check out [this link](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Using-Spreadshets).
+Download and open the [file](https://unc-project-open-aac.github.io/OS-DPI/#keyboard_predict_AE_pattern_examples_1-1) to follow along. 
+The spreadsheet for this design is viewable by clicking **File**, --> **Save Sheet** in the OS-DPI toolbar.
+You will see that the sheet is organized into two sheets (1) keyboard; (2) predictions. The keyboard sheet is where the content for the keyboard is arranged. On the predictions sheet, we've listed possible word predictions that will populate in the design. 
+> For more information on how data is managed within sheets, check out this [resource](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Using-Spreadshets).
 
 ### **Let’s get oriented with the design.**
 

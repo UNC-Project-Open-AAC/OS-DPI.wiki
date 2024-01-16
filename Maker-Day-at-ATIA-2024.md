@@ -23,6 +23,7 @@ This folder contains all the pieces that you will need to create each of the fou
 
 # Destination: Visual scene display
 
+
 **Step 1: Open a new OS-DPI [window](https://unc-project-open-aac.github.io/OS-DPI/#new).**
 
 **Step 2: Upload the sheet for the VSD UI**

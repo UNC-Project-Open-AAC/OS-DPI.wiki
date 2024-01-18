@@ -139,6 +139,7 @@ _**That’s it! Great work, you’ve created a simple, 36 location UI, that spea
 
 **The letters, punctuation, and list of words to be used for prediction have now been loaded into the system, now let’s design the UI to display this content.**
 
+
 4. Go to Layout tab 
 5. Select Add --> Stack
 6. _With the Stack highlighted_, select Add --> Display 
@@ -146,12 +147,17 @@ _**That’s it! Great work, you’ve created a simple, 36 location UI, that spea
 8. _With Stack highlighted_, select Add --> Grid 
 9. Select the Name box and change the name to predict 
 
+
 **The loaded letters and punctation should display in your UI. Next, we’ll add another grid to display the prediction content.** 
+
  
 10. _With Stack highlighted,_ select Add --> Grid
+
 11. Select the Name box and change the name to kb (for _keyboard_) 
 
+
 **You’ll notice that the letters and punctation is showing up for both grids. We need to further define the grids using a “Filter” to indicate which content should be presented in each grid.**
+
 
 12. Select the predict grid  
 13. Select Add --> Filter  
@@ -175,17 +181,27 @@ _**That’s it! Great work, you’ve created a simple, 36 location UI, that spea
 * From the Operator drop-down, choose equals 
 * Select the Value box and type $case 
 
+
 **Next, let’s add a SPACE button.** 
+
  
 21. Select Page in the Layout tab 
+
 22. Select Add --> Button 
+
 23. Open the Button options 
+
 24. Change the label to SPACE 
+
 25. Change the Name to SPACE 
+
 26. Choose Background and change to Pinkish Gray 
+
 27. Adjust the scale to 0.2 
 
+
 **OK, content has been loaded, the Layout is set, now that’s make it work by programming the Actions.** 
+
 
 28. Go to the Actions tab 
 29. Select Add --> Action 
@@ -196,7 +212,9 @@ _**That’s it! Great work, you’ve created a simple, 36 location UI, that spea
 * State box, type $prefix 
 * New value, type ‘’ 
 
+
 **The above steps initiate the UI to load with the lower case keyboard and set the prefix state to empty.**  
+
 
 31. Go to the Actions tab 
 32. Select Add --> Action 
@@ -207,7 +225,9 @@ _**That’s it! Great work, you’ve created a simple, 36 location UI, that spea
 * State box, type $prefix 
 * New Value box, type ‘’ 
 
+
 **You have programmed the SPACE button to add a space and reset the prediction buttons by setting the prefix state to empty. Next let’s make the Shift button toggle between Upper and Lower case.**
+
 
 34. Select Add --> Action 
 * In the Origin box, type kb 
@@ -253,8 +273,11 @@ _**That’s it! Great work, you’ve created a simple, 36 location UI, that spea
 * State box, type $prefix 
 * New Value box, type ‘’ 
   
+
 **Use the screenshot below to help you fill in the Actions, or to double-check your work.**
 
+
 ![actions_keyboard](https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/42536c45-2c05-4d14-b794-758fd9382aed)
+
 
 _**You did it! You created a keyboard in OS-DPI. Nice work! [Show off](https://github.com/UNC-Project-Open-AAC/OS-DPI/discussions/categories/show-and-tell) your work in GitHub!**_

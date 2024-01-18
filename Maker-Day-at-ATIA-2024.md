@@ -1,7 +1,10 @@
 **<p align="center">Welcome to Choose Your Own AAC Adventure!</p>**
 
-Join us as we promote Makers' interactions with the open-source AAC research design/development platform called the Open-Source Design and Programmer Interface (OS-DPI), situated for use within an inclusive design community. 
+Join us as we promote Makers' interactions with the open-source AAC research design/development platform called the Open-Source Design and Programmer Interface [(OS-DPI)](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/About-Project-Open), situated for use within an inclusive design community. 
+
 Everything you need to Choose Your Own AAC Adventure is here, whether you choose to start from scratch or work from an existing user interface (UI) design listed below.  Also, all aspects of the OS-DPI are available on our public [repository](https://github.com/UNC-Project-Open-AAC/OS-DPI) in GitHub for you to refer to any time after Maker Day.
+
+_**Have an idea for a novel UI? [Post](https://github.com/UNC-Project-Open-AAC/OS-DPI/discussions/categories/ideas) and share it with the larger community!**_
 
 # **Getting Started**
 
@@ -28,12 +31,11 @@ This folder contains all the pieces that you will need to create each of the fou
 
 **Step 2: Upload the sheet for the VSD UI**
 - File --> Import
-- Select _bedroom_VSD.xslx_ file from Maker Day_assets.zip folder
+- Select _bedroom_VSD.xslx_ file from OS-DPI_Maker_Day_Resources.zip [folder](https://github.com/UNC-Project-Open-AAC/OS-DPI/discussions/239)
 
 **Step 3: Upload the content (media)**
 - File --> Load media
-- Select the images for the UI within the Maker Day_assets.zip folder
-
+- Select the images for the UI within the OS-DPI_Maker_Day_Resources.zip [folder](https://github.com/UNC-Project-Open-AAC/OS-DPI/discussions/239)
 
 **Step 4: Create VSD in Layout**
 1. Click on the Layout tab
@@ -89,20 +91,23 @@ Want a voice that's not currently available? **Bonus Adventure:** See if you can
 - Return to OS-DPI file in the browser.
 - Select File --> Reload sheet
 
-_**Congratulations! You made it to the VSD destination!**_
+_**Congratulations! You made it to the VSD destination! [Show off](https://github.com/UNC-Project-Open-AAC/OS-DPI/discussions/categories/show-and-tell) your work with the larger community!**_ 
 
 # Destination: Static universal core board
 
+To create this core board, you’ll first need to upload the excel sheet where the data is maintained and the content/media (the symbols).
+
 **Step 1: Open a new OS-DPI window**
 
-**Step 2: Select File --> Load Sheet**
-1. Select _Static_Universal_Core.xlsx_ --> Open
+**Step 2: Upload the sheet for the UI**
+1. File --> Load sheet
+2. Select _Static_Universal_Core.xlsx_ from OS-DPI_Maker_Day_Resources.zip [folder](https://github.com/UNC-Project-Open-AAC/OS-DPI/discussions/239)--> Open
 
 **Step 3: Load Content (media)**
 1. Select File --> Load Media 
-2. Select _ARASAAC_Open_Source_ folder --> select all files --> Open
+2. Select _ARASAAC_Open_Source_ from OS-DPI_Maker_Day_Resources.zip [folder](https://github.com/UNC-Project-Open-AAC/OS-DPI/discussions/239) --> select all files --> Open
 
-The words and the symbols needed for this UI have been loaded into the system, now let’s design the page to display this content.
+The words and the symbols needed for this UI have been loaded into the system,(even though you do not _see_ any changes occur yet). Now let’s design the page to display this content.
 
 **Step 4: Design the page**
 1. Go to Layout tab
@@ -117,6 +122,9 @@ The loaded words and symbols should display in your UI. Now let’s program an a
 4. Go to State box --> type _$Speak_
 5. Go to New value box --> type _#label_
  
+
+_**That’s it! Great work, you’ve created a simple, 36 location UI, that speaks. [Show off](https://github.com/UNC-Project-Open-AAC/OS-DPI/discussions/categories/show-and-tell) your work in GitHub!**_
+
 # Destination: Mandarin/English core board
 
 # Destination: Keyboard

@@ -276,8 +276,8 @@ _**That’s it! Great work, you’ve created a simple, 36 location UI, that spea
 
 **Use the screenshot below to help you fill in the Actions, or to double-check your work.**
 
+<img width="558" alt="Screenshot 2024-01-18 at 1 57 27 PM" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/b060a591-60a6-4082-85a7-8bf9f312f9b8">
 
-![actions_keyboard](https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/42536c45-2c05-4d14-b794-758fd9382aed)
 
 
 _**You did it! You created a keyboard in OS-DPI. Nice work! [Show off](https://github.com/UNC-Project-Open-AAC/OS-DPI/discussions/categories/show-and-tell) your work in GitHub!**_

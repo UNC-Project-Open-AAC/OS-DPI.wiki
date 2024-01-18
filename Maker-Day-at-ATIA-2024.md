@@ -19,6 +19,7 @@ This folder contains all the pieces that you will need to create each of the fou
 - [Static universal core board](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Maker-Day-at-ATIA-2024#destination-static-universal-core-board)
 - [Mandarin/English core board](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Maker-Day-at-ATIA-2024#destination-mandarinenglish-core-board)
 - [Keyboard](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Maker-Day-at-ATIA-2024#destination-keyboard)
+- [Group Scanning]
 
 3. **Optional Step: Create a [Github](https://github.com/) account** and join the OS-DPI [Repository](https://github.com/UNC-Project-Open-AAC/OS-DPI). Signing up for a Github account is optional for Maker Day, but having one will allow you to be able to interact with this inclusive community by creating discussion posts, commenting on other projects, asking for help with a design, etc.
 
@@ -128,3 +129,127 @@ _**That’s it! Great work, you’ve created a simple, 36 location UI, that spea
 # Destination: Mandarin/English core board
 
 # Destination: Keyboard
+
+**To create this keyboard, you’ll first need to upload the excel sheet where the data for this UI is maintained.** 
+
+1. Open a new OS-DPI [window](https://unc-project-open-aac.github.io/OS-DPI/#new). 
+2. File --> Load Sheet 
+3. Select _keyboard.xlsx_ from the OS-DPI_Maker_Day_Resources.zip folder. 
+
+**The letters, punctuation, and list of words to be used for prediction have now been loaded into the system, now let’s design the UI to display this content.**
+
+4. Go to Layout tab 
+5. Select Add --> Stack
+6. _With the Stack highlighted_, select Add --> Display 
+7. Adjust the Scale to 0.3 
+8. _With Stack highlighted_, select Add --> Grid 
+9. Select the Name box and change the name to predict 
+ 
+**The loaded letters and punctation should display in your UI. Next, we’ll add another grid to display the prediction content.** 
+ 
+10. _With Stack highlighted,_ select Add --> Grid 
+11. Select the Name box and change the name to kb (for _keyboard_) 
+ 
+**You’ll notice that the letters and punctation is showing up for both grids. We need to further define the grids using a “Filter” to indicate which content should be presented in each grid.**
+ 
+12. Select the predict grid  
+13. Select Add --> Filter  
+* From the #Field drop-down, choose #sheetName 
+* From the Operator drop-down, select Equals 
+* Select the Value box and type ‘predict’ 
+14. Select Add --> Filter 
+* From the Field drop-down, choose #label 
+* From the Operator drop-down, choose Starts with 
+* Select the Value box and type $prefix 
+15. Select the Fill items checkbox.  
+16. Adjust the Rows to 1 and Columns to 5  
+17. Adjust the Scale to 0.20 
+18. Select the kb grid  
+19. Select Add --> Filter  
+* From the Field Drop-down, choose #sheetName 
+* From the Operator drop-down, select Equals 
+* Select the Value box and type ‘kb’ 
+20. Select Add --> Filter 
+* From the Field Drop-down, choose #case 
+* From the Operator drop-down, choose equals 
+* Select the Value box and type $case 
+ 
+**Next, let’s add a SPACE button.** 
+ 
+21. Select Page in the Layout tab 
+22. Select Add --> Button 
+23. Open the Button options 
+24. Change the label to SPACE 
+25. Change the Name to SPACE 
+26. Choose Background and change to Pinkish Gray 
+27. Adjust the scale to 0.2 
+ 
+**OK, content has been loaded, the Layout is set, now that’s make it work by programming the Actions.** 
+ 
+28. Go to the Actions tab 
+29. Select Add --> Action 
+* In the Origin box, type init 
+* State box, type $case 
+* New value, type ‘lower’ 
+30. Select Add --> Update 
+* State box, type $prefix 
+* New value, type ‘’ 
+ 
+**The above steps initiate the UI to load with the lower case keyboard and set the prefix state to empty.**  
+ 
+31. Go to the Actions tab 
+32. Select Add --> Action 
+* In the Origin box, type SPACE 
+* State box, type $Display 
+* New Value box, type add_letter (‘ ’) 
+33. Select Add --> Update 
+* State box, type $prefix 
+* New Value box, type ‘’ 
+ 
+**You have programmed the SPACE button to add a space and reset the prediction buttons by setting the prefix state to empty. Next let’s make the Shift button toggle between Upper and Lower case.**
+ 
+34. Select Add --> Action 
+* In the Origin box, type kb 
+* Conditions box, type #label=’SHIFT’ 
+* State box, type $case 
+* New Value box, type #newcase 
+35. Select Add --> Action 
+* In the Origin box, type kb 
+* Conditions box, type #label=’Speak’ 
+* State box, type $Speak 
+* New Value box, type $Display 
+36. Select Add --> Action 
+* In the Origin box, type kb 
+* Conditions box, type #label=’Clear’ 
+* State box, type $Display 
+* New Value box, type ‘’ 
+* State box, type $prefix 
+* New Value box, type ‘’ 
+37. Select Add --> Action 
+* In the Origin box, type kb 
+* Conditions box, type #label=’Delete’ 
+* State box, type $Display 
+* New Value box, type replace_last_letter (‘’) 
+38. Select Add --> Action 
+* In the Origin box, type kb 
+* Conditions box, type #label=’Delete’ 
+* State box, type $prefix 
+* New Value box, type replace_last_letter (‘’) 
+39. Select Add --> Action 
+* In the Origin box, type kb 
+* State box, type $Display 
+* New Value box, type add_letter (#label) 
+40. Select Add --> Action 
+* In the Origin box, type kb 
+* State box, type $prefix 
+* New Value box, type add_letter (‘#label) 
+41. Select Add --> Action 
+* In the Origin box, type predict  
+* State box, type $Display 
+* New Value box, type replace_last(#label + ‘ ‘) 
+42. Select Add --> Action 
+* In the Origin box, type predict 
+* State box, type $prefix 
+* New Value box, type ‘’ 
+  
+**Use the screenshot below to help you fill in the Actions, or to double-check your work.**

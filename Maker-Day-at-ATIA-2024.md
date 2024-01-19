@@ -33,37 +33,37 @@ This folder contains all the resources that you will need to create each of the 
 ### **Step 1: Open a new OS-DPI [window](https://unc-project-open-aac.github.io/OS-DPI/#new).**
 
 ### **Step 2: Upload the sheet for the VSD UI**
-- File --> Import
+- **File** --> **Import**
 - Select _bedroom_VSD.xslx_ file from OS-DPI_Maker_Day_Resources.zip [folder](https://github.com/UNC-Project-Open-AAC/OS-DPI/discussions/239)
 
 ### **Step 3: Upload the content (media)**
-- File --> Load media
+- **File** --> **Load** **media**
 - Select the images for the UI within the OS-DPI_Maker_Day_Resources.zip [folder](https://github.com/UNC-Project-Open-AAC/OS-DPI/discussions/239)
 
 ### **Step 4: Create VSD in Layout**
-1. Click on the Layout tab
-2. Click on Add --> Stack
-3. Click Add again --> VSD
+1. Click on the [**Layout**](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Layout) tab
+2. Click on **Add** --> [**Stack**](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Stack)
+3. Click **Add** again --> [**VSD**](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/VSD)
 4. The image and the hotspots should now appear on the left side of the OS-DPI window (see below). 
 
 ### **Step 5: Add Speech**
-1. Select the Actions tab
-2. Add --> Action
+1. Select the [**Actions**](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Actions) tab
+2. **Add** --> **Action**
 3. Fill out the boxes in this way:
-- under Origin, type _vsd_
-- leave Conditions blank
-- under State, type _$speak_
-- under New Value, type _#speak_
+- under **Origin**, type _vsd_
+- leave **Conditions** blank
+- under **State**, type _$speak_
+- under **New Value**, type _#speak_
 4. Check to see that the speech is working by clicking on any hotspot within the VSD.
 
 ### **Optional Step: Change the voice**
-1. Click on Layout
-2. Click on the dropdown Speech
+1. Click on **Layout**
+2. Click on the dropdown **Speech**
 3. A box will open and you can select from any voices available on your machine. 
 Want a voice that's not currently available? **Bonus Adventure:** See if you can problem solve this step before asking a Project Open team member for assistance!
 
 ### **Step 6: Check to be sure the UI is functioning properly**
-1. On your keyboard, hold option + D so that the UI fills the screen.
+1. On your keyboard, hold **option + D** so that the UI fills the screen.
 2. The same command (option + D) will close the full screen and return to the designer interface. 
 
 ### **Step 7: Add a new hotspot**
@@ -86,9 +86,9 @@ Want a voice that's not currently available? **Bonus Adventure:** See if you can
 - Enter in sheet row 5, column H. 
 
 ### **Step 8: Sync the changes in the sheet with the UI**
-- Save the sheet.
+- **Save** the sheet.
 - Return to OS-DPI file in the browser.
-- Select File --> Reload sheet
+- Select **File** --> **Reload sheet**
 
 _**Congratulations! You made it to the VSD destination! [Show off](https://github.com/UNC-Project-Open-AAC/OS-DPI/discussions/categories/show-and-tell) your work with the larger community!**_ 
 
@@ -101,27 +101,27 @@ To create this core board, you’ll first need to upload the excel sheet where t
 ### **Step 1: Open a new OS-DPI window**
 
 ### **Step 2: Upload the sheet for the UI**
-1. File --> Load sheet
+1. **File** --> **Load sheet**
 2. Select _Static_Universal_Core.xlsx_ from OS-DPI_Maker_Day_Resources.zip [folder](https://github.com/UNC-Project-Open-AAC/OS-DPI/discussions/239)--> Open
 
 ### **Step 3: Load Content (media)**
-1. Select File --> Load Media 
+1. Select **File** --> **Load Media**
 2. Select _ARASAAC_Open_Source_ from OS-DPI_Maker_Day_Resources.zip [folder](https://github.com/UNC-Project-Open-AAC/OS-DPI/discussions/239) --> select all files --> Open
 
 The words and the symbols needed for this UI have been loaded into the system,(even though you do not _see_ any changes occur yet). Now let’s design the page to display this content.
 
 ### **Step 4: Design the page**
-1. Go to Layout tab
-2. Select Add --> Grid 
+1. Go to [**Layout**](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Layout) tab
+2. Select **Add** --> [**Grid**](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Grid) 
  
 The loaded words and symbols should display in your UI. Now let’s program an action to speak when each button is selected.
 
 ### **Step 5: Program a speak action**
-1. Go to Actions tab 
-2. Select Add --> Action
-3. Go to Origin box --> type _‘grid’_
-4. Go to State box --> type _$Speak_
-5. Go to New value box --> type _#label_
+1. Go to [**Actions**](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Actions) tab 
+2. Select **Add** --> **Action**
+3. Go to **Origin** box --> type _‘grid’_
+4. Go to **State** box --> type _$Speak_
+5. Go to **New value** box --> type _#label_
  
 
 _**That’s it! Great work, you’ve created a simple, 36 location UI, that speaks. [Show off](https://github.com/UNC-Project-Open-AAC/OS-DPI/discussions/categories/show-and-tell) your work in GitHub!**_
@@ -134,69 +134,67 @@ Embarking on this AAC adventure will take you through the steps to create a core
 
 ### **Step One: Upload the English-Mandarin UI in OS-DPI.**
 1. Open a new OS-DPI [window](https://unc-project-open-aac.github.io/OS-DPI/#new).
-2. File —> Import 
-3. Select _English_grid.zip_ from the OS-DPI_Maker_Day_Resources folder.
+2. **File** —> **Import** 
+3. Select _English_grid.zip_ from the OS-DPI_Maker_Day_Resources [folder](https://github.com/UNC-Project-Open-AAC/OS-DPI/discussions/239).
 
-You should now see the core board, complete with symbols, on the left side of the screen. The next step is to edit the sheet where the data is managed to create a new button to toggle between English and Mandarin symbols.
+**You should now see the core board, complete with symbols, on the left side of the screen. The next step is to edit the sheet where the data is managed to create a new button to toggle between English and Mandarin symbols.**
 
 ### **Step Two: Edit the sheet**
-1. Open the sheet _English-Mandarin_grid_final.xlsx_ within the OS-DPI_Maker_Day_Resources folder.
+1. Open the sheet _English-Mandarin_grid_final.xlsx_ within the OS-DPI_Maker_Day_Resources [folder](https://github.com/UNC-Project-Open-AAC/OS-DPI/discussions/239).
 2. Type “Mandarin” into the Excel sheet at row 52/column E.
 3. Save the sheet.
-4. In the OS-DPI window, select File --> Reload/Load Sheet 
+4. In the OS-DPI window, select **File** --> **Reload/Load Sheet**
 
 **The Mandarin toggle button now appears in the left bottom corner of the UI grid. Now, we need to create some actions for the button.**
 
 ### **Step Three: Add the Mandarin Tab and Grid**
-1.     Go to Layout tab
-2.     Select Tab Control tabs (listed under Display)
-3.     Select Add  → Tab  
-4.     Click on the new Tab that appeared at the bottom of the Layout list
-5.     Select the Name box and change the name to Mandarin
-6.     Within the Mandarin Tab, Select Add  → Grid  
-7.     Select Add -> Filter 
-* From the #Field drop-down, choose #sheetName
-* From the Operator drop-down, select Equals
-* Select the Value box and type ‘Mandarin’
-8.     Select Add -->   Filter 
-* From the #Field drop-down, choose #role
-* From the Operator drop-down, select Equals
-* Select the Value box and type ‘$role’
- 
-The UI now has a layout, but it doesn’t do everything it needs to. The next step is to program actions into the design. 
+1.  Go to **Layout** tab
+1.  Select **Tab Control tabs** (listed under Display)
+1.  Select **Add**  → **Tab**  
+1.  Click on the new **Tab** that appeared at the bottom of the Layout list
+1.  Select the **Name** box and change the name to **Mandarin**
+1.  Within the Mandarin Tab, Select **Add**  → **Grid**  
+1.  Select **Add** -> **Filter** 
+* From the **#Field** drop-down, choose sheetName
+* From the **Operator** drop-down, select Equals
+* Select the **Value** box and type ‘Mandarin’
+8. Select **Add** -->   **Filter** 
+* From the **#Field** drop-down, choose #role
+* From the **Operator** drop-down, select Equals
+* Select the **Value** box and type ‘$role’
+
+**The UI now has a layout, but it doesn’t do everything it needs to. The next step is to program actions into the design.**
 
 ### **Step Four: Add Actions**
 
-1. Go to the Actions tab
-2. Select Add --> Action
-- In the Origin box, type hp
-- In the Conditions box, type label = ‘Mandarin’
-- In the State box, type $tabControl
-- For New value, type ‘lower’
+1. Go to the [**Actions**](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Actions) tab
+2. Select **Add** --> **Action**
+- In the **Origin** box, type hp
+- In the **Conditions** box, type label = ‘Mandarin’
+- In the **State** box, type $tabControl
+- For **New value**, type ‘lower’
+3. Select **Add** --> **Action** 
+* In the **Origin** box, type Mandarin
+* In the **Conditions** box, type label = ‘English
+* In the **State** box, type $tabControl
+* For **New value**, type ‘home’
 
-3. Select Add --> Action 
-* In the Origin box, type Mandarin
-* In the Conditions box, type label = ‘English
-* In the State box, type $tabControl
-* For New value, type ‘home’
-
-4. Select Add --> Action 
-* In the Origin box, type Mandarin
-* Leave the Conditions box empty
-* In the State box, type $Display
-* In the New value, type add_word(#display)
-* With the above Action highlighted, select Add  Update
-* In the State box, type $toSay
-* For New value, type add_word(#display)
+4. Select **Add** --> **Action** 
+* In the **Origin** box, type Mandarin
+* Leave the **Conditions** box empty
+* In the **State** box, type $Display
+* In the **New value**, type add_word(#display)
+* _With the above Action highlighted,_ select **Add** --> **Update**
+* In the **State** box, type $toSay
+* For **New value**, type add_word(#display)
 
 **The UI now toggles between English and Mandarin but does not have the speech programmed.**
 
 **Step Five: Program Speech**
-1. Go to Layout tab
-2. Click on Speech
-3. Select Mandarin-Google. 
+1. Go to [**Layout**](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Layout) tab
+2. Click on [Speech](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Speech)
+3. Select Mandarin-Google (if available on your machine). 
 > Note:  You can select from any voices available on your machine. Want a voice that's not currently available? **Bonus Adventure:** See if you can problem solve this step before asking a Project Open team member for assistance!
-
 
 
 # Destination: Keyboard
@@ -207,84 +205,84 @@ The UI now has a layout, but it doesn’t do everything it needs to. The next st
 **To create this keyboard, you’ll first need to upload the excel sheet where the data for this UI is maintained.** 
 
 1. Open a new OS-DPI [window](https://unc-project-open-aac.github.io/OS-DPI/#new). 
-2. File --> Load Sheet 
-3. Select _keyboard.xlsx_ from the OS-DPI_Maker_Day_Resources.zip folder. 
+2. **File** --> **Load Sheet** 
+3. Select _keyboard.xlsx_ from the OS-DPI_Maker_Day_Resources.zip [folder](https://github.com/UNC-Project-Open-AAC/OS-DPI/discussions/239). 
 
 
 **The letters, punctuation, and list of words to be used for prediction have now been loaded into the system, now let’s design the UI to display this content.**
 
 
-4. Go to Layout tab 
-5. Select Add --> Stack
-6. _With the Stack highlighted_, select Add --> Display 
-7. Adjust the Scale to 0.3 
-8. _With Stack highlighted_, select Add --> Grid 
-9. Select the Name box and change the name to predict 
+4. Go to [**Layout**](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Layout) tab 
+5. Select **Add** --> [**Stack**](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Stack)
+6. _With the **Stack** highlighted_, select **Add** --> **Display** 
+7. Adjust the **Scale** to 0.3 
+8. _With **Stack** highlighted_, select **Add** --> **Grid** 
+9. Select the **Name** box and change the name to predict 
 
 
 **The loaded letters and punctation should display in your UI. Next, we’ll add another grid to display the prediction content.** 
 
  
-10. _With Stack highlighted,_ select Add --> Grid
+10. _With **Stack** highlighted,_ select **Add** --> **Grid**
 
-11. Select the Name box and change the name to kb (for _keyboard_) 
+11. Select the **Name** box and change the name to kb (for _keyboard_) 
 
 
 **You’ll notice that the letters and punctation is showing up for both grids. We need to further define the grids using a “Filter” to indicate which content should be presented in each grid.**
 
 
-12. Select the predict grid  
-13. Select Add --> Filter  
-* From the #Field drop-down, choose #sheetName 
-* From the Operator drop-down, select Equals 
-* Select the Value box and type ‘predict’ 
-14. Select Add --> Filter 
-* From the Field drop-down, choose #label 
-* From the Operator drop-down, choose Starts with 
-* Select the Value box and type $prefix 
-15. Select the Fill items checkbox.  
-16. Adjust the Rows to 1 and Columns to 5  
-17. Adjust the Scale to 0.20 
-18. Select the kb grid  
-19. Select Add --> Filter  
-* From the Field Drop-down, choose #sheetName 
-* From the Operator drop-down, select Equals 
-* Select the Value box and type ‘kb’ 
-20. Select Add --> Filter 
-* From the Field Drop-down, choose #case 
-* From the Operator drop-down, choose equals 
-* Select the Value box and type $case 
+12. Select the **predict grid**
+13. Select **Add** --> **Filter**  
+* From the **#Field** drop-down, choose #sheetName 
+* From the **Operator** drop-down, select Equals 
+* Select the **Value** box and type ‘predict’ 
+14. Select **Add** --> **Filter** 
+* From the **#Field** drop-down, choose #label 
+* From the **Operator** drop-down, choose Starts with 
+* Select the **Value** box and type $prefix 
+15. Select the **Fill items** checkbox.  
+16. Adjust the **Rows** to 1 and **Columns** to 5  
+17. Adjust the **Scale** to 0.20 
+18. Select the **kb grid**  
+19. Select **Add** --> **Filter**  
+* From the **#Field** drop-down, choose #sheetName 
+* From the **Operator** drop-down, select Equals 
+* Select the **Value** box and type ‘kb’ 
+20. Select **Add** --> **Filter** 
+* From the **Field** Drop-down, choose #case 
+* From the **Operator** drop-down, choose equals 
+* Select the **Value** box and type $case 
 
 
 **Next, let’s add a SPACE button.** 
 
  
-21. Select Page in the Layout tab 
+21. Select **Page** in the **Layout** tab 
 
-22. Select Add --> Button 
+22. Select **Add** --> [**Button**](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Button) 
 
-23. Open the Button options 
+23. Open the Button **options** 
 
-24. Change the label to SPACE 
+24. Change the **label** to SPACE 
 
-25. Change the Name to SPACE 
+25. Change the **Name** to SPACE 
 
-26. Choose Background and change to Pinkish Gray 
+26. Choose **Background** and change to Pinkish Gray 
 
-27. Adjust the scale to 0.2 
+27. Adjust the **scale** to 0.2 
 
 
 **OK, content has been loaded, the Layout is set, now that’s make it work by programming the Actions.** 
 
 
-28. Go to the Actions tab 
-29. Select Add --> Action 
-* In the Origin box, type init 
-* State box, type $case 
-* New value, type ‘lower’ 
-30. Select Add --> Update 
-* State box, type $prefix 
-* New value, type ‘’ 
+28. Go to the [**Actions**](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Actions) tab 
+29. Select **Add** --> **Action** 
+* In the **Origin** box, type init 
+* In the **State** box, type $case 
+* For **New value**, type ‘lower’ 
+30. Select **Add** --> **Update** 
+* In the **State** box, type $prefix 
+* For **New value,** type ‘’ 
 
 
 **The above steps initiate the UI to load with the lower case keyboard and set the prefix state to empty.**  

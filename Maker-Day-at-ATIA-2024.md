@@ -147,24 +147,56 @@ You should now see the core board, complete with symbols, on the left side of th
 
 **The Mandarin toggle button now appears in the left bottom corner of the UI grid. Now, we need to create some actions for the button.**
 
-### **Step Three: Adding the Mandarin Tab and Grid**
+### **Step Three: Add the Mandarin Tab and Grid**
 1.     Go to Layout tab
 2.     Select Tab Control tabs (listed under Display)
 3.     Select Add  → Tab  
 4.     Click on the new Tab that appeared at the bottom of the Layout list
 5.     Select the Name box and change the name to Mandarin
-6.     Within the Mandarin Tab, 
-7.     Select Add  → Grid  
-8.     Select Add à Filter 
+6.     Within the Mandarin Tab, Select Add  → Grid  
+7.     Select Add -> Filter 
 * From the #Field drop-down, choose #sheetName
 * From the Operator drop-down, select Equals
 * Select the Value box and type ‘Mandarin’
-9.     Select Add à Filter 
+8.     Select Add -->   Filter 
 * From the #Field drop-down, choose #role
 * From the Operator drop-down, select Equals
 * Select the Value box and type ‘$role’
  
 The UI now has a layout, but it doesn’t do everything it needs to. The next step is to program actions into the design. 
+
+### **Step Four: Add Actions**
+
+1. Go to the Actions tab
+2. Select Add --> Action
+- In the Origin box, type hp
+- In the Conditions box, type label = ‘Mandarin’
+- In the State box, type $tabControl
+- For New value, type ‘lower’
+
+3. Select Add --> Action 
+* In the Origin box, type Mandarin
+* In the Conditions box, type label = ‘English
+* In the State box, type $tabControl
+* For New value, type ‘home’
+
+4. Select Add --> Action 
+* In the Origin box, type Mandarin
+* Leave the Conditions box empty
+* In the State box, type $Display
+* In the New value, type add_word(#display)
+* With the above Action highlighted, select Add  Update
+* In the State box, type $toSay
+* For New value, type add_word(#display)
+
+**The UI now toggles between English and Mandarin but does not have the speech programmed.**
+
+**Step Five: Program Speech**
+1. Go to Layout tab
+2. Click on Speech
+3. Select Mandarin-Google. 
+> Note:  You can select from any voices available on your machine. Want a voice that's not currently available? **Bonus Adventure:** See if you can problem solve this step before asking a Project Open team member for assistance!
+
 
 
 # Destination: Keyboard

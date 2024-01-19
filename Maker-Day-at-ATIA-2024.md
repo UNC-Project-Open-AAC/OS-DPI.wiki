@@ -9,7 +9,7 @@ _**Have an idea for a novel UI? [Post](https://github.com/UNC-Project-Open-AAC/O
 # **Getting Started**
 
 ### 1. **Download the Maker Day folder [here](https://github.com/UNC-Project-Open-AAC/OS-DPI/discussions/239).**
-This folder contains all the resources that you will need to create each of the four UI destinations (i.e. excel sheet and media). We’ve also included the completed UIs as .osdpi files so that you can skip ahead to the end of the adventure and realize the final destination. Or, you may choose to open a completed UI and start there.
+This folder contains all the resources that you will need to create each of the four UI destinations (i.e. spreadsheet and media). We’ve also included the completed UIs as .osdpi files so that you can skip ahead to the end of the adventure and realize the final destination. Or, you may choose to open a completed UI and start there.
 
 
 
@@ -32,7 +32,7 @@ This folder contains all the resources that you will need to create each of the 
 
 ### **Step 1: Open a new OS-DPI [window](https://unc-project-open-aac.github.io/OS-DPI/#new).**
 
-### **Step 2: Upload the sheet for the VSD UI**
+### **Step 2: Upload the spreadsheet for the VSD UI**
 - **File** --> **Import**
 - Select _bedroom_VSD.xslx_ file from OS-DPI_Maker_Day_Resources.zip [folder](https://github.com/UNC-Project-Open-AAC/OS-DPI/discussions/239)
 
@@ -60,7 +60,8 @@ This folder contains all the resources that you will need to create each of the 
 1. Click on **Layout**
 2. Click on the dropdown **Speech**
 3. A box will open and you can select from any voices available on your machine. 
-Want a voice that's not currently available? **Bonus Adventure:** See if you can problem solve this step before asking a Project Open team member for assistance!
+Want a voice that's not currently available? 
+> **Bonus Adventure:** See if you can problem solve this step before asking a Project Open team member for assistance!
 
 ### **Step 6: Check to be sure the UI is functioning properly**
 1. On your keyboard, hold **option + D** so that the UI fills the screen.
@@ -70,7 +71,7 @@ Want a voice that's not currently available? **Bonus Adventure:** See if you can
 1. Look at the bedroom image.
 2. Hover the cursor where you want the left corner of the box to begin. _Tip: aim for the garland on the wall._
 3. When you have the cursor where you want the box to start, note those x,y coordinates.
-4. Go to the UI sheet.
+4. Go to the UI spreadsheet.
 5. In Row 5, column E, insert the x coordinate.
 6. In Row 5, column F, insert the y coordinate.
 
@@ -78,15 +79,15 @@ Want a voice that's not currently available? **Bonus Adventure:** See if you can
 
 7. To figure out width (w) move your cursor across screen until you are at the point where you want your hotspot to end. 
 - Note the X coordinate. 
-- Subtract the x coordinate in the sheet from this number. 
+- Subtract the x coordinate in the spreadsheet from this number. 
 - Enter in sheet row 5, column G. 
 
-8. To figure out height (h) repeat the previous step, find the location where you want the lower right corner of the hot spot to be. 
-- Subtract y coordinate in sheet from the y coordinate of your cursor.
+8. To figure out height (h) repeat the previous step, find the location where you want the lower right corner of the hotspot to be. 
+- Subtract y coordinate in spreadsheet from the y coordinate of your cursor.
 - Enter in sheet row 5, column H. 
 
-### **Step 8: Sync the changes in the sheet with the UI**
-- **Save** the sheet.
+### **Step 8: Sync the changes in the spreadsheet with the UI**
+- **Save** the spreadsheet.
 - Return to OS-DPI file in the browser.
 - Select **File** --> **Reload sheet**
 
@@ -96,11 +97,11 @@ _**Congratulations! You made it to the VSD destination! [Show off](https://githu
 
 <img width="620" alt="static core board" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/06c05228-33fb-482c-b45d-e1f1d6063e14">
 
-To create this core board, you’ll first need to upload the excel sheet where the data is maintained and the content/media (the symbols).
+To create this core board, you’ll first need to upload the [spreadsheet](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Using-Spreadsheets) where the data is maintained and the content/media (the symbols).
 
 ### **Step 1: Open a new OS-DPI window**
 
-### **Step 2: Upload the sheet for the UI**
+### **Step 2: Upload the spreadsheet for the UI**
 1. **File** --> **Load sheet**
 2. Select _Static_Universal_Core.xlsx_ from OS-DPI_Maker_Day_Resources.zip [folder](https://github.com/UNC-Project-Open-AAC/OS-DPI/discussions/239)--> Open
 
@@ -108,7 +109,7 @@ To create this core board, you’ll first need to upload the excel sheet where t
 1. Select **File** --> **Load Media**
 2. Select _ARASAAC_Open_Source_ from OS-DPI_Maker_Day_Resources.zip [folder](https://github.com/UNC-Project-Open-AAC/OS-DPI/discussions/239) --> select all files --> Open
 
-The words and the symbols needed for this UI have been loaded into the system,(even though you do not _see_ any changes occur yet). Now let’s design the page to display this content.
+The words and the symbols needed for this UI have been loaded into the system, (even though you do not _see_ any changes occur yet). Now let’s design the page to display this content.
 
 ### **Step 4: Design the page**
 1. Go to [**Layout**](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Layout) tab
@@ -137,12 +138,12 @@ Embarking on this AAC adventure will take you through the steps to create a core
 2. **File** —> **Import** 
 3. Select _English_grid.zip_ from the OS-DPI_Maker_Day_Resources [folder](https://github.com/UNC-Project-Open-AAC/OS-DPI/discussions/239).
 
-**You should now see the core board, complete with symbols, on the left side of the screen. The next step is to edit the sheet where the data is managed to create a new button to toggle between English and Mandarin symbols.**
+**You should now see the core board, complete with symbols, on the left side of the screen. The next step is to edit the [spreadsheet](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Using-Spreadsheets) where the data is managed to create a new button to toggle between English and Mandarin symbols.**
 
-### **Step Two: Edit the sheet**
-1. Open the sheet _English-Mandarin_grid_final.xlsx_ within the OS-DPI_Maker_Day_Resources [folder](https://github.com/UNC-Project-Open-AAC/OS-DPI/discussions/239).
-2. Type “Mandarin” into the Excel sheet at row 52/column E.
-3. Save the sheet.
+### **Step Two: Edit the spreadsheet**
+1. Open the spreadsheet _English-Mandarin_grid_final.xlsx_ within the OS-DPI_Maker_Day_Resources [folder](https://github.com/UNC-Project-Open-AAC/OS-DPI/discussions/239).
+2. Type “Mandarin” into the spreadsheet at row 52/column E.
+3. Save the spreadsheet.
 4. In the OS-DPI window, select **File** --> **Reload/Load Sheet**
 
 **The Mandarin toggle button now appears in the left bottom corner of the UI grid. Now, we need to create some actions for the button.**
@@ -202,7 +203,7 @@ Embarking on this AAC adventure will take you through the steps to create a core
 <img width="367" alt="image" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/85e53525-1d36-484c-870c-71fda51f43a1">
 
 
-**To create this keyboard, you’ll first need to upload the excel sheet where the data for this UI is maintained.** 
+**To create this keyboard, you’ll first need to upload the [spreadsheet](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Using-Spreadsheets) where the data for this UI is maintained.** 
 
 1. Open a new OS-DPI [window](https://unc-project-open-aac.github.io/OS-DPI/#new). 
 2. **File** --> **Load Sheet** 
@@ -288,64 +289,64 @@ Embarking on this AAC adventure will take you through the steps to create a core
 **The above steps initiate the UI to load with the lower case keyboard and set the prefix state to empty.**  
 
 
-31. Go to the Actions tab 
-32. Select Add --> Action 
-* In the Origin box, type SPACE 
-* State box, type $Display 
-* New Value box, type add_letter (‘ ’) 
-33. Select Add --> Update 
-* State box, type $prefix 
-* New Value box, type ‘’ 
+31. Go to the [**Actions**](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Actions) tab 
+32. Select **Add** --> **Action** 
+* In the **Origin** box, type SPACE 
+* In the **State** box, type $Display 
+* In the **New Value box**, type add_letter (‘ ’) 
+33. Select **Add** --> **Update** 
+* In the **State** box, type $prefix 
+* In the **New Value** box, type ‘’ 
 
 
 **You have programmed the SPACE button to add a space and reset the prediction buttons by setting the prefix state to empty. Next let’s make the Shift button toggle between Upper and Lower case.**
 
 
-34. Select Add --> Action 
-* In the Origin box, type kb 
-* Conditions box, type #label=’SHIFT’ 
-* State box, type $case 
-* New Value box, type #newcase 
-35. Select Add --> Action 
-* In the Origin box, type kb 
-* Conditions box, type #label=’Speak’ 
-* State box, type $Speak 
-* New Value box, type $Display 
-36. Select Add --> Action 
-* In the Origin box, type kb 
-* Conditions box, type #label=’Clear’ 
-* State box, type $Display 
-* New Value box, type ‘’ 
-* State box, type $prefix 
-* New Value box, type ‘’ 
-37. Select Add --> Action 
-* In the Origin box, type kb 
-* Conditions box, type #label=’Delete’ 
-* State box, type $Display 
-* New Value box, type replace_last_letter (‘’) 
-38. Select Add --> Action 
-* In the Origin box, type kb 
-* Conditions box, type #label=’Delete’ 
-* State box, type $prefix 
-* New Value box, type replace_last_letter (‘’) 
-39. Select Add --> Action 
-* In the Origin box, type kb 
-* State box, type $Display 
-* New Value box, type add_letter (#label) 
-40. Select Add --> Action 
-* In the Origin box, type kb 
-* State box, type $prefix 
-* New Value box, type add_letter (‘#label) 
-41. Select Add --> Action 
-* In the Origin box, type predict  
-* State box, type $Display 
-* New Value box, type replace_last(#label + ‘ ‘) 
-42. Select Add --> Action 
-* In the Origin box, type predict 
-* State box, type $prefix 
-* New Value box, type ‘’ 
+34. Select **Add** --> **Action** 
+* In the **Origin** box, type kb 
+* In the **Conditions** box, type #label=’SHIFT’ 
+* In the **State** box, type $case 
+* For the **New Value** box, type #newcase 
+35. Select **Add** --> **Action** 
+* In the **Origin** box, type kb 
+* In the **Conditions** box, type #label=’Speak’ 
+* In the **State** box, type $Speak 
+* For the **New Value** box, type $Display 
+36. Select **Add** --> **Action** 
+* In the **Origin** box, type kb 
+* In the **Conditions** box, type #label=’Clear’ 
+* In the **State** box, type $Display 
+* In the **New Value** box, type ‘’ 
+37. Select **Add** --> **Update**
+* In the **State** box, type $prefix 
+* In the **New Value* box, type ‘’ 
+38. Select **Add** --> **Action** 
+* In the **Origin** box, type kb 
+* In the **Conditions** box, type #label=’Delete’ 
+* In the **State** box, type $Display 
+* In the **New Value** box, type replace_last_letter (‘’) 
+39. Select **Add** --> **Action** 
+* In the **Origin** box, type kb 
+* In the **Conditions** box, type #label=’Delete’ 
+* In the **State** box, type $prefix 
+* In the **New Value** box, type replace_last_letter (‘’) 
+40. Select **Add** --> **Action**  
+* In the **Origin** box, type kb 
+* In the **State** box, type $Display 
+* In the **New Value** box, type add_letter (#label) 
+41. Select **Add** --> **Action**  
+* In the **Origin** box, type kb 
+* In the **State** box, type $prefix 
+* In the **New Value** box, type add_letter (‘#label) 
+42. Select **Add** --> **Action** 
+* In the **Origin** box, type predict  
+* In the **State** box, type $Display 
+* In the **New Value** box, type replace_last(#label + ‘ ‘) 
+43. Select **Add** --> **Action** 
+* In the **Origin** box, type predict 
+* In the **State** box, type $prefix 
+* In the **New Value** box, type ‘’ 
   
-
 **Use the screenshot below to help you fill in the Actions, or to double-check your work.**
 
 <img width="558" alt="Screenshot 2024-01-18 at 1 57 27 PM" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/b060a591-60a6-4082-85a7-8bf9f312f9b8">

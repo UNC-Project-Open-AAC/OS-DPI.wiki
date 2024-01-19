@@ -169,6 +169,9 @@ The UI now has a layout, but it doesn’t do everything it needs to. The next st
 
 # Destination: Keyboard
 
+<img width="367" alt="image" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/85e53525-1d36-484c-870c-71fda51f43a1">
+
+
 **To create this keyboard, you’ll first need to upload the excel sheet where the data for this UI is maintained.** 
 
 1. Open a new OS-DPI [window](https://unc-project-open-aac.github.io/OS-DPI/#new). 

@@ -362,23 +362,55 @@ _**You did it! You created a keyboard in OS-DPI. Nice work! [Show off](https://g
 
 **This AAC journey will take you through setting up a group scanning pattern for the static universal core board example.**
  
-**The scanning pattern will be by group, then row, then linear. The groups are defined in the spreadsheet data.**
+**The scanning pattern will be by group, then row, then linear. The groups are defined in the [spreadsheet](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Using-Spreadsheets) data.**
 
-<img width="214" alt="image" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/616c0de9-68a9-4372-8ffa-efb2c8f5950d">
+**Open the spreadsheet and you will see how the data for this UI are arranged. Group 1 includes the words and symbols in rows 1-3 and columns 1-3, Group 2 includes the words and symbols in row 1-3, columns 4-6, Group 3 includes the words and symbols in rows 4-6, columns 1-3, and Group 4 includes the words and symbols in rows 4-6, columns 4-6.**
 
-**Group 1 includes the words and symbols in rows 1-3 and columns 1-3, Group 2 includes the words and symbols in row 1-3, columns 4-6, Group 3 includes the words and symbols in rows 4-6, columns 1-3, and Group 4 includes the words and symbols in rows 4-6, columns 4-6.**
+### Step One: Setting the scan pattern
+1. Go to the [**Patterns**](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Patterns) tab
+1. Select **File** --> **Add Pattern**
+1. **Name** the pattern,** 4 group scan** 
+1. Set the **Cue** to **yellow overlay**
+1. Select **Add** --> **Group**
+1. **Name** the group, **4 group**
+1. Select **Add** --> **Selector**
+1. Select **Add** --> **Group By**
+1. Choose **#group**
+1. Set the **Cue** to **red overlay**
+1. Select **Add** --> **Order By**
+1. Choose **#group**
 
-### Step One: Setting the Scan Pattern
+### Step Two: Setting the scanning method
+1. Select **Add** --> **Method**
+1. Name the method, 2 step scan
+1. Select the Active box.
+1. Set the Pattern to 4 group scan
+
+**Next, we’ll set the keyboard keys to function as the selectors (or switches) for our 2-step scanning.**
+
+### Step Three: Set keyboard keys
+
+1. Select **Add** --> **Key Handler**
+1. Select **Key Up** (to indicate the key will be activated when it is released versus when it is first pressed).
+1. Select **Add** --> **Key Condition**
+1. In the **Keys** box, press **Enter/Return** on your keyboard to edit
+1. Select the **right arrow key** on your keyboard. This key will be used as the step 1 selector. 
+1. Select **Add** --> **Response**
+1. Choose **next**
+1. Select **Add** --> **Key Handler**
+1. Select **Key Up** (to indicate the key will be activated when it is released versus when it is first pressed).
+1. Select **Add** --> **Key Condition**
+1. In the **Keys** box, press **Enter/Return** on your keyboard to edit
+1. Select the **Space bar** on your keyboard. This key will be used as the step 2 selector. 
+1. Select **Add** --> **Response**
+1. Choose **activate**
+
+**Test out the scan pattern and using the right arrow to move to the next, and the space bar 
+to activate.**
+
+_**You did it! You set up a group scanning pattern on a static board in OS-DPI. Nice work! [Show off](https://github.com/UNC-Project-Open-AAC/OS-DPI/discussions/categories/show-and-tell) your work in GitHub!**_
+
+
+
  
-1.      Go to the [**Patterns**](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Patterns) tab
-1.      Select **File** --> **Add Pattern**
-1.      **Name** the pattern,** 4 group scan** 
-1.      Set the **Cue** to **yellow overlay**
-1.      Select **Add** --> **Group**
-1.      **Name** the group, **4 group**
-1.      Select **Add** --> **Selector**
-1.      Select **Add** --> **Group By**
-1.      Choose **#group**
-1.      Set the **Cue** to **red overlay**
-1.      Select **Add** --> **Order By**
-1.      Choose **#group**
+

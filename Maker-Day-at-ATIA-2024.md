@@ -30,7 +30,7 @@ This folder contains all the resources that you will need to create each of the 
 
 <img width="337" alt="bedroom_VSD" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/278462e6-0115-42aa-8d91-0d9176ba9782">
 
-### **Step 1: Open a new OS-DPI [window](https://unc-project-open-aac.github.io/OS-DPI/#new).**
+### **Step 1: Open a new OS-DPI [window](https://unc-project-open-aac.github.io/OS-DPI/#new)**
 
 ### **Step 2: Upload the spreadsheet for the VSD UI**
 - **File** --> **Import**
@@ -42,18 +42,18 @@ This folder contains all the resources that you will need to create each of the 
 
 ### **Step 4: Create VSD in Layout**
 1. Click on the [**Layout**](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Layout) tab
-2. Click on **Add** --> [**Stack**](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Stack)
-3. Click **Add** again --> [**VSD**](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/VSD)
-4. The image and the hotspots should now appear on the left side of the OS-DPI window (see below). 
+2. Select **Add** --> [**Stack**](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Stack)
+3. Select **Add** --> [**VSD**](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/VSD)
+4. The image and the hotspots should now appear on the left side of the OS-DPI window 
 
 ### **Step 5: Add Speech**
 1. Select the [**Actions**](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Actions) tab
 2. **Add** --> **Action**
 3. Fill out the boxes in this way:
-- under **Origin**, type _vsd_
+- under **Origin**, type vsd
 - leave **Conditions** blank
-- under **State**, type _$speak_
-- under **New Value**, type _#speak_
+- under **State**, type $speak
+- under **New Value**, type #speak
 4. Check to see that the speech is working by clicking on any hotspot within the VSD.
 
 ### **Optional Step: Change the voice**
@@ -64,26 +64,26 @@ Want a voice that's not currently available?
 > **Bonus Adventure:** See if you can problem solve this step before asking a Project Open team member for assistance!
 
 ### **Step 6: Check to be sure the UI is functioning properly**
-1. On your keyboard, hold **option + D** so that the UI fills the screen.
+1. On your keyboard, hold **option + D** (Alt + D for Windows) so that the UI fills the screen.
 2. The same command (option + D) will close the full screen and return to the designer interface. 
 
 ### **Step 7: Add a new hotspot**
 1. Look at the bedroom image.
 2. Hover the cursor where you want the left corner of the box to begin. _Tip: aim for the garland on the wall._
-3. When you have the cursor where you want the box to start, note those x,y coordinates.
-4. Go to the UI spreadsheet.
-5. In Row 5, column E, insert the x coordinate.
-6. In Row 5, column F, insert the y coordinate.
+3. When you have the cursor where you want the box to start, note those _x_ and _y_ coordinates.
+4. Go to the spreadsheet.
+5. In Row 5, column E, insert the _x_ coordinate.
+6. In Row 5, column F, insert the _y_ coordinate.
 
 <img width="756" alt="Screenshot 2024-01-09 at 11 11 00 AM" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/b7c4fee7-8ae4-46af-af67-e5c09a9ce379">
 
-7. To figure out width (w) move your cursor across screen until you are at the point where you want your hotspot to end. 
-- Note the X coordinate. 
-- Subtract the x coordinate in the spreadsheet from this number. 
+7. To figure out width _(w)_ move your cursor across screen until you are at the point where you want your hotspot to end. 
+- Note the _x_ coordinate. 
+- Subtract the _x_ coordinate in the spreadsheet from this number. 
 - Enter in sheet row 5, column G. 
 
-8. To figure out height (h) repeat the previous step, find the location where you want the lower right corner of the hotspot to be. 
-- Subtract y coordinate in spreadsheet from the y coordinate of your cursor.
+8. To figure out height _(h)_ repeat the previous step, find the location where you want the lower right corner of the hotspot to be. 
+- Subtract _y_ coordinate in spreadsheet from the _y_ coordinate of your cursor.
 - Enter in sheet row 5, column H. 
 
 ### **Step 8: Sync the changes in the spreadsheet with the UI**

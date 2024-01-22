@@ -19,7 +19,7 @@ This folder contains all the resources that you will need to create each of the 
 - [Static universal core board](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Maker-Day-at-ATIA-2024#destination-static-universal-core-board)
 - [Mandarin-English core board](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Maker-Day-at-ATIA-2024#destination-mandarinenglish-core-board)
 - [Keyboard](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Maker-Day-at-ATIA-2024#destination-keyboard)
-- [Group Scanning]
+- [Group Scanning](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Maker-Day-at-ATIA-2024/_edit#destination-group-scanning)
 
 ### 3. **Optional Step: Create a [Github](https://github.com/) account**
 - Join the OS-DPI [Repository](https://github.com/UNC-Project-Open-AAC/OS-DPI) by signing up for a Github account is optional for Maker Day, but having one will allow you to be able to interact with this inclusive community by creating discussion posts, commenting on other projects, asking for help with a design, etc.
@@ -355,3 +355,33 @@ You did it! You created a core board that toggles between two languages in OS-DP
 
 
 _**You did it! You created a keyboard in OS-DPI. Nice work! [Show off](https://github.com/UNC-Project-Open-AAC/OS-DPI/discussions/categories/show-and-tell) your work in GitHub!**_
+
+# Destination: Group Scanning
+
+<img width="520" alt="Screenshot 2024-01-22 at 3 26 46 PM" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/65a4c41b-472c-43bc-b449-d6807bfb2696">
+
+**This AAC journey will take you through setting up a group scanning pattern for the static universal core board example.**
+ 
+**The scanning pattern will be by group, then row, then linear. The groups are defined in the spreadsheet data.**
+
+<img width="214" alt="image" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/616c0de9-68a9-4372-8ffa-efb2c8f5950d">
+
+**Group 1 includes the words and symbols in rows 1-3 and columns 1-3, Group 2 includes the words and symbols in row 1-3, columns 4-6, Group 3 includes the words and symbols in rows 4-6, columns 1-3, and Group 4 includes the words and symbols in rows 4-6, columns 4-6.**
+
+### Step One: Setting the Scan Pattern
+ 
+1.      Go to the [**Patterns**](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Patterns) tab
+1.      Select **File** --> **Add Pattern**
+1.      **Name** the pattern,** 4 group scan** 
+1.      Set the **Cue** to **yellow overlay**
+1.      Select **Add** --> **Group**
+1.      **Name** the group, **4 group**
+1.      Select **Add** --> **Selector**
+1.      Select **Add** --> **Group By**
+1.      Choose **#group**
+1.      Set the **Cue** to **red overlay**
+1.      Select **Add** --> **Order By**
+1.      Choose **#group**
+
+
+

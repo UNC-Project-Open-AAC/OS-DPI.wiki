@@ -364,9 +364,21 @@ _**You did it! You created a keyboard in OS-DPI. Nice work! [Show off](https://g
  
 **The scanning pattern will be by group, then row, then linear. The groups are defined in the [spreadsheet](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Using-Spreadsheets) data.**
 
-**Open the spreadsheet and you will see how the data for this UI are arranged. Group 1 includes the words and symbols in rows 1-3 and columns 1-3, Group 2 includes the words and symbols in row 1-3, columns 4-6, Group 3 includes the words and symbols in rows 4-6, columns 1-3, and Group 4 includes the words and symbols in rows 4-6, columns 4-6.**
+### **Step One: Upload the static universal core board UI**
+1. Open a new OS-DPI [window](https://unc-project-open-aac.github.io/OS-DPI/#new)
+2. **File** --> **Import**
+3. Select _4 group scan.osdpi_ from the OS-DPI_Maker_Day_Resources folder
 
-### Step One: Setting the scan pattern
+### **Step Two: Open the spreadsheet**
+1. Open the sheet _Static_universal_core_group_scan.xlsx_ within the OS-DPI_Maker_Day_Resources folder.
+
+**Open the spreadsheet and you will see how the data for this UI are arranged:**
+- Group 1 includes the words and symbols in rows 1-3 and columns 1-3
+- Group 2 includes the words and symbols in row 1-3, columns 4-6
+- Group 3 includes the words and symbols in rows 4-6, columns 1-3
+- Group 4 includes the words and symbols in rows 4-6, columns 4-6.
+
+### Step Three: Setting the scan pattern
 1. Go to the [**Patterns**](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Patterns) tab
 1. Select **File** --> **Add Pattern**
 1. **Name** the pattern,** 4 group scan** 
@@ -380,7 +392,7 @@ _**You did it! You created a keyboard in OS-DPI. Nice work! [Show off](https://g
 1. Select **Add** --> **Order By**
 1. Choose **#group**
 
-### Step Two: Setting the scanning method
+### Step Four: Setting the scanning method
 1. Select **Add** --> **Method**
 1. Name the method, 2 step scan
 1. Select the Active box.
@@ -388,7 +400,7 @@ _**You did it! You created a keyboard in OS-DPI. Nice work! [Show off](https://g
 
 **Next, we’ll set the keyboard keys to function as the selectors (or switches) for our 2-step scanning.**
 
-### Step Three: Set keyboard keys
+### Step Five: Set keyboard keys
 
 1. Select **Add** --> **Key Handler**
 1. Select **Key Up** (to indicate the key will be activated when it is released versus when it is first pressed).

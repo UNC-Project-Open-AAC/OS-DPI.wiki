@@ -194,9 +194,10 @@ Embarking on this AAC adventure will take you through the steps to create a core
 **Step Five: Program Speech**
 1. Go to [**Layout**](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Layout) tab
 2. Click on [Speech](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Speech)
-3. Select Mandarin-Google (if available on your machine). 
-> Note:  You can select from any voices available on your machine. Want a voice that's not currently available? **Bonus Adventure:** See if you can problem solve this step before asking a Project Open team member for assistance!
+3. In the Voice dropdown box, scroll and select Yu-Shu (Mandarin voice). 
+> Note: Your machine may have a different selection of voices depending on what is already downloaded and available 
 
+You did it! You created a core board that toggles between two languages in OS-DPI. [Show off](https://github.com/UNC-Project-Open-AAC/OS-DPI/discussions/categories/show-and-tell) your work in GitHub!
 
 # Destination: Keyboard
 

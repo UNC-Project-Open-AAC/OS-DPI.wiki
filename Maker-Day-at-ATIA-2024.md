@@ -97,9 +97,9 @@ _**Congratulations! You made it to the VSD destination! [Show off](https://githu
 
 <img width="620" alt="static core board" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/06c05228-33fb-482c-b45d-e1f1d6063e14">
 
-To create this core board, you’ll first need to upload the [spreadsheet](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Using-Spreadsheets) where the data is maintained and the content/media (the symbols).
-
 ### **Step 1: Open a new OS-DPI window**
+
+To create this core board, you’ll first need to upload the [spreadsheet](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Using-Spreadsheets) where the data is maintained and the content/media (the symbols).
 
 ### **Step 2: Upload the spreadsheet for the UI**
 1. **File** --> **Load sheet**
@@ -120,18 +120,18 @@ The loaded words and symbols should display in your UI. Now let’s program an a
 ### **Step 5: Program a speak action**
 1. Go to [**Actions**](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Actions) tab 
 2. Select **Add** --> **Action**
-3. Go to **Origin** box --> type _‘grid’_
-4. Go to **State** box --> type _$Speak_
-5. Go to **New value** box --> type _#label_
+3. Go to **Origin** box --> type ‘grid’
+4. Go to **State** box --> type $Speak
+5. Go to **New value** box --> type #label
  
 
 _**That’s it! Great work, you’ve created a simple, 36 location UI, that speaks. [Show off](https://github.com/UNC-Project-Open-AAC/OS-DPI/discussions/categories/show-and-tell) your work in GitHub!**_
 
-# Destination: Mandarin/English core board
+# Destination: English-Mandarin core board
 
 <img width="620" alt="Screenshot 2024-01-04 at 10 58 05 AM" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/a9e4cc14-3f6a-4842-829b-d658a25c9fa7">
 
-Embarking on this AAC adventure will take you through the steps to create a core board that toggles between English and Mandarin. The core board is provided for you. Your challenge is to make it toggle between English and Mandarin.
+Embarking on this AAC adventure will take you through the steps to create a core board that toggles between English and Mandarin. The completed core board is provided for you. Your challenge is to make it toggle between English and Mandarin.
 
 ### **Step One: Upload the English-Mandarin UI in OS-DPI.**
 1. Open a new OS-DPI [window](https://unc-project-open-aac.github.io/OS-DPI/#new).

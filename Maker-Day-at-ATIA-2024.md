@@ -409,8 +409,3 @@ _**You did it! You created a keyboard in OS-DPI. Nice work! [Show off](https://g
 to activate.**
 
 _**You did it! You set up a group scanning pattern on a static board in OS-DPI. Nice work! [Show off](https://github.com/UNC-Project-Open-AAC/OS-DPI/discussions/categories/show-and-tell) your work in GitHub!**_
-
-
-
- 
-

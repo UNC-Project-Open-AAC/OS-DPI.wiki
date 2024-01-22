@@ -17,7 +17,7 @@ This folder contains all the resources that you will need to create each of the 
 
 - [Visual scene display](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Maker-Day-at-ATIA-2024#destination-visual-scene-display)
 - [Static universal core board](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Maker-Day-at-ATIA-2024#destination-static-universal-core-board)
-- [Mandarin/English core board](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Maker-Day-at-ATIA-2024#destination-mandarinenglish-core-board)
+- [Mandarin-English core board](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Maker-Day-at-ATIA-2024#destination-mandarinenglish-core-board)
 - [Keyboard](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Maker-Day-at-ATIA-2024#destination-keyboard)
 - [Group Scanning]
 
@@ -334,19 +334,19 @@ You did it! You created a core board that toggles between two languages in OS-DP
 40. Select **Add** --> **Action**  
 * In the **Origin** box, type **kb** 
 * In the **State** box, type **$Display** 
-* In the **New Value** box, type add_letter (#label) 
+* In the **New Value** box, type **add_letter (#label)**
 41. Select **Add** --> **Action**  
-* In the **Origin** box, type kb 
-* In the **State** box, type $prefix 
-* In the **New Value** box, type add_letter (‘#label) 
+* In the **Origin** box, type **kb** 
+* In the **State** box, type **$prefix** 
+* In the **New Value** box, type **add_letter (‘#label)** 
 42. Select **Add** --> **Action** 
-* In the **Origin** box, type predict  
-* In the **State** box, type $Display 
-* In the **New Value** box, type replace_last(#label + ‘ ‘) 
+* In the **Origin** box, type **predict**  
+* In the **State** box, type **$Display** 
+* In the **New Value** box, type **replace_last(#label + ‘ ‘)** 
 43. Select **Add** --> **Action** 
-* In the **Origin** box, type predict 
-* In the **State** box, type $prefix 
-* In the **New Value** box, type ‘’ 
+* In the **Origin** box, type **predict** 
+* In the **State** box, type **$prefix** 
+* In the **New Value** box, type **‘’** 
   
 **Use the screenshot below to help you fill in the Actions, or to double-check your work.**
 

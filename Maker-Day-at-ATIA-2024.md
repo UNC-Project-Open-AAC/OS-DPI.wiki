@@ -218,7 +218,7 @@ Embarking on this AAC adventure will take you through the steps to create a core
 6. _With the **Stack** highlighted_, select **Add** --> **Display** 
 7. Adjust the **Scale** to 0.3 
 8. _With **Stack** highlighted_, select **Add** --> **Grid** 
-9. Select the **Name** box and change the name to predict 
+9. Select the **Name** box and change the name to **predict** 
 
 
 **The loaded letters and punctation should display in your UI. Next, we’ll add another grid to display the prediction content.** 
@@ -226,7 +226,7 @@ Embarking on this AAC adventure will take you through the steps to create a core
  
 10. _With **Stack** highlighted,_ select **Add** --> **Grid**
 
-11. Select the **Name** box and change the name to kb (for _keyboard_) 
+11. Select the **Name** box and change the name to **kb** (for _keyboard_) 
 
 
 **You’ll notice that the letters and punctation is showing up for both grids. We need to further define the grids using a “Filter” to indicate which content should be presented in each grid.**
@@ -234,25 +234,25 @@ Embarking on this AAC adventure will take you through the steps to create a core
 
 12. Select the **predict grid**
 13. Select **Add** --> **Filter**  
-* From the **#Field** drop-down, choose #sheetName 
-* From the **Operator** drop-down, select Equals 
-* Select the **Value** box and type ‘predict’ 
+* From the **#Field** drop-down, choose **#sheetName**
+* From the **Operator** drop-down, select **Equals** 
+* Select the **Value** box and type **‘predict’**
 14. Select **Add** --> **Filter** 
-* From the **#Field** drop-down, choose #label 
-* From the **Operator** drop-down, choose Starts with 
-* Select the **Value** box and type $prefix 
+* From the **#Field** drop-down, choose **#label**
+* From the **Operator** drop-down, choose **Starts with**
+* Select the **Value** box and type **$prefix** 
 15. Select the **Fill items** checkbox.  
 16. Adjust the **Rows** to 1 and **Columns** to 5  
 17. Adjust the **Scale** to 0.20 
 18. Select the **kb grid**  
 19. Select **Add** --> **Filter**  
-* From the **#Field** drop-down, choose #sheetName 
-* From the **Operator** drop-down, select Equals 
-* Select the **Value** box and type ‘kb’ 
+* From the **#Field** drop-down, choose **#sheetName**
+* From the **Operator** drop-down, select **Equals** 
+* Select the **Value** box and type **‘kb’** 
 20. Select **Add** --> **Filter** 
-* From the **Field** Drop-down, choose #case 
-* From the **Operator** drop-down, choose equals 
-* Select the **Value** box and type $case 
+* From the **Field** Drop-down, choose **#case** 
+* From the **Operator** drop-down, choose **equals** 
+* Select the **Value** box and type **$case** 
 
 
 **Next, let’s add a SPACE button.** 
@@ -278,12 +278,12 @@ Embarking on this AAC adventure will take you through the steps to create a core
 
 28. Go to the [**Actions**](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Actions) tab 
 29. Select **Add** --> **Action** 
-* In the **Origin** box, type init 
-* In the **State** box, type $case 
-* For **New value**, type ‘lower’ 
+* In the **Origin** box, type **init** 
+* In the **State** box, type **$case** 
+* For **New value**, type **‘lower’** 
 30. Select **Add** --> **Update** 
-* In the **State** box, type $prefix 
-* For **New value,** type ‘’ 
+* In the **State** box, type **$prefix** 
+* For **New value,** type **‘’** 
 
 
 **The above steps initiate the UI to load with the lower case keyboard and set the prefix state to empty.**  
@@ -291,48 +291,48 @@ Embarking on this AAC adventure will take you through the steps to create a core
 
 31. Go to the [**Actions**](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Actions) tab 
 32. Select **Add** --> **Action** 
-* In the **Origin** box, type SPACE 
-* In the **State** box, type $Display 
-* In the **New Value box**, type add_letter (‘ ’) 
+* In the **Origin** box, type **SPACE** 
+* In the **State** box, type **$Display** 
+* In the **New Value box**, type **add_letter (‘ ’)** 
 33. Select **Add** --> **Update** 
-* In the **State** box, type $prefix 
-* In the **New Value** box, type ‘’ 
+* In the **State** box, type **$prefix** 
+* In the **New Value** box, type **‘’** 
 
 
 **You have programmed the SPACE button to add a space and reset the prediction buttons by setting the prefix state to empty. Next let’s make the Shift button toggle between Upper and Lower case.**
 
 
 34. Select **Add** --> **Action** 
-* In the **Origin** box, type kb 
-* In the **Conditions** box, type #label=’SHIFT’ 
-* In the **State** box, type $case 
-* For the **New Value** box, type #newcase 
+* In the **Origin** box, type **kb** 
+* In the **Conditions** box, type **#label=’SHIFT’** 
+* In the **State** box, type **$case** 
+* For the **New Value** box, type **#newcase** 
 35. Select **Add** --> **Action** 
-* In the **Origin** box, type kb 
-* In the **Conditions** box, type #label=’Speak’ 
-* In the **State** box, type $Speak 
-* For the **New Value** box, type $Display 
+* In the **Origin** box, type **kb** 
+* In the **Conditions** box, type **#label=’Speak’** 
+* In the **State** box, type **$Speak** 
+* For the **New Value** box, type **$Display** 
 36. Select **Add** --> **Action** 
-* In the **Origin** box, type kb 
-* In the **Conditions** box, type #label=’Clear’ 
-* In the **State** box, type $Display 
-* In the **New Value** box, type ‘’ 
+* In the **Origin** box, type **kb** 
+* In the **Conditions** box, type **#label=’Clear’** 
+* In the **State** box, type **$Display** 
+* In the **New Value** box, type **‘’** 
 37. Select **Add** --> **Update**
-* In the **State** box, type $prefix 
-* In the **New Value* box, type ‘’ 
+* In the **State** box, type **$prefix** 
+* In the **New Value* box, type **‘’** 
 38. Select **Add** --> **Action** 
-* In the **Origin** box, type kb 
-* In the **Conditions** box, type #label=’Delete’ 
-* In the **State** box, type $Display 
-* In the **New Value** box, type replace_last_letter (‘’) 
+* In the **Origin** box, type **kb** 
+* In the **Conditions** box, type **#label=’Delete’**
+* In the **State** box, type **$Display** 
+* In the **New Value** box, type **replace_last_letter (‘’)** 
 39. Select **Add** --> **Action** 
-* In the **Origin** box, type kb 
-* In the **Conditions** box, type #label=’Delete’ 
-* In the **State** box, type $prefix 
-* In the **New Value** box, type replace_last_letter (‘’) 
+* In the **Origin** box, type **kb** 
+* In the **Conditions** box, type **#label=’Delete’** 
+* In the **State** box, type **$prefix** 
+* In the **New Value** box, type **replace_last_letter (‘’)** 
 40. Select **Add** --> **Action**  
-* In the **Origin** box, type kb 
-* In the **State** box, type $Display 
+* In the **Origin** box, type **kb** 
+* In the **State** box, type **$Display** 
 * In the **New Value** box, type add_letter (#label) 
 41. Select **Add** --> **Action**  
 * In the **Origin** box, type kb 

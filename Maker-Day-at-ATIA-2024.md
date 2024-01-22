@@ -382,6 +382,3 @@ _**You did it! You created a keyboard in OS-DPI. Nice work! [Show off](https://g
 1.      Set the **Cue** to **red overlay**
 1.      Select **Add** --> **Order By**
 1.      Choose **#group**
-
-
-

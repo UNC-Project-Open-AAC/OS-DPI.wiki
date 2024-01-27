@@ -8,7 +8,7 @@ _**Have an idea for a novel UI? [Post](https://github.com/UNC-Project-Open-AAC/O
 
 # **Getting Started**
 
-### 1. **Download the Maker Day folder [here](https://www.dropbox.com/s/dqwxkbavhbktnv3/OS-DPI_Maker_Day_Resources.zip?dl=0)**
+### 1. **Download the Maker Day folder [here.](https://www.dropbox.com/s/dqwxkbavhbktnv3/OS-DPI_Maker_Day_Resources.zip?dl=0)**
 This folder contains all the resources that you will need to create each of the four UI destinations (i.e. spreadsheet and media). We’ve also included the completed UIs as .osdpi files so that you can skip ahead to the end of the adventure and realize the final destination. Or, you may choose to open a completed UI and start there.
 
 
@@ -21,7 +21,7 @@ This folder contains all the resources that you will need to create each of the 
 - [Keyboard](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Maker-Day-at-ATIA-2024#destination-keyboard)
 - [Group Scanning](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Maker-Day-at-ATIA-2024#destination-group-scanning)
 
-### 3. **Optional Step: Create a [Github](https://github.com/) account**
+### 3. **Optional Step: Create a [Github](https://github.com/) account.**
 - Join the OS-DPI [Repository](https://github.com/UNC-Project-Open-AAC/OS-DPI) by signing up for a Github account is optional for Maker Day, but having one will allow you to be able to interact with this inclusive community by creating discussion posts, commenting on other projects, asking for help with a design, etc.
 
 ### 4. **Begin adventuring!**  
@@ -30,23 +30,23 @@ This folder contains all the resources that you will need to create each of the 
 
 <img width="337" alt="bedroom_VSD" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/278462e6-0115-42aa-8d91-0d9176ba9782">
 
-### **Step 1: Open a new OS-DPI [window](https://unc-project-open-aac.github.io/OS-DPI/#new)**
+### **Step 1: Open a new OS-DPI [window.](https://unc-project-open-aac.github.io/OS-DPI/#new)**
 
-### **Step 2: Upload the spreadsheet for the VSD UI**
+### **Step 2: Upload the spreadsheet for the VSD UI.**
 - **File** --> **Import**
 - Select _bedroom_VSD.xslx_ file from OS-DPI_Maker_Day_Resources.zip [folder](https://www.dropbox.com/s/dqwxkbavhbktnv3/OS-DPI_Maker_Day_Resources.zip?dl=0)
 
-### **Step 3: Upload the content (media)**
+### **Step 3: Upload the content (media).**
 - **File** --> **Load** **media**
 - Select the images for the UI within the OS-DPI_Maker_Day_Resources.zip [folder](https://www.dropbox.com/s/dqwxkbavhbktnv3/OS-DPI_Maker_Day_Resources.zip?dl=0)
 
-### **Step 4: Create VSD in Layout**
+### **Step 4: Create VSD in Layout.**
 1. Click on the [**Layout**](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Layout) tab
 2. Select **Add** --> [**Stack**](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Stack)
 3. Select **Add** --> [**VSD**](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/VSD)
 4. The image and the hotspots should now appear on the left side of the OS-DPI window 
 
-### **Step 5: Add Speech**
+### **Step 5: Add Speech.**
 1. Select the [**Actions**](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Actions) tab
 2. **Add** --> **Action**
 3. Fill out the boxes in this way:
@@ -56,18 +56,18 @@ This folder contains all the resources that you will need to create each of the 
 - under **New Value**, type #speak
 4. Check to see that the speech is working by clicking on any hotspot within the VSD.
 
-### **Optional Step: Change the voice**
+### **Optional Step: Change the voice.**
 1. Click on **Layout**
 2. Click on the dropdown **Speech**
 3. A box will open and you can select from any voices available on your machine. 
 Want a voice that's not currently available? 
 > **Bonus Adventure:** See if you can problem solve this step before asking a Project Open team member for assistance!
 
-### **Step 6: Check to be sure the UI is functioning properly**
+### **Step 6: Check to be sure the UI is functioning properly.**
 1. On your keyboard, hold **option + D** (Alt + D for Windows) so that the UI fills the screen.
 2. The same command (option + D) will close the full screen and return to the designer interface. 
 
-### **Step 7: Add a new hotspot**
+### **Step 7: Add a new hotspot.**
 1. Look at the bedroom image.
 2. Hover the cursor where you want the left corner of the box to begin. _Tip: aim for the garland on the wall._
 3. When you have the cursor where you want the box to start, note those _x_ and _y_ coordinates.
@@ -86,7 +86,7 @@ Want a voice that's not currently available?
 - Subtract _y_ coordinate in spreadsheet from the _y_ coordinate of your cursor.
 - Enter in sheet row 5, column H. 
 
-### **Step 8: Sync the changes in the spreadsheet with the UI**
+### **Step 8: Sync the changes in the spreadsheet with the UI.**
 - **Save** the spreadsheet.
 - Return to OS-DPI file in the browser.
 - Select **File** --> **Reload sheet**
@@ -97,27 +97,27 @@ _**Congratulations! You made it to the VSD destination! [Show off](https://githu
 
 <img width="620" alt="static core board" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/06c05228-33fb-482c-b45d-e1f1d6063e14">
 
-### **Step 1: Open a new OS-DPI window**
+### **Step 1: Open a new OS-DPI window.**
 
 To create this core board, you’ll first need to upload the [spreadsheet](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Using-Spreadsheets) where the data is maintained and the content/media (the symbols).
 
-### **Step 2: Upload the spreadsheet for the UI**
+### **Step 2: Upload the spreadsheet for the UI.**
 1. **File** --> **Load sheet**
 2. Select _Static_Universal_Core.xlsx_ from OS-DPI_Maker_Day_Resources.zip [folder](https://www.dropbox.com/s/dqwxkbavhbktnv3/OS-DPI_Maker_Day_Resources.zip?dl=0)--> Open
 
-### **Step 3: Load Content (media)**
+### **Step 3: Load Content (media).**
 1. Select **File** --> **Load Media**
 2. Select _ARASAAC_Open_Source_ from OS-DPI_Maker_Day_Resources.zip [folder](https://www.dropbox.com/s/dqwxkbavhbktnv3/OS-DPI_Maker_Day_Resources.zip?dl=0) --> select all files --> Open
 
 The words and the symbols needed for this UI have been loaded into the system, (even though you do not _see_ any changes occur yet). Now let’s design the page to display this content.
 
-### **Step 4: Design the page**
+### **Step 4: Design the page.**
 1. Go to [**Layout**](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Layout) tab
 2. Select **Add** --> [**Grid**](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Grid) 
 
 The loaded words and symbols should display in your UI. Now let’s program an action to speak when each button is selected.
 
-### **Step 5: Program a speak action**
+### **Step 5: Program a speak action.**
 1. Go to [**Actions**](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Actions) tab 
 2. Select **Add** --> **Action**
 3. Go to **Origin** box --> type ‘grid’
@@ -140,7 +140,7 @@ Embarking on this AAC adventure will take you through the steps to create a core
 
 **You should now see the core board, complete with symbols, on the left side of the screen. The next step is to edit the [spreadsheet](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Using-Spreadsheets) where the data is managed to create a new button to toggle between English and Mandarin symbols.**
 
-### **Step Two: Edit the spreadsheet**
+### **Step Two: Edit the spreadsheet.**
 1. Open the spreadsheet _English-Mandarin_grid_final.xlsx_ within the OS-DPI_Maker_Day_Resources [folder](https://www.dropbox.com/s/dqwxkbavhbktnv3/OS-DPI_Maker_Day_Resources.zip?dl=0).
 2. Type “Mandarin” into the spreadsheet at row 52/column E.
 3. Save the spreadsheet.
@@ -148,7 +148,7 @@ Embarking on this AAC adventure will take you through the steps to create a core
 
 **The Mandarin toggle button now appears in the left bottom corner of the UI grid. Now, we need to create some actions for the button.**
 
-### **Step Three: Add the Mandarin Tab and Grid**
+### **Step Three: Add the Mandarin Tab and Grid.**
 1.  Go to **Layout** tab
 1.  Select **Tab Control tabs** (listed under Display)
 1.  Select **Add**  → **Tab**  
@@ -166,7 +166,7 @@ Embarking on this AAC adventure will take you through the steps to create a core
 
 **The UI now has a layout, but it doesn’t do everything it needs to. The next step is to program actions into the design.**
 
-### **Step Four: Add Actions**
+### **Step Four: Add Actions.**
 
 1. Go to the [**Actions**](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Actions) tab
 2. Select **Add** --> **Action**
@@ -191,7 +191,7 @@ Embarking on this AAC adventure will take you through the steps to create a core
 
 **The UI now toggles between English and Mandarin but does not have the speech programmed.**
 
-**Step Five: Program Speech**
+**Step Five: Program Speech.**
 1. Go to [**Layout**](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Layout) tab
 2. Click on [Speech](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Speech)
 3. In the Voice dropdown box, scroll and select Yu-Shu (Mandarin voice). 
@@ -206,7 +206,7 @@ You did it! You created a core board that toggles between two languages in OS-DP
 
 **To create this keyboard, you’ll first need to upload the [spreadsheet](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Using-Spreadsheets) where the data for this UI is maintained.** 
 
-1. Open a new OS-DPI [window](https://unc-project-open-aac.github.io/OS-DPI/#new). 
+1. Open a new OS-DPI [window](https://unc-project-open-aac.github.io/OS-DPI/#new) 
 2. **File** --> **Load Sheet** 
 3. Select _keyboard.xlsx_ from the OS-DPI_Maker_Day_Resources.zip [folder](https://www.dropbox.com/s/dqwxkbavhbktnv3/OS-DPI_Maker_Day_Resources.zip?dl=0). 
 
@@ -364,13 +364,13 @@ _**You did it! You created a keyboard in OS-DPI. Nice work! [Show off](https://g
  
 **The scanning pattern will be by group, then row, then linear. The groups are defined in the [spreadsheet](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Using-Spreadsheets) data.**
 
-### **Step One: Upload the static universal core board UI**
+### **Step One: Upload the static universal core board UI.**
 1. Open a new OS-DPI [window](https://unc-project-open-aac.github.io/OS-DPI/#new)
 2. **File** --> **Import**
 
 3. Select _4 group scan.osdpi_ from the OS-DPI_Maker_Day_Resources [folder](https://www.dropbox.com/s/dqwxkbavhbktnv3/OS-DPI_Maker_Day_Resources.zip?dl=0)
 
-### **Step Two: Open the spreadsheet**
+### **Step Two: Open the spreadsheet.**
 1. Open the sheet _Static_universal_core_group_scan.xlsx_ within the OS-DPI_Maker_Day_Resources folder.
 
 **Open the spreadsheet and you will see how the data for this UI are arranged:**
@@ -379,7 +379,7 @@ _**You did it! You created a keyboard in OS-DPI. Nice work! [Show off](https://g
 - Group 3 includes the words and symbols in rows 4-6, columns 1-3
 - Group 4 includes the words and symbols in rows 4-6, columns 4-6.
 
-### Step Three: Setting the scan pattern
+### **Step Three: Setting the scan pattern.**
 1. Go to the [**Patterns**](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Patterns) tab
 1. Select **File** --> **Add Pattern**
 1. **Name** the pattern,** 4 group scan** 
@@ -393,7 +393,7 @@ _**You did it! You created a keyboard in OS-DPI. Nice work! [Show off](https://g
 1. Select **Add** --> **Order By**
 1. Choose **#group**
 
-### Step Four: Setting the scanning method
+### **Step Four: Setting the scanning method.**
 1. Select **Add** --> **Method**
 1. Name the method, 2 step scan
 1. Select the Active box.
@@ -401,7 +401,7 @@ _**You did it! You created a keyboard in OS-DPI. Nice work! [Show off](https://g
 
 **Next, we’ll set the keyboard keys to function as the selectors (or switches) for our 2-step scanning.**
 
-### Step Five: Set keyboard keys
+### **Step Five: Set keyboard keys.**
 
 1. Select **Add** --> **Key Handler**
 1. Select **Key Up** (to indicate the key will be activated when it is released versus when it is first pressed).

@@ -114,7 +114,7 @@ The words and the symbols needed for this UI have been loaded into the system, (
 ### **Step 4: Design the page**
 1. Go to [**Layout**](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Layout) tab
 2. Select **Add** --> [**Grid**](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Grid) 
- 
+
 The loaded words and symbols should display in your UI. Now let’s program an action to speak when each button is selected.
 
 ### **Step 5: Program a speak action**
@@ -367,6 +367,7 @@ _**You did it! You created a keyboard in OS-DPI. Nice work! [Show off](https://g
 ### **Step One: Upload the static universal core board UI**
 1. Open a new OS-DPI [window](https://unc-project-open-aac.github.io/OS-DPI/#new)
 2. **File** --> **Import**
+
 3. Select _4 group scan.osdpi_ from the OS-DPI_Maker_Day_Resources [folder](https://www.dropbox.com/s/dqwxkbavhbktnv3/OS-DPI_Maker_Day_Resources.zip?dl=0)
 
 ### **Step Two: Open the spreadsheet**

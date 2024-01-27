@@ -97,7 +97,7 @@ _**Congratulations! You made it to the VSD destination! [Show off](https://githu
 
 <img width="620" alt="static core board" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/06c05228-33fb-482c-b45d-e1f1d6063e14">
 
-### **Step 1: Open a new OS-DPI window.**
+### **Step 1: Open a new OS-DPI [window.](https://unc-project-open-aac.github.io/OS-DPI/#new)**
 
 To create this core board, you’ll first need to upload the [spreadsheet](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Using-Spreadsheets) where the data is maintained and the content/media (the symbols).
 

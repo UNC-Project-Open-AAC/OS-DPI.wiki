@@ -34,11 +34,11 @@ This folder contains all the resources that you will need to create each of the 
 
 ### **Step 2: Upload the spreadsheet for the VSD UI**
 - **File** --> **Import**
-- Select _bedroom_VSD.xslx_ file from OS-DPI_Maker_Day_Resources.zip [folder](https://github.com/UNC-Project-Open-AAC/OS-DPI/discussions/239)
+- Select _bedroom_VSD.xslx_ file from OS-DPI_Maker_Day_Resources.zip [folder](https://www.dropbox.com/s/dqwxkbavhbktnv3/OS-DPI_Maker_Day_Resources.zip?dl=0)
 
 ### **Step 3: Upload the content (media)**
 - **File** --> **Load** **media**
-- Select the images for the UI within the OS-DPI_Maker_Day_Resources.zip [folder](https://github.com/UNC-Project-Open-AAC/OS-DPI/discussions/239)
+- Select the images for the UI within the OS-DPI_Maker_Day_Resources.zip [folder](https://www.dropbox.com/s/dqwxkbavhbktnv3/OS-DPI_Maker_Day_Resources.zip?dl=0)
 
 ### **Step 4: Create VSD in Layout**
 1. Click on the [**Layout**](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Layout) tab
@@ -103,11 +103,11 @@ To create this core board, you’ll first need to upload the [spreadsheet](https
 
 ### **Step 2: Upload the spreadsheet for the UI**
 1. **File** --> **Load sheet**
-2. Select _Static_Universal_Core.xlsx_ from OS-DPI_Maker_Day_Resources.zip [folder](https://github.com/UNC-Project-Open-AAC/OS-DPI/discussions/239)--> Open
+2. Select _Static_Universal_Core.xlsx_ from OS-DPI_Maker_Day_Resources.zip [folder](https://www.dropbox.com/s/dqwxkbavhbktnv3/OS-DPI_Maker_Day_Resources.zip?dl=0)--> Open
 
 ### **Step 3: Load Content (media)**
 1. Select **File** --> **Load Media**
-2. Select _ARASAAC_Open_Source_ from OS-DPI_Maker_Day_Resources.zip [folder](https://github.com/UNC-Project-Open-AAC/OS-DPI/discussions/239) --> select all files --> Open
+2. Select _ARASAAC_Open_Source_ from OS-DPI_Maker_Day_Resources.zip [folder](https://www.dropbox.com/s/dqwxkbavhbktnv3/OS-DPI_Maker_Day_Resources.zip?dl=0) --> select all files --> Open
 
 The words and the symbols needed for this UI have been loaded into the system, (even though you do not _see_ any changes occur yet). Now let’s design the page to display this content.
 
@@ -136,12 +136,12 @@ Embarking on this AAC adventure will take you through the steps to create a core
 ### **Step One: Upload the English-Mandarin UI in OS-DPI.**
 1. Open a new OS-DPI [window](https://unc-project-open-aac.github.io/OS-DPI/#new).
 2. **File** —> **Import** 
-3. Select _English_grid.zip_ from the OS-DPI_Maker_Day_Resources [folder](https://github.com/UNC-Project-Open-AAC/OS-DPI/discussions/239).
+3. Select _English_grid.zip_ from the OS-DPI_Maker_Day_Resources [folder](https://www.dropbox.com/s/dqwxkbavhbktnv3/OS-DPI_Maker_Day_Resources.zip?dl=0).
 
 **You should now see the core board, complete with symbols, on the left side of the screen. The next step is to edit the [spreadsheet](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Using-Spreadsheets) where the data is managed to create a new button to toggle between English and Mandarin symbols.**
 
 ### **Step Two: Edit the spreadsheet**
-1. Open the spreadsheet _English-Mandarin_grid_final.xlsx_ within the OS-DPI_Maker_Day_Resources [folder](https://github.com/UNC-Project-Open-AAC/OS-DPI/discussions/239).
+1. Open the spreadsheet _English-Mandarin_grid_final.xlsx_ within the OS-DPI_Maker_Day_Resources [folder](https://www.dropbox.com/s/dqwxkbavhbktnv3/OS-DPI_Maker_Day_Resources.zip?dl=0).
 2. Type “Mandarin” into the spreadsheet at row 52/column E.
 3. Save the spreadsheet.
 4. In the OS-DPI window, select **File** --> **Reload/Load Sheet**
@@ -208,7 +208,7 @@ You did it! You created a core board that toggles between two languages in OS-DP
 
 1. Open a new OS-DPI [window](https://unc-project-open-aac.github.io/OS-DPI/#new). 
 2. **File** --> **Load Sheet** 
-3. Select _keyboard.xlsx_ from the OS-DPI_Maker_Day_Resources.zip [folder](https://github.com/UNC-Project-Open-AAC/OS-DPI/discussions/239). 
+3. Select _keyboard.xlsx_ from the OS-DPI_Maker_Day_Resources.zip [folder](https://www.dropbox.com/s/dqwxkbavhbktnv3/OS-DPI_Maker_Day_Resources.zip?dl=0). 
 
 
 **The letters, punctuation, and list of words to be used for prediction have now been loaded into the system, now let’s design the UI to display this content.**
@@ -367,7 +367,7 @@ _**You did it! You created a keyboard in OS-DPI. Nice work! [Show off](https://g
 ### **Step One: Upload the static universal core board UI**
 1. Open a new OS-DPI [window](https://unc-project-open-aac.github.io/OS-DPI/#new)
 2. **File** --> **Import**
-3. Select _4 group scan.osdpi_ from the OS-DPI_Maker_Day_Resources folder
+3. Select _4 group scan.osdpi_ from the OS-DPI_Maker_Day_Resources [folder](https://www.dropbox.com/s/dqwxkbavhbktnv3/OS-DPI_Maker_Day_Resources.zip?dl=0)
 
 ### **Step Two: Open the spreadsheet**
 1. Open the sheet _Static_universal_core_group_scan.xlsx_ within the OS-DPI_Maker_Day_Resources folder.

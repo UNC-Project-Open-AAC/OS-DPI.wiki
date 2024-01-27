@@ -8,7 +8,7 @@ _**Have an idea for a novel UI? [Post](https://github.com/UNC-Project-Open-AAC/O
 
 # **Getting Started**
 
-### 1. **Download the Maker Day folder [here](https://github.com/UNC-Project-Open-AAC/OS-DPI/discussions/239).**
+### 1. **Download the Maker Day folder [here](go.unc.edu/maker2024).**
 This folder contains all the resources that you will need to create each of the four UI destinations (i.e. spreadsheet and media). We’ve also included the completed UIs as .osdpi files so that you can skip ahead to the end of the adventure and realize the final destination. Or, you may choose to open a completed UI and start there.
 
 

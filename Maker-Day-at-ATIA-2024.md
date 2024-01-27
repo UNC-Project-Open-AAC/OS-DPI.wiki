@@ -366,12 +366,11 @@ _**You did it! You created a keyboard in OS-DPI. Nice work! [Show off](https://g
 
 ### **Step One: Upload the static universal core board UI.**
 1. Open a new OS-DPI [window](https://unc-project-open-aac.github.io/OS-DPI/#new)
-2. **File** --> **Import**
-
-3. Select _4 group scan.osdpi_ from the OS-DPI_Maker_Day_Resources [folder](https://www.dropbox.com/s/dqwxkbavhbktnv3/OS-DPI_Maker_Day_Resources.zip?dl=0)
+1. **File** --> **Import**
+1. Select _4 group scan.osdpi_ from the OS-DPI_Maker_Day_Resources [folder](https://www.dropbox.com/s/dqwxkbavhbktnv3/OS-DPI_Maker_Day_Resources.zip?dl=0)
 
 ### **Step Two: Open the spreadsheet.**
-1. Open the sheet _Static_universal_core_group_scan.xlsx_ within the OS-DPI_Maker_Day_Resources folder.
+1. Open the sheet _Static_universal_core_group_scan.xlsx_ within the OS-DPI_Maker_Day_Resources [folder](https://www.dropbox.com/s/dqwxkbavhbktnv3/OS-DPI_Maker_Day_Resources.zip?dl=0)
 
 **Open the spreadsheet and you will see how the data for this UI are arranged:**
 - Group 1 includes the words and symbols in rows 1-3 and columns 1-3

@@ -33,7 +33,7 @@ This folder contains all the resources that you will need to create each of the 
 ### **Step 1: Open a new OS-DPI [window.](https://unc-project-open-aac.github.io/OS-DPI/#new)**
 
 ### **Step 2: Upload the spreadsheet for the VSD UI.**
-- **File** --> **Import**
+- **File** --> **Load sheet**
 - Select _bedroom_VSD.xslx_ file from OS-DPI_Maker_Day_Resources.zip [folder](https://www.dropbox.com/s/dqwxkbavhbktnv3/OS-DPI_Maker_Day_Resources.zip?dl=0)
 
 ### **Step 3: Upload the content (media).**

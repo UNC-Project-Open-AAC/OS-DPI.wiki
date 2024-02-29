@@ -13,7 +13,7 @@
 - [[Keyboard with prediction]]
 - [[Photo audio]]
 - [[Text-based example]]
-- [[visual scene display]]
+- [[Visual scene display]]
 - [[Contact-like utterance-based system]]
 
 ### Tabs

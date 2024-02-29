@@ -1,4 +1,7 @@
-This <a href="https://unc-project-open-aac.github.io/OS-DPI/?fetch=examples/updated/grid_ex_2.osdpi">demo</a> is a simple example of core vocabulary in a grid layout.
+The intent of this <a href="https://unc-project-open-aac.github.io/OS-DPI/?fetch=examples/updated/grid_ex_2.osdpi">demo</a> is to simulate a dynamic display of a core word board with various forms of the words.
+
+The content for this demonstration UI is organized across multiple [sheets.](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Using-Spreadsheets#2-single-words-with-morphs) 
+
 
 ## **Features:**
 

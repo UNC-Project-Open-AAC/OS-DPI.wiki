@@ -1,5 +1,7 @@
 The intent of this <a href="https://unc-project-open-aac.github.io/OS-DPI/?fetch=examples/updated/grid_ex_2.osdpi">demo</a> is to simulate a dynamic display of a core word board with various forms of the words.
 
+Note: In the demo, you can switch between the developer mode and full-screen user-interface pressing the **Alt** or **Option** key followed by the **D** key.
+
 The content for this demonstration UI is organized across multiple [sheets.](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Using-Spreadsheets#2-single-words-with-morphs) 
 
 

@@ -1,5 +1,7 @@
 The purpose of this  <a href="https://unc-project-open-aac.github.io/OS-DPI/?fetch=examples/updated/keyboard_predict_ex_1.osdpi">demonstration UI</a> is to simulate a simple example of a keyboard with word prediction. 
 
+Note: In the demo, you can switch between the developer mode and full-screen user-interface pressing the **Alt** or **Option** key followed by the **D** key.
+
 Step-by-step [instructions](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Maker-Day-at-ATIA-2024#destination-keyboard) are available for this keyboard.
 
 ## **Features:**

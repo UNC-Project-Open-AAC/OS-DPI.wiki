@@ -1,5 +1,7 @@
 This <a href="https://unc-project-open-aac.github.io/OS-DPI/?fetch=examples/updated/grid_ex_1.osdpi">demo</a> is an example of an utterance-based system.
 
+Step-by-step [directions](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Maker-Day-at-ATIA-2024#destination-static-universal-core-board) to build this demo UI.
+
 ## **Features**
 
 - Core words

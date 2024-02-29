@@ -1,4 +1,6 @@
-This <a href="https://unc-project-open-aac.github.io/OS-DPI/?fetch=examples/updated/VSD_ex_1.osdpi">demonstration UI</a> is a simple example of a child-focused visual scene display. 
+This <a href="https://unc-project-open-aac.github.io/OS-DPI/?fetch=examples/updated/VSD_ex_1.osdpi">demonstration UI</a> is a simple example of a child-focused [visual scene display (VSD).](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/VSD) A VSD is a highly contextualized form of AAC. Typical components include real photographs, often depicting social interactions, and hotspots that when selected allow access to language. VSDs are often individualized to the AAC user and can be used at any age levels or abilities. 
+
+Step-by-step instructions to build this VSD are available [here](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Maker-Day-at-ATIA-2024#destination-visual-scene-display).
 
 ## **Features:**
 

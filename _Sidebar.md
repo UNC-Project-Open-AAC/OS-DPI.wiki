@@ -15,6 +15,7 @@
 - [[Text-based example]]
 - [[Visual scene display]]
 - [[Contact-like utterance-based system]]
+- [[Mandarin-English board]]
 
 ### Tabs
 

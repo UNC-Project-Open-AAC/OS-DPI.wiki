@@ -5,10 +5,10 @@ The content for this demonstration UI is organized across multiple [sheets.](htt
 
 ## **Features:**
 
-- Grid-based layout
+- [Grid](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Grid) layout
 - Core word symbols
 - 3 category pages (People, Places, and Describe)
-- Message window
+- Message window in the [display](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Display)
 - Keyboard
 - Speak function
 - Control buttons (Delete, Clear)

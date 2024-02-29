@@ -1,4 +1,4 @@
-An example of an utterance-based system.
+This <a href="https://unc-project-open-aac.github.io/OS-DPI/?fetch=examples/updated/grid_ex_1.osdpi">demo</a> is an example of an utterance-based system.
 
 ## **Features**
 

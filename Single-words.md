@@ -1,4 +1,6 @@
-The intent of this <a href="https://unc-project-open-aac.github.io/OS-DPI/?fetch=examples/updated/grid_ex_1.osdpi">demonstration UI</a> is to simulate a dynamic display of a 36 core word board. Step-by-step [directions](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Maker-Day-at-ATIA-2024#destination-static-universal-core-board) are available to build this demo UI.
+The intent of this <a href="https://unc-project-open-aac.github.io/OS-DPI/?fetch=examples/updated/grid_ex_1.osdpi">demonstration UI</a> is to simulate a dynamic display of a 36 core word board. 
+
+Step-by-step [directions](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Maker-Day-at-ATIA-2024#destination-static-universal-core-board) are available to build this demo UI.
 
 ## **Features**
 

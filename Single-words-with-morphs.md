@@ -1,4 +1,4 @@
-A simple example of core vocabulary in a grid layout.
+This <a href="https://unc-project-open-aac.github.io/OS-DPI/?fetch=examples/updated/grid_ex_2.osdpi">demo</a> is a simple example of core vocabulary in a grid layout.
 
 ## **Features:**
 

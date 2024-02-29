@@ -5,7 +5,7 @@ Step-by-step [directions](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Ma
 ## **Features**
 
 - Core words
-- Grid-based design 
+- [Grid](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Grid) design 
 - 6x6 grid (36 symbols)
 - Message window
 - Fully customizable (colors, fonts, symbols, etc.)

@@ -6,6 +6,16 @@
 - [[Getting started]]
 - [[Terminology]]
 - [[Using Spreadsheets]]
+
+### Demo UIs
+- [[Single words]]
+- [[Single words with morphs]]
+- [[Keyboard with prediction]]
+- [[Photo audio]]
+- [[Text-based example]]
+- [[visual scene display]]
+- [[Contact-like utterance-based system]]
+
 ### Tabs
 
 - [[Layout]]

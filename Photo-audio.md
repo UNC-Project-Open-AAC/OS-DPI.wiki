@@ -1,4 +1,4 @@
-This <a href="https://unc-project-open-aac.github.io/OS-DPI/?fetch=examples/updated/photo_audio_ex_1.osdpi">demonstration UI</a> is an example of a grid of photographs programmed to speak on selection. 
+The purpose of this <a href="https://unc-project-open-aac.github.io/OS-DPI/?fetch=examples/updated/photo_audio_ex_1.osdpi">demonstration UI</a> is to simulate an example of a grid of photographs that are programmed to speak on selection. 
 
 ## **Features:**
 

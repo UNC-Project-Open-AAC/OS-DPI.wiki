@@ -1,0 +1,13 @@
+This <a href="https://unc-project-open-aac.github.io/OS-DPI/?fetch=examples/updated/keyboard_predict_ex_1.osdpi">demo</a> is a simple example of a keyboard with word prediction.
+
+## **Features:**
+
+- QWERTY keyboard
+- Word prediction
+- Message window
+- Fully customizable (colors, fonts, etc.)
+- Word prediction data is managed in a [spreadsheet](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Using-Spreadsheets) and can be expanded
+
+
+https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/92dd0d13-b218-495f-bf6e-8361e6bdfcb6
+

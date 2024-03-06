@@ -7,5 +7,6 @@ Note: In the demo, you can switch between the developer mode and full-screen use
 - Text-based
 - QWERTY Keyboard
 - Message window
+- Stored phrases
 
 https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/9017c4ec-3d40-4be0-b4dc-1060541f1c57

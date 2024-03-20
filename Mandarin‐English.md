@@ -1,7 +1,6 @@
-The intent of this <a href="https://unc-project-open-aac.github.io/OS-DPI/?fetch=examples/updated/grid_ex_2.osdpi">demonstration UI</a> is to simulate a.
+The intent of this **NEED URL** <INSERT LINK>demonstration UI</a> is to simulate a core board that can toggle between English and Mandarin.
 
 Note: In the demo, you can switch between the developer mode and full-screen user-interface pressing the **Alt** or **Option** key followed by the **D** key.
-
 
 
 ## **Features:**

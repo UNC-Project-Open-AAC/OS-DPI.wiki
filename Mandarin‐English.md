@@ -14,4 +14,3 @@ Note: In the demo, you can switch between the developer mode and full-screen use
 
 
 https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/484ddce2-a135-4f93-b297-2c7819ea8788
-

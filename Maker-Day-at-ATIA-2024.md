@@ -141,10 +141,15 @@ Embarking on this AAC adventure will take you through the steps to create a core
 **You should now see the core board, complete with symbols, on the left side of the screen. The next step is to edit the [spreadsheet](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Using-Spreadsheets) where the data is managed to create a new button to toggle between English and Mandarin symbols.**
 
 ### **Step Two: Edit the spreadsheet.**
-1. Open the spreadsheet _English-Mandarin_grid_final.xlsx_ within the OS-DPI_Maker_Day_Resources [folder](https://www.dropbox.com/s/dqwxkbavhbktnv3/OS-DPI_Maker_Day_Resources.zip?dl=0).
-2. Type “Mandarin” into the spreadsheet at row 52/column E.
-3. Save the spreadsheet.
-4. In the OS-DPI window, select **File** --> **Reload/Load Sheet**
+4. Open the sheet English-Mandarin_grid_demol.xlsx within the OS-DPI_Maker_Day_Resources folder. 
+5. In the sheet labeled _Home_, type ‘Mandarin’ in the cell at row 52/column E.  
+6. Add a new sheet with the label ‘Mandarin’. 
+7. Copy and paste the content from sheet _Home_ to sheet _Mandarin_. 
+8. Insert the translation for each word in the **label** column. Or you can translate the entire column using the [Google Translate function](https://workspacetips.io/tips/sheets/translate-languages-in-google-sheets/).  
+>  Note: You can translate to any language! See this [Google Sheet as an example.](https://docs.google.com/spreadsheets/d/1NpX9nP5XxtTpQeqb9C_5lXhHuAYId-AlKucc0o-vHFs/edit#gid=0) This function works in the webpage version of Sheets only.  
+9. In the _Mandarin_ sheet, type ‘English’ into the spreadsheet in row 52/column E. 
+10. Save the sheet. 
+11. In the OS-DPI window, select **File** --> **Reload/Load Sheet**
 
 **The Mandarin toggle button now appears in the left bottom corner of the UI grid. Now, we need to create some actions for the button.**
 

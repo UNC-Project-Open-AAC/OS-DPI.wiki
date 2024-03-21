@@ -1,4 +1,4 @@
-The intent of this <need link> demonstration UI</a> is to simulate a dynamic display of a core word board that can toggle between Mandarin and English. 
+The intent of this <need link> demonstration UI</a> is to simulate a dynamic display of a core word board that can toggle between Mandarin and English. Although Mandarin and English were selected for this demo, any languages can be simulated using the same design by simply editing the data to reflect desired languages. 
 
 Note: In the demo, you can switch between the developer mode and full-screen user-interface pressing the **Alt** or **Option** key followed by the **D** key.
 
@@ -8,7 +8,10 @@ Step-by-step [directions](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Ma
 
 - Core words
 - [Grid](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Grid) design 
-- 6x6 grid (36 symbols)
 - Message window in the [display](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Display)
 - Fully customizable (colors, fonts, symbols, etc.)
 - Data is managed in a [spreadsheet](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Using-Spreadsheets)
+- Translation using the [Google Translate function](https://workspacetips.io/tips/sheets/translate-languages-in-google-sheets/)
+
+https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/409cd6a9-0da0-42a5-9fc9-58ab31642bf9
+

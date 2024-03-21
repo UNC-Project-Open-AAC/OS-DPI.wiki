@@ -12,5 +12,6 @@ Step-by-step [instructions](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/
 - Fully customizable (colors, fonts, etc.)
 - Word prediction data is managed in a [spreadsheet](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Using-Spreadsheets) and can be expanded
 
+https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/3e192798-770f-4d5f-a175-133e9af1f8f1
 
-https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/92dd0d13-b218-495f-bf6e-8361e6bdfcb6
+

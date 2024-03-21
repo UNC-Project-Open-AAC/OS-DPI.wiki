@@ -14,4 +14,3 @@ Step-by-step [directions](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Ma
 - Translation using the [Google Translate function](https://workspacetips.io/tips/sheets/translate-languages-in-google-sheets/)
 
 https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/409cd6a9-0da0-42a5-9fc9-58ab31642bf9
-

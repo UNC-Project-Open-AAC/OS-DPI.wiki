@@ -8,7 +8,7 @@ Step-by-step [instructions](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/
 
 - QWERTY keyboard
 - Word prediction
-- Message window
+- Message window in the [display](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Display)
 - Fully customizable (colors, fonts, etc.)
 - Word prediction data is managed in a [spreadsheet](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Using-Spreadsheets) and can be expanded
 

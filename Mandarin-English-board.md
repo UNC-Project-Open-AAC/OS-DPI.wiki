@@ -11,4 +11,4 @@ Step-by-step [directions](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Ma
 - 6x6 grid (36 symbols)
 - Message window in the [display](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Display)
 - Fully customizable (colors, fonts, symbols, etc.)
-- Data managed in Sheet
+- Data is managed in a [spreadsheet](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Using-Spreadsheets)

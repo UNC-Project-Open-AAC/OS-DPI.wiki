@@ -7,10 +7,9 @@ Note: In the demo, you can switch between the developer mode and full-screen use
 ## **Features:**
 
 - [Grid](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Grid) layout
-- Utterances
 - Menus managed through [Tab Control](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Tab-Control) 
-- 3 category pages (People, Places, and Describe)
+- Utterances in phrases, sentences, and single words
 - Message window in the [display](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Display)
-- Keyboard
-- Speak function
-- Control buttons (Delete, Clear)
+
+
+https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/4d0bceaa-0870-477d-88c4-801ebe8952ed

@@ -14,7 +14,7 @@
 - [[Photo audio]]
 - [[Text-based example]]
 - [[Visual scene display]]
-- [[Contact-like utterance-based system]]
+- [[Contact-like system]]
 - [[Mandarin-English board]]
 
 ### Tabs

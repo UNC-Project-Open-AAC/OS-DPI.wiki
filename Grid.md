@@ -55,6 +55,8 @@ The comparison operator to apply to the field. Possible values include:
 * `starts with`: select rows where the field starts with the value.
 * `empty`: select rows where the field is empty.
 * `not empty`: select rows where the field is not empty.
+* `contains`: select rows where the field contains value.
+* `is contained in`: select rows where the field is contained in the value.
 
 #### Value
 The value to compare. It can be a string like `"Clear"`, a **State** like `$mode`, another **Field** like `#name`, or a combination of these.

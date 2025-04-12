@@ -61,8 +61,6 @@ Share an outing photo and let the model suggest expressive phrases like:
 
 This tool helps users communicate their thoughts and emotions through visuals.
 
----
-
 ## 🔧 Setup & Integration Guides
 
 We provide step-by-step documentation to help you integrate and use the plugins:

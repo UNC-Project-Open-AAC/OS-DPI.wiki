@@ -16,7 +16,7 @@
 - [[Visual scene display]]
 - [[Mandarin-English board]]
 - [[Contact-like system]]
-- [[AI plug-in features]]
+- [[Core Word Board with Utterance Prediction (AI Plug‐In)]]
 
 ### Tabs
 

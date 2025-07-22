@@ -3,6 +3,8 @@ The purpose of this [demonstration UI](https://unc-project-open-aac.github.io/OS
 
 Step-by-step [instructions](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Import-AI-Plugins ) are available for plugging in the AI feature on your board. 
 
+Note: In the demo, you can switch between the developer mode and full-screen user-interface pressing the Alt or Option key followed by the D key.
+
 ## **Features:**
 * Core word board
 * ASL animation

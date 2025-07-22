@@ -16,6 +16,7 @@
 - [[Visual scene display]]
 - [[Mandarin-English board]]
 - [[Contact-like system]]
+- [[AI plug-in features]]
 
 ### Tabs
 

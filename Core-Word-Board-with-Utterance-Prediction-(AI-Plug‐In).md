@@ -1,5 +1,3 @@
-Core Word Board with Utterance Prediction (AI Plug-In) 
-
 The purpose of this [demonstration UI](https://unc-project-open-aac.github.io/OS-DPI/#grid_ex_utterance_prediction  ) is to demonstrate an example of a core word communication board with an AI plug-in for utterance prediction. 
 
 Step-by-step [instructions](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Import-AI-Plugins ) are available for plugging in the AI feature on your board. 

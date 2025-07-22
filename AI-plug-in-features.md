@@ -4,7 +4,7 @@ The purpose of this [demonstration UI](https://unc-project-open-aac.github.io/OS
 
 Step-by-step [instructions](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Import-AI-Plugins ) are available for plugging in the AI feature on your board. 
 
-**Features:**
+## **Features:**
 * Core word board
 * Comments prediction
 * Questions prediction

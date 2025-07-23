@@ -1,7 +1,7 @@
 The purpose of this [demonstration UI](https://unc-project-open-aac.github.io/OS-DPI/#grid_ASL_scan_zoom_speech_keyword_prediction) is to demonstrate an example of an ASL core board with an AI plug-in for keyword prediction. You can download the file here: 
 [grid_ASL_scan_zoom_speech_keyword_prediction.zip](https://github.com/user-attachments/files/21375916/grid_ASL_scan_zoom_speech_keyword_prediction.zip)
 
-Step-by-step [instructions](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Import-AI-Plugins ) are available for plugging in the AI feature on your board. 
+Step-by-step [instructions](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/How-to-interact-with-the-plugins#text-keyword-prediction ) are available for plugging in the AI feature on your board. 
 
 Note: In the demo, you can switch between the developer mode and full-screen user-interface pressing the Alt or Option key followed by the D key.
 

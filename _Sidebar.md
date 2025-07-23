@@ -18,6 +18,8 @@
 - [[Contact-like system]]
 - [[Core word board with utterance prediction (AI plug‐in)]]
 - [[ASL core board with keyword prediction (AI plug‐in)]]
+- [[Core board with upload image + keyword prediction (AI plug‐in)]]
+- [[Core board with upload image + utterance prediction (AI plug‐in)]]
 
 ### Tabs
 

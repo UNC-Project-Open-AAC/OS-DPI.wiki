@@ -1,6 +1,6 @@
 The purpose of this [demonstration UI](https://unc-project-open-aac.github.io/OS-DPI/#grid_ex_utterance_prediction  ) is to demonstrate an example of a core word communication board with an AI plug-in for utterance prediction. You can download the file here: [grid_ex_utterance_prediction.zip](https://github.com/user-attachments/files/21375859/grid_ex_utterance_prediction.zip).
 
-Step-by-step [instructions](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Import-AI-Plugins ) are available for plugging in the AI feature on your board. 
+Step-by-step [instructions](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/How-to-interact-with-the-plugins#text-utterance-prediction ) are available for plugging in the AI feature on your board. 
 
 Note: In the demo, you can switch between the developer mode and full-screen user-interface pressing the Alt or Option key followed by the D key.
 

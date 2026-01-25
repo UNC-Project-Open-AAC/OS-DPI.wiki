@@ -127,6 +127,8 @@ The loaded words and symbols should display in your UI. Now let’s program an a
 
 _**That’s it! Great work, you’ve created a simple, 36 location UI, that speaks. [Show off](https://github.com/UNC-Project-Open-AAC/OS-DPI/discussions/categories/show-and-tell) your work in GitHub!**_
 
+### **Optional: Play with [translation on Google Sheet](https://github.com/UNC-Project-Open-AAC/OS-DPI/discussions/240)**
+
 # Destination- English-Mandarin core board
 
 <img width="620" alt="Screenshot 2024-01-04 at 10 58 05 AM" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/a9e4cc14-3f6a-4842-829b-d658a25c9fa7">

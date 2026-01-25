@@ -26,7 +26,7 @@ This folder contains all the resources that you will need to create each of the 
 
 ### 4. **Begin adventuring!**  
 
-# Destination- Visual scene display
+# Destination-Visual scene display
 
 <img width="337" alt="bedroom_VSD" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/278462e6-0115-42aa-8d91-0d9176ba9782">
 

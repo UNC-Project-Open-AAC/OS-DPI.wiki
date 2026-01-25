@@ -26,7 +26,7 @@ This folder contains all the resources that you will need to create each of the 
 
 ### 4. **Begin adventuring!**  
 
-# Destination: Visual scene display
+# Destination- Visual scene display
 
 <img width="337" alt="bedroom_VSD" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/278462e6-0115-42aa-8d91-0d9176ba9782">
 
@@ -93,7 +93,7 @@ Want a voice that's not currently available?
 
 _**Congratulations! You made it to the VSD destination! [Show off](https://github.com/UNC-Project-Open-AAC/OS-DPI/discussions/categories/show-and-tell) your work with the larger community!**_ 
 
-# Destination: Static universal core board
+# Destination- Static universal core board
 
 <img width="620" alt="static core board" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/06c05228-33fb-482c-b45d-e1f1d6063e14">
 
@@ -127,7 +127,7 @@ The loaded words and symbols should display in your UI. Now let’s program an a
 
 _**That’s it! Great work, you’ve created a simple, 36 location UI, that speaks. [Show off](https://github.com/UNC-Project-Open-AAC/OS-DPI/discussions/categories/show-and-tell) your work in GitHub!**_
 
-# Destination: English-Mandarin core board
+# Destination- English-Mandarin core board
 
 <img width="620" alt="Screenshot 2024-01-04 at 10 58 05 AM" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/a9e4cc14-3f6a-4842-829b-d658a25c9fa7">
 
@@ -361,7 +361,7 @@ You did it! You created a core board that toggles between two languages in OS-DP
 
 _**You did it! You created a keyboard in OS-DPI. Nice work! [Show off](https://github.com/UNC-Project-Open-AAC/OS-DPI/discussions/categories/show-and-tell) your work in GitHub!**_
 
-# Destination: Group Scanning
+# Destination- Group Scanning
 
 <img width="520" alt="Screenshot 2024-01-22 at 3 26 46 PM" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/65a4c41b-472c-43bc-b449-d6807bfb2696">
 

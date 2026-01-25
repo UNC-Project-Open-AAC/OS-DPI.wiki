@@ -120,9 +120,9 @@ The loaded words and symbols should display in your UI. Now let’s program an a
 ### **Step 5: Program a speak action.**
 1. Go to [**Actions**](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Actions) tab 
 2. Select **Add** --> **Action**
-3. Go to **Origin** box --> type ‘grid’
-4. Go to **State** box --> type $Speak
-5. Go to **New value** box --> type #label
+3. Go to **Origin** box --> type **grid**
+4. Go to **State** box --> type **$Speak**
+5. Go to **New value** box --> type **#label**
  
 
 _**That’s it! Great work, you’ve created a simple, 36 location UI, that speaks. [Show off](https://github.com/UNC-Project-Open-AAC/OS-DPI/discussions/categories/show-and-tell) your work in GitHub!**_

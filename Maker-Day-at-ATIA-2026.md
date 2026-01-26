@@ -150,6 +150,7 @@ Embarking on this AAC adventure will take you through the steps to create a core
 
 **The Mandarin toggle button now appears in the bottom left corner of the UI grid.**
 
+
 **Optional Step: Explore Google Sheet Translation.**
 You can translate the entire column in sheet _Home_ using the [Google Translate function](https://github.com/UNC-Project-Open-AAC/OS-DPI/discussions/240), and copy and paste the translated content to sheet _Mandarin_.  
 
@@ -168,7 +169,7 @@ You can translate the entire column in sheet _Home_ using the [Google Translate 
 ### **Step Four: Check the Actions (No Setup Needed).**
 1. Go to the [**Actions**](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Actions) tab
 2. Check out these three actions in the screenshot that make the toggle function work. 
-<img width="631" height="554" alt="image" src="https://github.com/user-attachments/assets/ac315be1-7aec-48aa-a8e0-283dba0a22ab" />
+<img width="942" height="211" alt="image" src="https://github.com/user-attachments/assets/89324796-9972-4069-b382-91cc6772b513" />
 
 **The UI now toggles between English and Mandarin!**
 

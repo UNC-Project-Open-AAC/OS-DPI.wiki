@@ -127,7 +127,6 @@ The loaded words and symbols should display in your UI. Now let’s program an a
 
 _**That’s it! Great work, you’ve created a simple, 36 location UI, that speaks. [Show off](https://github.com/UNC-Project-Open-AAC/OS-DPI/discussions/categories/show-and-tell) your work in GitHub!**_
 
-### **Optional step: Play with [Translation on Google Sheet.](https://github.com/UNC-Project-Open-AAC/OS-DPI/discussions/240)**
 
 # Destination- English-Mandarin core board
 
@@ -149,11 +148,10 @@ Embarking on this AAC adventure will take you through the steps to create a core
 7. Save the sheet. 
 8. In the OS-DPI window, select **File** --> **Reload/Load Sheet**
 
-**Optional Step: Explore Google Sheet Translation.**
-You can translate the entire column in sheet _Home_ using the [Google Translate function](https://workspacetips.io/tips/sheets/translate-languages-in-google-sheets/), and copy and paste the translated content to sheet _Mandarin_.  
->  Note: You can translate to any language! See this [Google Sheet as an example.](https://docs.google.com/spreadsheets/d/1NpX9nP5XxtTpQeqb9C_5lXhHuAYId-AlKucc0o-vHFs/edit#gid=0) This function works in the webpage version of Sheets only.
-
 **The Mandarin toggle button now appears in the bottom left corner of the UI grid.**
+
+**Optional Step: Explore Google Sheet Translation.**
+You can translate the entire column in sheet _Home_ using the [Google Translate function](https://github.com/UNC-Project-Open-AAC/OS-DPI/discussions/240), and copy and paste the translated content to sheet _Mandarin_.  
 
 >  Note: In this demo, the layout and actions are pre-configured. Today’s activity focuses on experiencing how layouts, tabs, and actions work together to support building a toggle button between two language pages.
 
@@ -161,17 +159,15 @@ You can translate the entire column in sheet _Home_ using the [Google Translate 
 1. Go to **Layout** tab
 2. Look for **Tab Control tabs** (listed under Display)
 3. Look for **Tab Mandarin**  
-4. Confirm that **Mandarin grid** appears inside **Tab Mandarin**
+4. Check that **Grid Mandarin** appears inside **Tab Mandarin**
 
 <img width="654" height="356" alt="image" src="https://github.com/user-attachments/assets/cad3441e-aae1-4e79-9e79-260380ad9758" />
-
 
 **The UI now has a layout, but it doesn’t do everything it needs to. The next step is to program actions into the design.**
 
 ### **Step Four: Check the Actions (No Setup Needed).**
 1. Go to the [**Actions**](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Actions) tab
-2. Look for these three actions in the screenshot. 
-3. Check out the **Origin**, **Conditions**, **State**, and **Value**.
+2. Check out these three actions in the screenshot that make the toggle function work. 
 <img width="631" height="554" alt="image" src="https://github.com/user-attachments/assets/ac315be1-7aec-48aa-a8e0-283dba0a22ab" />
 
 **The UI now toggles between English and Mandarin!**
@@ -182,7 +178,17 @@ You can translate the entire column in sheet _Home_ using the [Google Translate 
 3. In the Voice dropdown box, scroll and select Mandarin voice. 
 > Note: Your machine may have a different selection of voices depending on what is already downloaded and available 
 
+### **Step Five: Try the Language Switching Actions (User Mode)**
+1. From the Home (English) screen, find the Mandarin button
+2. Tap the Mandarin button
+3. Observe the screen switches to the Mandarin tab
+4. Now find the English (Home) button
+5. Tap it to go back
+
+**You just experienced how tab switching actions work.**
+
 You did it! You created a core board that toggles between two languages in OS-DPI. [Show off](https://github.com/UNC-Project-Open-AAC/OS-DPI/discussions/categories/show-and-tell) your work in GitHub!
+
 
 # Destination: Keyboard
 

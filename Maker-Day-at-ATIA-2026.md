@@ -17,7 +17,7 @@ This folder contains all the resources that you will need to create each of the 
 
 - [Visual scene display](#destination--visual-scene-display)
 - [Static universal core board](#destination--static-universal-core-board)
-- [Mandarin-English core board](#destination--english-mandarin-core-board)
+- [English-Mandarin core board](#destination--english-mandarin-core-board)
 - [Keyboard](#destination--keyboard)
 - [Group Scanning](#destination--group-scanning)
 

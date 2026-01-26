@@ -8,7 +8,7 @@ _**Have an idea for a novel UI? [Post](https://github.com/UNC-Project-Open-AAC/O
 
 # **Getting Started**
 
-### 1. **Download the Maker Day folder [here.](https://www.dropbox.com/s/dqwxkbavhbktnv3/OS-DPI_Maker_Day_Resources.zip?dl=0)**
+### 1. **Download the Maker Day 2026 folder [here.](https://drive.google.com/drive/folders/11Pqw1OcUTNO3_PyfeBZoAcyzc0jMFB_0?usp=sharing)**
 This folder contains all the resources that you will need to create each of the four UI destinations (i.e. spreadsheet and media). We’ve also included the completed UIs as .osdpi files so that you can skip ahead to the end of the adventure and realize the final destination. Or, you may choose to open a completed UI and start there.
 
 
@@ -34,11 +34,11 @@ This folder contains all the resources that you will need to create each of the 
 
 ### **Step 2: Upload the spreadsheet for the VSD UI.**
 - **File** --> **Load sheet**
-- Select _bedroom_VSD.xslx_ file from OS-DPI_Maker_Day_Resources.zip [folder](https://www.dropbox.com/s/dqwxkbavhbktnv3/OS-DPI_Maker_Day_Resources.zip?dl=0)
+- Select _bedroom_VSD.xslx_ file from Maker_Day_2026.zip [folder](https://drive.google.com/drive/folders/11Pqw1OcUTNO3_PyfeBZoAcyzc0jMFB_0?usp=sharing)
 
 ### **Step 3: Upload the content (media).**
 - **File** --> **Load** **media**
-- Select the images for the UI within the OS-DPI_Maker_Day_Resources.zip [folder](https://www.dropbox.com/s/dqwxkbavhbktnv3/OS-DPI_Maker_Day_Resources.zip?dl=0)
+- Select the images for the UI within the Maker_Day_2026 [folder](https://drive.google.com/drive/folders/11Pqw1OcUTNO3_PyfeBZoAcyzc0jMFB_0?usp=sharing)
 
 ### **Step 4: Create VSD in Layout.**
 1. Click on the [**Layout**](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Layout) tab
@@ -103,11 +103,11 @@ To create this core board, you’ll first need to upload the [spreadsheet](https
 
 ### **Step 2: Upload the spreadsheet for the UI.**
 1. **File** --> **Load sheet**
-2. Select _Static_Universal_Core.xlsx_ from OS-DPI_Maker_Day_Resources.zip [folder](https://www.dropbox.com/s/dqwxkbavhbktnv3/OS-DPI_Maker_Day_Resources.zip?dl=0)--> Open
+2. Select _Static_Universal_Core.xlsx_ from Maker_Day_2026 [folder](https://drive.google.com/drive/folders/11Pqw1OcUTNO3_PyfeBZoAcyzc0jMFB_0?usp=sharing)--> Open
 
 ### **Step 3: Load Content (media).**
 1. Select **File** --> **Load Media**
-2. Select _ARASAAC_Open_Source_ from OS-DPI_Maker_Day_Resources.zip [folder](https://www.dropbox.com/s/dqwxkbavhbktnv3/OS-DPI_Maker_Day_Resources.zip?dl=0) --> select all files --> Open
+2. Select _ARASAAC_Open_Source_ from Maker_Day_2026 [folder](https://drive.google.com/drive/folders/11Pqw1OcUTNO3_PyfeBZoAcyzc0jMFB_0?usp=sharing) --> select all files --> Open
 
 The words and the symbols needed for this UI have been loaded into the system, (even though you do not _see_ any changes occur yet). Now let’s design the page to display this content.
 
@@ -137,7 +137,7 @@ Embarking on this AAC adventure will take you through the steps to create a core
 ### **Step One: Upload the English-Mandarin UI in OS-DPI.**
 1. Open a new OS-DPI [window](https://unc-project-open-aac.github.io/OS-DPI/#new).
 2. **File** —> **Import** 
-3. Select _English_Mandarin_grid_demo.zip_ from the OS-DPI_Maker_Day_Resources [folder](https://www.dropbox.com/s/dqwxkbavhbktnv3/OS-DPI_Maker_Day_Resources.zip?dl=0).
+3. Select _English_Mandarin_grid_demo.zip_ from the Maker_Day_2026 [folder](https://drive.google.com/drive/folders/11Pqw1OcUTNO3_PyfeBZoAcyzc0jMFB_0?usp=sharing).
 
 **You should now see the core board, complete with symbols, on the left side of the screen. The next step is to edit the [spreadsheet](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Using-Spreadsheets) where the data is managed to create a new button to toggle between English and Mandarin symbols.**
 
@@ -200,7 +200,7 @@ You did it! You created a core board that toggles between two languages in OS-DP
 
 1. Open a new OS-DPI [window](https://unc-project-open-aac.github.io/OS-DPI/#new) 
 2. **File** --> **Load Sheet** 
-3. Select _keyboard.xlsx_ from the OS-DPI_Maker_Day_Resources.zip [folder](https://www.dropbox.com/s/dqwxkbavhbktnv3/OS-DPI_Maker_Day_Resources.zip?dl=0). 
+3. Select _keyboard.xlsx_ from the Maker_Day_2026 [folder](https://drive.google.com/drive/folders/11Pqw1OcUTNO3_PyfeBZoAcyzc0jMFB_0?usp=sharing). 
 
 
 **The letters, punctuation, and list of words to be used for prediction have now been loaded into the system, now let’s design the UI to display this content.**
@@ -359,10 +359,10 @@ _**You did it! You created a keyboard in OS-DPI. Nice work! [Show off](https://g
 ### **Step One: Upload the static universal core board UI.**
 1. Open a new OS-DPI [window](https://unc-project-open-aac.github.io/OS-DPI/#new)
 1. **File** --> **Import**
-1. Select _4 group scan.osdpi_ from the OS-DPI_Maker_Day_Resources [folder](https://www.dropbox.com/s/dqwxkbavhbktnv3/OS-DPI_Maker_Day_Resources.zip?dl=0)
+1. Select _4 group scan.osdpi_ from the Maker_Day_2026 [folder](https://drive.google.com/drive/folders/11Pqw1OcUTNO3_PyfeBZoAcyzc0jMFB_0?usp=sharing)
 
 ### **Step Two: Open the spreadsheet.**
-1. Open the sheet _Static_universal_core_group_scan.xlsx_ within the OS-DPI_Maker_Day_Resources [folder](https://www.dropbox.com/s/dqwxkbavhbktnv3/OS-DPI_Maker_Day_Resources.zip?dl=0)
+1. Open the sheet _Static_universal_core_group_scan.xlsx_ within the Maker_Day_2026 [folder](https://drive.google.com/drive/folders/11Pqw1OcUTNO3_PyfeBZoAcyzc0jMFB_0?usp=sharing)
 
 **Open the spreadsheet and you will see how the data for this UI are arranged:**
 - Group 1 includes the words and symbols in rows 1-3 and columns 1-3

@@ -131,7 +131,7 @@ _**That’s it! Great work, you’ve created a simple, 36 location UI, that spea
 
 # Destination- English-Mandarin core board
 
-<img width="554" height="253" alt="image" src="https://github.com/user-attachments/assets/23f4a2fa-27b1-44b9-b6ef-a1bb63d76c68" />
+<img width="831" height="379" alt="image" src="https://github.com/user-attachments/assets/23f4a2fa-27b1-44b9-b6ef-a1bb63d76c68" />
 
 Embarking on this AAC adventure will take you through the steps to create a core board that toggles between English and Mandarin. The completed core board is provided for you. Your challenge is to make it toggle between English and Mandarin.
 
@@ -163,7 +163,7 @@ You can translate the entire column in sheet _Home_ using the [Google Translate 
 3. Look for **Tab Mandarin**  
 4. Confirm that **Mandarin grid** appears inside **Tab Mandarin**
 
-<img width="873" height="475" alt="image" src="https://github.com/user-attachments/assets/cad3441e-aae1-4e79-9e79-260380ad9758" />
+<img width="654" height="356" alt="image" src="https://github.com/user-attachments/assets/cad3441e-aae1-4e79-9e79-260380ad9758" />
 
 
 **The UI now has a layout, but it doesn’t do everything it needs to. The next step is to program actions into the design.**

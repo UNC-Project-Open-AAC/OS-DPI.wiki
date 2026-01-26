@@ -183,7 +183,7 @@ You can translate the entire column in sheet _Home_ using the [Google Translate 
 1. From the Home (English) screen, find the Mandarin button
 2. Tap the Mandarin button
 3. Observe the screen switches to the Mandarin tab
-4. Now find the English (Home) button
+4. Now find the English button
 5. Tap it to go back
 
 **You just experienced how tab switching actions work.**

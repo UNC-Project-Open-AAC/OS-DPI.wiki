@@ -145,63 +145,40 @@ Embarking on this AAC adventure will take you through the steps to create a core
 ### **Step Two: Edit the spreadsheet.**
 4. Open the sheet English-Mandarin_grid_demol.xlsx within the OS-DPI_Maker_Day_Resources folder. 
 5. In the sheet labeled _Home_, type ‘Mandarin’ in the cell at row 52/column E.  
-6. Add a new sheet with the label ‘Mandarin’. 
-7. Copy and paste the content from sheet _Home_ to sheet _Mandarin_. 
-8. Insert the translation for each word in the **label** column. Or you can translate the entire column using the [Google Translate function](https://workspacetips.io/tips/sheets/translate-languages-in-google-sheets/).  
->  Note: You can translate to any language! See this [Google Sheet as an example.](https://docs.google.com/spreadsheets/d/1NpX9nP5XxtTpQeqb9C_5lXhHuAYId-AlKucc0o-vHFs/edit#gid=0) This function works in the webpage version of Sheets only.  
-9. In the _Mandarin_ sheet, type ‘English’ into the spreadsheet in row 52/column E. 
-10. Save the sheet. 
-11. In the OS-DPI window, select **File** --> **Reload/Load Sheet**
+6. In the _Mandarin_ sheet, type ‘English’ into the spreadsheet in row 52/column E. 
+7. Save the sheet. 
+8. In the OS-DPI window, select **File** --> **Reload/Load Sheet**
 
-**The Mandarin toggle button now appears in the left bottom corner of the UI grid. Now, we need to create some actions for the button.**
+### **Optional Step: Explore Google Sheet Translation.**
+You can translate the entire column in sheet _Home_ using the [Google Translate function](https://workspacetips.io/tips/sheets/translate-languages-in-google-sheets/), and copy and paste the translated content to sheet _Mandarin_.  
+>  Note: You can translate to any language! See this [Google Sheet as an example.](https://docs.google.com/spreadsheets/d/1NpX9nP5XxtTpQeqb9C_5lXhHuAYId-AlKucc0o-vHFs/edit#gid=0) This function works in the webpage version of Sheets only.
 
-### **Step Three: Add the Mandarin Tab and Grid.**
-1.  Go to **Layout** tab
-1.  Select **Tab Control tabs** (listed under Display)
-1.  Select **Add**  → **Tab**  
-1.  Click on the new **Tab** that appeared at the bottom of the Layout list
-1.  Select the **Name** box and change the name to **Mandarin**
-1.  Within the Mandarin Tab, Select **Add**  → **Grid**  
-1.  Select **Add** -> **Filter** 
-* From the **#Field** drop-down, choose sheetName
-* From the **Operator** drop-down, select Equals
-* Select the **Value** box and type ‘Mandarin’
-8. Select **Add** -->   **Filter** 
-* From the **#Field** drop-down, choose #role
-* From the **Operator** drop-down, select Equals
-* Select the **Value** box and type ‘$role’
+**The Mandarin toggle button now appears in the bottom left corner of the UI grid.**
+
+**In this demo, the layout and actions are pre-configured. Today’s activity focuses on experiencing how layouts, tabs, and actions work together to support building a toggle button between two language pages.**
+
+### **Step Three: Check the Mandarin Tab & Grid (No Setup Needed)**
+1. Go to **Layout** tab
+2. Look for **Tab Control tabs** (listed under Display)
+3. Look for **Tab Mandarin**  
+4. Confirm that **Mandarin grid** appears inside **Tab Mandarin**
+
+<img width="1742" height="530" alt="image" src="https://github.com/user-attachments/assets/455a7182-d0a8-44b8-adff-550edc6df8d0" />
 
 **The UI now has a layout, but it doesn’t do everything it needs to. The next step is to program actions into the design.**
 
-### **Step Four: Add Actions.**
-
+### **Step Four: Check the Actions (No Setup Needed).**
 1. Go to the [**Actions**](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Actions) tab
-2. Select **Add** --> **Action**
-- In the **Origin** box, type hp
-- In the **Conditions** box, type label = ‘Mandarin’
-- In the **State** box, type $tabControl
-- For **New value**, type ‘lower’
-3. Select **Add** --> **Action** 
-* In the **Origin** box, type Mandarin
-* In the **Conditions** box, type label = ‘English
-* In the **State** box, type $tabControl
-* For **New value**, type ‘home’
+2. Look for these three actions in the screenshot. 
+3. Check out the **Origin**, **Conditions**, **State**, and **Value**.
+<img width="631" height="554" alt="image" src="https://github.com/user-attachments/assets/ac315be1-7aec-48aa-a8e0-283dba0a22ab" />
 
-4. Select **Add** --> **Action** 
-* In the **Origin** box, type Mandarin
-* Leave the **Conditions** box empty
-* In the **State** box, type $Display
-* In the **New value**, type add_word(#display)
-* _With the above Action highlighted,_ select **Add** --> **Update**
-* In the **State** box, type $toSay
-* For **New value**, type add_word(#display)
+**The UI now toggles between English and Mandarin!**
 
-**The UI now toggles between English and Mandarin but does not have the speech programmed.**
-
-**Step Five: Program Speech.**
+**Optional Step: Program Speech.**
 1. Go to [**Layout**](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Layout) tab
 2. Click on [Speech](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Speech)
-3. In the Voice dropdown box, scroll and select Yu-Shu (Mandarin voice). 
+3. In the Voice dropdown box, scroll and select Mandarin voice. 
 > Note: Your machine may have a different selection of voices depending on what is already downloaded and available 
 
 You did it! You created a core board that toggles between two languages in OS-DPI. [Show off](https://github.com/UNC-Project-Open-AAC/OS-DPI/discussions/categories/show-and-tell) your work in GitHub!

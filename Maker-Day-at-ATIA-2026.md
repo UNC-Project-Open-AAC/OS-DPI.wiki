@@ -131,7 +131,7 @@ _**That’s it! Great work, you’ve created a simple, 36 location UI, that spea
 
 # Destination- English-Mandarin core board
 
-<img width="1906" height="864" alt="image" src="https://github.com/user-attachments/assets/23f4a2fa-27b1-44b9-b6ef-a1bb63d76c68" />
+<img width="554" height="253" alt="image" src="https://github.com/user-attachments/assets/23f4a2fa-27b1-44b9-b6ef-a1bb63d76c68" />
 
 Embarking on this AAC adventure will take you through the steps to create a core board that toggles between English and Mandarin. The completed core board is provided for you. Your challenge is to make it toggle between English and Mandarin.
 

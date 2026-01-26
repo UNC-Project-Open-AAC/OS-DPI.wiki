@@ -17,7 +17,7 @@ This folder contains all the resources that you will need to create each of the 
 
 - [Visual scene display](#destination--visual-scene-display)
 - [Static universal core board](#destination--static-universal-core-board)
-- [Mandarin-English core board](#destination--mandarin-english-core-board)
+- [Mandarin-English core board](#destination--english-mandarin-core-board)
 - [Keyboard](#destination--keyboard)
 - [Group Scanning](#destination--group-scanning)
 
@@ -138,7 +138,7 @@ Embarking on this AAC adventure will take you through the steps to create a core
 ### **Step One: Upload the English-Mandarin UI in OS-DPI.**
 1. Open a new OS-DPI [window](https://unc-project-open-aac.github.io/OS-DPI/#new).
 2. **File** —> **Import** 
-3. Select _English_grid.zip_ from the OS-DPI_Maker_Day_Resources [folder](https://www.dropbox.com/s/dqwxkbavhbktnv3/OS-DPI_Maker_Day_Resources.zip?dl=0).
+3. Select _English_Mandarin_grid_demo.zip_ from the OS-DPI_Maker_Day_Resources [folder](https://www.dropbox.com/s/dqwxkbavhbktnv3/OS-DPI_Maker_Day_Resources.zip?dl=0).
 
 **You should now see the core board, complete with symbols, on the left side of the screen. The next step is to edit the [spreadsheet](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Using-Spreadsheets) where the data is managed to create a new button to toggle between English and Mandarin symbols.**
 
@@ -149,13 +149,13 @@ Embarking on this AAC adventure will take you through the steps to create a core
 7. Save the sheet. 
 8. In the OS-DPI window, select **File** --> **Reload/Load Sheet**
 
-### **Optional Step: Explore Google Sheet Translation.**
+**Optional Step: Explore Google Sheet Translation.**
 You can translate the entire column in sheet _Home_ using the [Google Translate function](https://workspacetips.io/tips/sheets/translate-languages-in-google-sheets/), and copy and paste the translated content to sheet _Mandarin_.  
 >  Note: You can translate to any language! See this [Google Sheet as an example.](https://docs.google.com/spreadsheets/d/1NpX9nP5XxtTpQeqb9C_5lXhHuAYId-AlKucc0o-vHFs/edit#gid=0) This function works in the webpage version of Sheets only.
 
 **The Mandarin toggle button now appears in the bottom left corner of the UI grid.**
 
-**In this demo, the layout and actions are pre-configured. Today’s activity focuses on experiencing how layouts, tabs, and actions work together to support building a toggle button between two language pages.**
+>  Note: In this demo, the layout and actions are pre-configured. Today’s activity focuses on experiencing how layouts, tabs, and actions work together to support building a toggle button between two language pages.
 
 ### **Step Three: Check the Mandarin Tab & Grid (No Setup Needed)**
 1. Go to **Layout** tab
@@ -163,7 +163,8 @@ You can translate the entire column in sheet _Home_ using the [Google Translate 
 3. Look for **Tab Mandarin**  
 4. Confirm that **Mandarin grid** appears inside **Tab Mandarin**
 
-<img width="1742" height="530" alt="image" src="https://github.com/user-attachments/assets/455a7182-d0a8-44b8-adff-550edc6df8d0" />
+<img width="873" height="475" alt="image" src="https://github.com/user-attachments/assets/cad3441e-aae1-4e79-9e79-260380ad9758" />
+
 
 **The UI now has a layout, but it doesn’t do everything it needs to. The next step is to program actions into the design.**
 

@@ -34,5 +34,5 @@ Below are the links to some prototypes and demos on OS-DPI.
 - [[Core board with image upload and keyword prediction (AI plug‐in)]]
 - [[Core board with image upload and utterance prediction (AI plug‐in)]]
 
----
+___
 For anyone interested in the codebase, please visit [README.md](https://github.com/UNC-Project-Open-AAC/OS-DPI/blob/main/README.md).

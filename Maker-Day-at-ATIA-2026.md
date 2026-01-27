@@ -137,10 +137,10 @@ Embarking on this AAC adventure will take you through the steps to create a core
 
 ### **Step One: Upload the English-Mandarin UI in OS-DPI.**
 1. Open a new OS-DPI [window](https://unc-project-open-aac.github.io/OS-DPI/#new).
-2. **File** —> **Import** 
+2. **File** —> **Import File** 
 3. Select _English_Mandarin_grid_demo.zip_ from the Maker_Day_2026 [folder](https://drive.google.com/drive/folders/11Pqw1OcUTNO3_PyfeBZoAcyzc0jMFB_0?usp=sharing).
 
-**You should now see the core board, complete with symbols, on the left side of the screen. The next step is to edit the [spreadsheet](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Using-Spreadsheets) where the data is managed to create a new button to toggle between English and Mandarin symbols.**
+**You should now see the core board, complete with symbols, on the left side of the screen. The next step is to edit the spreadsheet where the data is managed to create a new button to toggle between English and Mandarin symbols.**
 
 ### **Step Two: Edit the spreadsheet.**
 4. Open the sheet English-Mandarin_grid_demol.xlsx within the OS-DPI_Maker_Day_Resources folder. 
@@ -193,159 +193,61 @@ You did it! You created a core board that toggles between two languages in OS-DP
 
 # Destination: Keyboard
 
-<img width="367" alt="image" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/85e53525-1d36-484c-870c-71fda51f43a1">
+<img width="500" alt="image" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/85e53525-1d36-484c-870c-71fda51f43a1">
 
-**To create this keyboard, you’ll first need to upload the spreadsheet where the data for this UI is maintained.** 
+**The keyboard layout is already prepared. Your challenge is to add the prediction row and make word prediction appear during typing.** 
 
+### **Step One: Upload the keyboard UI in OS-DPI.**
 1. Open a new OS-DPI [window](https://unc-project-open-aac.github.io/OS-DPI/#new) 
-2. **File** --> **Load Sheet** 
-3. Select _keyboard.xlsx_ from the Maker_Day_2026 [folder](https://drive.google.com/drive/folders/11Pqw1OcUTNO3_PyfeBZoAcyzc0jMFB_0?usp=sharing). 
+2. **File** --> **Import File** 
+3. Select _keyboard_demo_ from the Maker_Day_2026 [folder](https://drive.google.com/drive/folders/11Pqw1OcUTNO3_PyfeBZoAcyzc0jMFB_0?usp=sharing). 
 
 
-**The letters, punctuation, and list of words to be used for prediction have now been loaded into the system, now let’s design the UI to display this content.**
+**The letters, punctuation, and list of words to be used for prediction have now been loaded into the system, now let’s design the UI to display the prediction tab.**
 
+### **Step Two: Add the prediction grid.**
 
-4. Go to **Layout** tab 
-5. Select **Add** --> **Stack**
-6. _With the **Stack** highlighted_, select **Add** --> **Display** 
-7. Adjust the **Scale** to 0.3 
-8. _With **Stack** highlighted_, select **Add** --> **Grid** 
-9. Select the **Name** box and change the name to **predict** 
+1. Go to **Layout** tab 
+2. _With **Stack** highlighted_, select **Add** --> **Grid** 
+3. Select the **Name** box and change the name to **predict** 
 
+**We need to further define the grids using a “Filter” to indicate which content should be presented in each grid.**
 
-**The loaded letters and punctation should display in your UI. Next, we’ll add another grid to display the prediction content.** 
-
- 
-10. _With **Stack** highlighted,_ select **Add** --> **Grid**
-
-11. Select the **Name** box and change the name to **kb** (for _keyboard_) 
-
-
-**You’ll notice that the letters and punctation is showing up for both grids. We need to further define the grids using a “Filter” to indicate which content should be presented in each grid.**
-
-
-12. Select the **predict grid**
-13. Select **Add** --> **Filter**  
+4. Select the **Grid predict**
+5. Select **Add** --> **Filter**  
 * From the **#Field** drop-down, choose **#sheetName**
 * From the **Operator** drop-down, select **Equals** 
 * Select the **Value** box and type **‘predict’**
-14. Select **Add** --> **Filter** 
+6. Select **Add** --> **Filter** 
 * From the **#Field** drop-down, choose **#label**
 * From the **Operator** drop-down, choose **Starts with**
 * Select the **Value** box and type **$prefix** 
-15. Select the **Fill items** checkbox.  
-16. Adjust the **Rows** to 1 and **Columns** to 5  
-17. Adjust the **Scale** to 0.20 
-18. Select the **kb grid**  
-19. Select **Add** --> **Filter**  
-* From the **#Field** drop-down, choose **#sheetName**
-* From the **Operator** drop-down, select **Equals** 
-* Select the **Value** box and type **‘kb’** 
-20. Select **Add** --> **Filter** 
-* From the **Field** Drop-down, choose **#case** 
-* From the **Operator** drop-down, choose **equals** 
-* Select the **Value** box and type **$case** 
+7. Select the **Fill items** checkbox.  
+8. Adjust the **Rows** to 1 and **Columns** to 5  
+9. Adjust the **Scale** to 0.20 
+10. _With **Grid predict** highlighted_, select **Edit** --> **Move up**
+<img width="896" height="342" alt="image" src="https://github.com/user-attachments/assets/329708f3-dccc-4074-ae77-50b65d5dd669" />
 
 
-**Next, let’s add a SPACE button.** 
-
- 
-21. Select **Page** in the **Layout** tab 
-
-22. Select **Add** --> **Button**
-
-23. Open the Button **options** 
-
-24. Change the **label** to SPACE 
-
-25. Change the **Name** to SPACE 
-
-26. Choose **Background** and change to Pinkish Gray 
-
-27. Adjust the **scale** to 0.2 
+**OK, content has been loaded, the Layout is set, now let’s check the Actions to ensure the prediction function is working.** 
 
 
-**OK, content has been loaded, the Layout is set, now that’s make it work by programming the Actions.** 
+### **Step Three: Check the Actions (No Editing Needed)**
+1. Go to the **Actions** tab 
+2. Check out the action related to **predict**
+
+<img width="949" height="112" alt="image" src="https://github.com/user-attachments/assets/8b37e7a2-e5c3-4c95-8759-1ad3b248c05b" />
 
 
-28. Go to the [**Actions**](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Actions) tab 
-29. Select **Add** --> **Action** 
-* In the **Origin** box, type **init** 
-* In the **State** box, type **$case** 
-* For **New value**, type **‘lower’** 
-30. Select **Add** --> **Update** 
-* In the **State** box, type **$prefix** 
-* For **New value,** type **‘’** 
-
-
-**The above steps initiate the UI to load with the lower case keyboard and set the prefix state to empty.**  
-
-
-31. Go to the [**Actions**](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Actions) tab 
-32. Select **Add** --> **Action** 
-* In the **Origin** box, type **SPACE** 
-* In the **State** box, type **$Display** 
-* In the **New Value box**, type **add_letter (‘ ’)** 
-33. Select **Add** --> **Update** 
-* In the **State** box, type **$prefix** 
-* In the **New Value** box, type **‘’** 
-
-
-**You have programmed the SPACE button to add a space and reset the prediction buttons by setting the prefix state to empty. Next let’s make the Shift button toggle between Upper and Lower case.**
-
-
-34. Select **Add** --> **Action** 
-* In the **Origin** box, type **kb** 
-* In the **Conditions** box, type **#label=’SHIFT’** 
-* In the **State** box, type **$case** 
-* For the **New Value** box, type **#newcase** 
-35. Select **Add** --> **Action** 
-* In the **Origin** box, type **kb** 
-* In the **Conditions** box, type **#label=’Speak’** 
-* In the **State** box, type **$Speak** 
-* For the **New Value** box, type **$Display** 
-36. Select **Add** --> **Action** 
-* In the **Origin** box, type **kb** 
-* In the **Conditions** box, type **#label=’Clear’** 
-* In the **State** box, type **$Display** 
-* In the **New Value** box, type **‘’** 
-37. Select **Add** --> **Update**
-* In the **State** box, type **$prefix** 
-* In the **New Value* box, type **‘’** 
-38. Select **Add** --> **Action** 
-* In the **Origin** box, type **kb** 
-* In the **Conditions** box, type **#label=’Delete’**
-* In the **State** box, type **$Display** 
-* In the **New Value** box, type **replace_last_letter (‘’)** 
-39. Select **Add** --> **Action** 
-* In the **Origin** box, type **kb** 
-* In the **Conditions** box, type **#label=’Delete’** 
-* In the **State** box, type **$prefix** 
-* In the **New Value** box, type **replace_last_letter (‘’)** 
-40. Select **Add** --> **Action**  
-* In the **Origin** box, type **kb** 
-* In the **State** box, type **$Display** 
-* In the **New Value** box, type **add_letter (#label)**
-41. Select **Add** --> **Action**  
-* In the **Origin** box, type **kb** 
-* In the **State** box, type **$prefix** 
-* In the **New Value** box, type **add_letter (‘#label)** 
-42. Select **Add** --> **Action** 
-* In the **Origin** box, type **predict**  
-* In the **State** box, type **$Display** 
-* In the **New Value** box, type **replace_last(#label + ‘ ‘)** 
-43. Select **Add** --> **Action** 
-* In the **Origin** box, type **predict** 
-* In the **State** box, type **$prefix** 
-* In the **New Value** box, type **‘’** 
-  
-**Use the screenshot below to help you fill in the Actions, or to double-check your work.**
-
-<img width="558" alt="Screenshot 2024-01-18 at 1 57 27 PM" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/b060a591-60a6-4082-85a7-8bf9f312f9b8">
-
+### **Step Four: Try the Prediction Tab (User Mode)**
+1. Switch to User Mode
+2. Type or select a few letters
+3. Observe: Word predictions appear in the prediction grid
+4. Tap a predicted word
 
 
 _**You did it! You created a keyboard in OS-DPI. Nice work! [Show off](https://github.com/UNC-Project-Open-AAC/OS-DPI/discussions/categories/show-and-tell) your work in GitHub!**_
+
 
 # Destination- Group Scanning
 

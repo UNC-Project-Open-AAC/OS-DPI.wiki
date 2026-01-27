@@ -35,5 +35,5 @@
 
 - [Create a simple grid](Tutorial-to-Create-a-Simple-Grid-plus-Display-Bar)
 - [Sample scanning patterns](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Patterns-Tutorial)
-- [Maker Day @ ATIA 2026](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Maker-Day-at-ATIA-2026)
 - [Import AI Plugins](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Import-AI-Plugins)
+- [Maker Day @ ATIA 2026](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Maker-Day-at-ATIA-2026)

@@ -187,7 +187,7 @@ You can translate the entire column in sheet _Home_ using the [Google Translate 
 4. Now find the English button
 5. Tap it to go back
 
-**You just experienced how tab switching actions work.**
+**You just experienced how tabswitching works.**
 
 You did it! You created a core board that toggles between two languages in OS-DPI. [Show off](https://github.com/UNC-Project-Open-AAC/OS-DPI/discussions/categories/show-and-tell) your work in GitHub!
 
@@ -331,6 +331,21 @@ _**You did it! You set up a group scanning pattern on a static board in OS-DPI. 
 
 ### **Step Four: Upload images.**
 1. **File** --> **Load Media**
-2. Select images (airport, birthday, pumpkin) from the Maker_Day_2026 [folder](https://drive.google.com/drive/folders/11Pqw1OcUTNO3_PyfeBZoAcyzc0jMFB_0?usp=sharing)
+2. Select images (airport.jpg, birthday.jpg, pumpkin.jpg) from the Maker_Day_2026 [folder](https://drive.google.com/drive/folders/11Pqw1OcUTNO3_PyfeBZoAcyzc0jMFB_0?usp=sharing)
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/892be295-0272-496c-ace7-e6fe37902f79" />
 
+### **Step Five: Update the sheet to display the uploaded image on the Frontend**
+1. **File** --> **Save Sheet**
+2. Add the image name along with its file extension (.jpg/.png) to the symbol column in the **image-db** spreadsheet.
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/45c2af3b-c091-4228-9ff0-76f22fd5f5e9" />
+3. Save the updated sheet.
+4. Load the updated sheet. **File** --> **Load Sheet**
 
+### **Step Six: Try the image and keyword prediction (User mode).**
+1. Switch to User Mode
+2. Click on the uploaded image and wait for 2-3 seconds
+3. Select a predicted keyword
+
+**Nice work! You’ve successfully added AI plugin features to your core board.**
+
+_**You did it! You set up a group scanning pattern on a static board in OS-DPI. Nice work! [Show off](https://github.com/UNC-Project-Open-AAC/OS-DPI/discussions/categories/show-and-tell) your work in GitHub!**_

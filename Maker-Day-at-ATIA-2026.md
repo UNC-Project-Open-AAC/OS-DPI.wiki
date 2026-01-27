@@ -191,7 +191,7 @@ You can translate the entire column in sheet _Home_ using the [Google Translate 
 You did it! You created a core board that toggles between two languages in OS-DPI. [Show off](https://github.com/UNC-Project-Open-AAC/OS-DPI/discussions/categories/show-and-tell) your work in GitHub!
 
 
-# Destination: Keyboard
+# Destination- Keyboard
 
 <img width="500" alt="image" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/85e53525-1d36-484c-870c-71fda51f43a1">
 

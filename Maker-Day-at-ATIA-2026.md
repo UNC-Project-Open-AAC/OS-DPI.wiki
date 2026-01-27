@@ -337,7 +337,7 @@ _**You did it! You set up a group scanning pattern on a static board in OS-DPI. 
 ### **Step Five: Update the sheet to display the uploaded image on the Frontend**
 1. **File** --> **Save Sheet**
 2. Add the image name along with its file extension (.jpg/.png) to the symbol column in the **image-db** spreadsheet.
-<img width="800" alt="image" src="https://github.com/user-attachments/assets/45c2af3b-c091-4228-9ff0-76f22fd5f5e9" />
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/45c2af3b-c091-4228-9ff0-76f22fd5f5e9" />
 3. Save the updated sheet.
 4. Load the updated sheet. **File** --> **Load Sheet**
 

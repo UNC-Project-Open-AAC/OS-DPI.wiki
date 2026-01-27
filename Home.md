@@ -20,7 +20,7 @@ Researchers and designers are expected to mostly interact with the OS-DPI throug
 
 ## Prototypes and Demos
 
-Below are the links to some prototypes and demos in this documentation.
+Below are the links to some prototypes and demos on OS-DPI.
 - [[Single words]]
 - [[Single words with morphs]]
 - [[Keyboard with prediction]]
@@ -34,4 +34,5 @@ Below are the links to some prototypes and demos in this documentation.
 - [[Core board with image upload and keyword prediction (AI plug‐in)]]
 - [[Core board with image upload and utterance prediction (AI plug‐in)]]
 
+--
 For anyone interested in the codebase, please visit [README.md](https://github.com/UNC-Project-Open-AAC/OS-DPI/blob/main/README.md).

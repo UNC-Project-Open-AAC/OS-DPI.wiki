@@ -18,7 +18,7 @@
 - [[Contact-like system]]
 - [[Core word board with utterance prediction (AI plug‐in)]]
 - [[ASL core board with keyword prediction (AI plug‐in)]]
-- [[Upload image with keyword prediction (AI plug‐in)]]
+- [[Core board with image upload and keyword prediction (AI plug‐in)]]
 - [[Upload image with utterance prediction (AI plug‐in)]]
 
 ### Tabs

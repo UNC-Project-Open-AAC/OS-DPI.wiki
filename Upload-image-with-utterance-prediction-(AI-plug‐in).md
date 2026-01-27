@@ -1,4 +1,4 @@
-The purpose of this [demonstration UI](https://unc-project-open-aac.github.io/OS-DPI/#grid_ex_image_utterance_prediction) is to demonstrate an example of an ASL core board with an AI plug-in for keyword prediction. You can download the file here: [grid_ex_image_utterance_prediction.zip](https://github.com/user-attachments/files/21393540/grid_ex_image_utterance_prediction.zip)
+The purpose of this [demonstration UI](https://unc-project-open-aac.github.io/OS-DPI/?fetch=https://github.com/user-attachments/files/21393540/grid_ex_image_utterance_prediction.zip) is to demonstrate an example of an ASL core board with an AI plug-in for keyword prediction. You can download the file here: [grid_ex_image_utterance_prediction.zip](https://github.com/user-attachments/files/21393540/grid_ex_image_utterance_prediction.zip)
 
 Step-by-step [instructions](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/How-to-interact-with-the-plugins#image-utterance-prediction) are available for plugging in the AI feature on your board.
 

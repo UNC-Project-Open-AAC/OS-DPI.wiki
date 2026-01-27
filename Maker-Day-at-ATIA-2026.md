@@ -94,6 +94,7 @@ Want a voice that's not currently available?
 - Select **File** --> **Reload sheet**
 
 _**Congratulations! You made it to the VSD destination! [Show off](https://github.com/UNC-Project-Open-AAC/OS-DPI/discussions/categories/show-and-tell) your work with the larger community!**_ 
+
 _**Have an idea for new AAC features? Share your ideas on our [Ideas page](https://github.com/UNC-Project-Open-AAC/OS-DPI/discussions/categories/ideas)!**_ 
 
 # Destination- Static universal core board
@@ -129,6 +130,7 @@ The loaded words and symbols should display in your UI. Now let’s program an a
  
 
 _**That’s it! Great work, you’ve created a simple, 36 location UI, that speaks. [Show off](https://github.com/UNC-Project-Open-AAC/OS-DPI/discussions/categories/show-and-tell) your work in GitHub!**_
+
 _**Have an idea for new AAC features? Share your ideas on our [Ideas page](https://github.com/UNC-Project-Open-AAC/OS-DPI/discussions/categories/ideas)!**_ 
 
 
@@ -192,6 +194,7 @@ You can translate the entire column in sheet _Home_ using the [Google Translate 
 **You just experienced how tabswitching works.**
 
 _**You did it! You created a core board that toggles between two languages in OS-DPI. [Show off](https://github.com/UNC-Project-Open-AAC/OS-DPI/discussions/categories/show-and-tell) your work in GitHub!**_
+
 _**Have an idea for new AAC features? Share your ideas on our [Ideas page](https://github.com/UNC-Project-Open-AAC/OS-DPI/discussions/categories/ideas)!**_ 
 
 
@@ -251,6 +254,7 @@ _**Have an idea for new AAC features? Share your ideas on our [Ideas page](https
 
 
 _**You did it! You created a keyboard in OS-DPI. Nice work! [Show off](https://github.com/UNC-Project-Open-AAC/OS-DPI/discussions/categories/show-and-tell) your work in GitHub!**_
+
 _**Have an idea for new AAC features? Share your ideas on our [Ideas page](https://github.com/UNC-Project-Open-AAC/OS-DPI/discussions/categories/ideas)!**_ 
 
 
@@ -306,6 +310,7 @@ _**Have an idea for new AAC features? Share your ideas on our [Ideas page](https
 to activate.**
 
 _**You did it! You set up a group scanning pattern on a static board in OS-DPI. Nice work! [Show off](https://github.com/UNC-Project-Open-AAC/OS-DPI/discussions/categories/show-and-tell) your work in GitHub!**_
+
 _**Have an idea for new AAC features? Share your ideas on our [Ideas page](https://github.com/UNC-Project-Open-AAC/OS-DPI/discussions/categories/ideas)!**_ 
 
 
@@ -353,7 +358,6 @@ _**Have an idea for new AAC features? Share your ideas on our [Ideas page](https
 2. Click on the uploaded image and wait for 2-3 seconds
 3. Select a predicted keyword
 
-**Nice work! You’ve successfully added AI plugin features to your core board.**
+_**You did it! You’ve successfully added AI plugin features to your core board. Nice work! [Show off](https://github.com/UNC-Project-Open-AAC/OS-DPI/discussions/categories/show-and-tell) your work in GitHub!**_
 
-_**You did it! You set up a group scanning pattern on a static board in OS-DPI. Nice work! [Show off](https://github.com/UNC-Project-Open-AAC/OS-DPI/discussions/categories/show-and-tell) your work in GitHub!**_
 _**Have an idea for new AAC features? Share your ideas on our [Ideas page](https://github.com/UNC-Project-Open-AAC/OS-DPI/discussions/categories/ideas)!**_ 

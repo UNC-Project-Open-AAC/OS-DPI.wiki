@@ -285,7 +285,7 @@ _**You did it! You created a keyboard in OS-DPI. Nice work! [Show off](https://g
 11. Select **Add** --> **Order By**
 12. Choose **#group**
 
-<img width="962" height="473" alt="image" src="https://github.com/user-attachments/assets/d7d87772-2e6f-4474-9410-e59ec23f799e" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/d7d87772-2e6f-4474-9410-e59ec23f799e" />
 
 
 ### **Step Four: Check the scanning method (No Editing Needed).**

@@ -20,4 +20,6 @@ Researchers and designers are expected to mostly interact with the OS-DPI throug
 
 ## Prototypes and Demos
 
-Please visit: [https://github.com/UNC-Project-Open-AAC/OS-DPI/blob/main/README.md](https://github.com/UNC-Project-Open-AAC/OS-DPI/blob/main/README.md)
+Please visit: [Demo UIs](OS-DPI-Documentation#demo-uis)
+
+For computer scientists, programmers, and developers with programming backgrounds [https://github.com/UNC-Project-Open-AAC/OS-DPI/blob/main/README.md](https://github.com/UNC-Project-Open-AAC/OS-DPI/blob/main/README.md).

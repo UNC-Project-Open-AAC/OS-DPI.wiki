@@ -294,7 +294,7 @@ _**You did it! You created a keyboard in OS-DPI. Nice work! [Show off](https://g
 
 **We set the keyboard keys to function as the selectors (or switches) for our 2-step scanning.**
 
-<img width="1912" height="1445" alt="image" src="https://github.com/user-attachments/assets/93ad025e-a3c7-4117-85c8-9bb072023237" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/93ad025e-a3c7-4117-85c8-9bb072023237" />
 
 **Test out the scan pattern and using the right arrow to move to the next, and the space bar 
 to activate.**

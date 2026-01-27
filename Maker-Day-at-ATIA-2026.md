@@ -26,6 +26,7 @@ This folder contains all the resources that you will need to create each of the 
 
 ### 4. **Begin adventuring!**  
 
+
 # Destination- Visual scene display
 
 <img width="337" alt="bedroom_VSD" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/278462e6-0115-42aa-8d91-0d9176ba9782">
@@ -41,13 +42,13 @@ This folder contains all the resources that you will need to create each of the 
 - Select the images for the UI within the Maker_Day_2026 [folder](https://drive.google.com/drive/folders/11Pqw1OcUTNO3_PyfeBZoAcyzc0jMFB_0?usp=sharing)
 
 ### **Step 4: Create VSD in Layout.**
-1. Click on the [**Layout**](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Layout) tab
-2. Select **Add** --> [**Stack**](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Stack)
-3. Select **Add** --> [**VSD**](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/VSD)
+1. Click on the **Layout** tab
+2. Select **Add** --> **Stack**
+3. Select **Add** --> **VSD**
 4. The image and the hotspots should now appear on the left side of the OS-DPI window 
 
 ### **Step 5: Add Speech.**
-1. Select the [**Actions**](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Actions) tab
+1. Select the **Actions** tab
 2. **Add** --> **Action**
 3. Fill out the boxes in this way:
 - under **Origin**, type vsd
@@ -99,7 +100,7 @@ _**Congratulations! You made it to the VSD destination! [Show off](https://githu
 
 ### **Step 1: Open a new OS-DPI [window.](https://unc-project-open-aac.github.io/OS-DPI/#new)**
 
-To create this core board, you’ll first need to upload the [spreadsheet](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Using-Spreadsheets) where the data is maintained and the content/media (the symbols).
+To create this core board, you’ll first need to upload the spreadsheet where the data is maintained and the content/media (the symbols).
 
 ### **Step 2: Upload the spreadsheet for the UI.**
 1. **File** --> **Load sheet**
@@ -112,13 +113,13 @@ To create this core board, you’ll first need to upload the [spreadsheet](https
 The words and the symbols needed for this UI have been loaded into the system, (even though you do not _see_ any changes occur yet). Now let’s design the page to display this content.
 
 ### **Step 4: Design the page.**
-1. Go to [**Layout**](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Layout) tab
-2. Select **Add** --> [**Grid**](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Grid) 
+1. Go to **Layout** tab
+2. Select **Add** --> **Grid** 
 
 The loaded words and symbols should display in your UI. Now let’s program an action to speak when each button is selected.
 
 ### **Step 5: Program a speak action.**
-1. Go to [**Actions**](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Actions) tab 
+1. Go to **Actions** tab 
 2. Select **Add** --> **Action**
 3. Go to **Origin** box --> type **grid**
 4. Go to **State** box --> type **$Speak**
@@ -167,17 +168,16 @@ You can translate the entire column in sheet _Home_ using the [Google Translate 
 **The UI now has a layout, but it doesn’t do everything it needs to. The next step is to program actions into the design.**
 
 ### **Step Four: Check the Actions (No Setup Needed).**
-1. Go to the [**Actions**](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Actions) tab
+1. Go to the **Actions** tab
 2. Check out these three actions in the screenshot that make the toggle function work. 
 <img width="942" height="211" alt="image" src="https://github.com/user-attachments/assets/89324796-9972-4069-b382-91cc6772b513" />
 
 **The UI now toggles between English and Mandarin!**
 
 **Optional Step: Program Speech.**
-1. Go to [**Layout**](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Layout) tab
-2. Click on [Speech](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Speech)
+1. Go to **Layout** tab
+2. Click on **Speech**
 3. In the Voice dropdown box, scroll and select Mandarin voice. 
-> Note: Your machine may have a different selection of voices depending on what is already downloaded and available 
 
 ### **Step Five: Try the Language Switching Actions (User Mode)**
 1. From the Home (English) screen, find the Mandarin button
@@ -195,8 +195,7 @@ You did it! You created a core board that toggles between two languages in OS-DP
 
 <img width="367" alt="image" src="https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/85e53525-1d36-484c-870c-71fda51f43a1">
 
-
-**To create this keyboard, you’ll first need to upload the [spreadsheet](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Using-Spreadsheets) where the data for this UI is maintained.** 
+**To create this keyboard, you’ll first need to upload the spreadsheet where the data for this UI is maintained.** 
 
 1. Open a new OS-DPI [window](https://unc-project-open-aac.github.io/OS-DPI/#new) 
 2. **File** --> **Load Sheet** 
@@ -206,8 +205,8 @@ You did it! You created a core board that toggles between two languages in OS-DP
 **The letters, punctuation, and list of words to be used for prediction have now been loaded into the system, now let’s design the UI to display this content.**
 
 
-4. Go to [**Layout**](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Layout) tab 
-5. Select **Add** --> [**Stack**](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Stack)
+4. Go to **Layout** tab 
+5. Select **Add** --> **Stack**
 6. _With the **Stack** highlighted_, select **Add** --> **Display** 
 7. Adjust the **Scale** to 0.3 
 8. _With **Stack** highlighted_, select **Add** --> **Grid** 
@@ -253,7 +252,7 @@ You did it! You created a core board that toggles between two languages in OS-DP
  
 21. Select **Page** in the **Layout** tab 
 
-22. Select **Add** --> [**Button**](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Button) 
+22. Select **Add** --> **Button**
 
 23. Open the Button **options** 
 

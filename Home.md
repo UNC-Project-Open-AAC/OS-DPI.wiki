@@ -21,5 +21,17 @@ Researchers and designers are expected to mostly interact with the OS-DPI throug
 ## Prototypes and Demos
 
 Please visit Demo UIs section in the OS-DPI Documentation.
+- [[Single words]]
+- [[Single words with morphs]]
+- [[Keyboard with prediction]]
+- [[Photo audio]]
+- [[Text-based example]]
+- [[Visual scene display]]
+- [[Mandarin-English board]]
+- [[Contact-like system]]
+- [[Core word board with utterance prediction (AI plug‐in)]]
+- [[ASL core board with keyword prediction (AI plug‐in)]]
+- [[Core board with image upload and keyword prediction (AI plug‐in)]]
+- [[Core board with image upload and utterance prediction (AI plug‐in)]]
 
 For computer scientists, programmers, and developers with programming backgrounds, you can visit [README.md](https://github.com/UNC-Project-Open-AAC/OS-DPI/blob/main/README.md).

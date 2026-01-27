@@ -34,4 +34,4 @@ Please visit Demo UIs section in the OS-DPI Documentation.
 - [[Core board with image upload and keyword prediction (AI plug‐in)]]
 - [[Core board with image upload and utterance prediction (AI plug‐in)]]
 
-For computer scientists, programmers, and developers with programming backgrounds, you can visit [README.md](https://github.com/UNC-Project-Open-AAC/OS-DPI/blob/main/README.md).
+For anyone interested in the codebase, please visit [README.md](https://github.com/UNC-Project-Open-AAC/OS-DPI/blob/main/README.md).

@@ -93,8 +93,8 @@ Want a voice that's not currently available?
 - Return to OS-DPI file in the browser.
 - Select **File** --> **Reload sheet**
 
-_**Congratulations! You made it to the VSD destination! [Show off](https://github.com/UNC-Project-Open-AAC/OS-DPI/discussions/categories/show-and-tell) your work with the larger community!
-Have an idea for new AAC features? Share your ideas on our [Ideas page](https://github.com/UNC-Project-Open-AAC/OS-DPI/discussions/categories/ideas)!
+_**Congratulations! You made it to the VSD destination! [Show off](https://github.com/UNC-Project-Open-AAC/OS-DPI/discussions/categories/show-and-tell) your work with the larger community!**_ 
+_**Have an idea for new AAC features? Share your ideas on our [Ideas page](https://github.com/UNC-Project-Open-AAC/OS-DPI/discussions/categories/ideas)!
 **_ 
 
 # Destination- Static universal core board

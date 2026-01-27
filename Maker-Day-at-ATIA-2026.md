@@ -303,4 +303,34 @@ to activate.**
 _**You did it! You set up a group scanning pattern on a static board in OS-DPI. Nice work! [Show off](https://github.com/UNC-Project-Open-AAC/OS-DPI/discussions/categories/show-and-tell) your work in GitHub!**_
 
 
-Destination- Core Board with Image Upload and Keyword Prediction
+# Destination- Core Board with Image Upload and Keyword Prediction
+
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/be164db5-b39e-413d-a71d-60f03b8e5a7e" />
+
+**This AAC journey will take you through adding AI plugin functions to a static core word board.**
+
+### **Step One: Upload the static universal core board UI.**
+1. Open a new OS-DPI [window](https://unc-project-open-aac.github.io/OS-DPI/#new)
+2. **File** --> **Import File**
+3. Select _Static_Universal_Core.zip_ from the Maker_Day_2026 [folder](https://drive.google.com/drive/folders/11Pqw1OcUTNO3_PyfeBZoAcyzc0jMFB_0?usp=sharing)
+
+### **Step Two: Load plugin AI.**
+1. **File** --> **Load Plugin**
+2. Select _isolate-image-keyword.osdpi_ from the Maker_Day_2026 [folder](https://drive.google.com/drive/folders/11Pqw1OcUTNO3_PyfeBZoAcyzc0jMFB_0?usp=sharing)
+
+### **Step Three: Edit layout.**
+1. Go to the **Layout** tab.
+2. Click on **Display** that is below **Speech**, and you will see the display window in the user interface highlighted
+3. With **Display** highlighted, click **Edit** --> **Delete**
+**Adjust the scale of the image and prediction grids**
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/27934289-7c8a-4c85-bd43-23ca1a303d9c" />
+4. Click on **Grid image-db**, and adjust the scale to 0.5.
+5. Click on **Grid image-keyword-prediction**, and adjust the scale to 0.1.
+
+**Now the display looks good!**
+
+### **Step Four: Upload images.**
+1. **File** --> **Load Media**
+2. Select images (airport, birthday, pumpkin) from the Maker_Day_2026 [folder](https://drive.google.com/drive/folders/11Pqw1OcUTNO3_PyfeBZoAcyzc0jMFB_0?usp=sharing)
+
+

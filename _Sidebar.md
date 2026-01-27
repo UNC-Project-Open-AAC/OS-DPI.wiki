@@ -1,7 +1,7 @@
 ## OS-DPI Documentation
 
 ### Introduction
-- [Home](prototypes-and-demos)
+- [Home](OS-DPI/wiki)
 - [[About Project Open]]
 - [[Getting started]]
 - [[Terminology]]

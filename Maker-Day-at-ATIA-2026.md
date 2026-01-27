@@ -20,6 +20,7 @@ This folder contains all the resources that you will need to create each of the 
 - [English-Mandarin core board](#destination--english-mandarin-core-board)
 - [Keyboard](#destination--keyboard)
 - [Group Scanning](#destination--group-scanning)
+- [Core Board with Image Upload and Keyword Prediction](#destination--core-board-with-image-upload-and-keyword-prediction)
 
 ### 3. **Optional Step: Create a [Github](https://github.com/) account.**
 - Join the OS-DPI [Repository](https://github.com/UNC-Project-Open-AAC/OS-DPI) by signing up for a Github account is optional for Maker Day, but having one will allow you to be able to interact with this inclusive community by creating discussion posts, commenting on other projects, asking for help with a design, etc.
@@ -300,3 +301,6 @@ _**You did it! You created a keyboard in OS-DPI. Nice work! [Show off](https://g
 to activate.**
 
 _**You did it! You set up a group scanning pattern on a static board in OS-DPI. Nice work! [Show off](https://github.com/UNC-Project-Open-AAC/OS-DPI/discussions/categories/show-and-tell) your work in GitHub!**_
+
+
+Destination- Core Board with Image Upload and Keyword Prediction

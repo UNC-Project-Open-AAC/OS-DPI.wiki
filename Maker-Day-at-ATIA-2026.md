@@ -255,14 +255,14 @@ _**You did it! You created a keyboard in OS-DPI. Nice work! [Show off](https://g
 
 **This AAC journey will take you through setting up a group scanning pattern for the static universal core board example.**
  
-**The scanning pattern will be by group, then row, then linear. The groups are defined in the [spreadsheet](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Using-Spreadsheets) data.**
+**The scanning pattern will be by group, then row, then linear. The groups are defined in the spreadsheet data.**
 
 ### **Step One: Upload the static universal core board UI.**
 1. Open a new OS-DPI [window](https://unc-project-open-aac.github.io/OS-DPI/#new)
-1. **File** --> **Import**
-1. Select _4 group scan.osdpi_ from the Maker_Day_2026 [folder](https://drive.google.com/drive/folders/11Pqw1OcUTNO3_PyfeBZoAcyzc0jMFB_0?usp=sharing)
+1. **File** --> **Import File**
+1. Select _4 group scan_demo.zip_ from the Maker_Day_2026 [folder](https://drive.google.com/drive/folders/11Pqw1OcUTNO3_PyfeBZoAcyzc0jMFB_0?usp=sharing)
 
-### **Step Two: Open the spreadsheet.**
+### **Step Two: Check the spreadsheet.**
 1. Open the sheet _Static_universal_core_group_scan.xlsx_ within the Maker_Day_2026 [folder](https://drive.google.com/drive/folders/11Pqw1OcUTNO3_PyfeBZoAcyzc0jMFB_0?usp=sharing)
 
 **Open the spreadsheet and you will see how the data for this UI are arranged:**
@@ -272,43 +272,29 @@ _**You did it! You created a keyboard in OS-DPI. Nice work! [Show off](https://g
 - Group 4 includes the words and symbols in rows 4-6, columns 4-6.
 
 ### **Step Three: Setting the scan pattern.**
-1. Go to the [**Patterns**](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Patterns) tab
-1. Select **File** --> **Add Pattern**
-1. **Name** the pattern,** 4 group scan** 
-1. Set the **Cue** to **yellow overlay**
-1. Select **Add** --> **Group**
-1. **Name** the group, **4 group**
-1. Select **Add** --> **Selector**
-1. Select **Add** --> **Group By**
-1. Choose **#group**
-1. Set the **Cue** to **red overlay**
-1. Select **Add** --> **Order By**
-1. Choose **#group**
+1. Go to the **Patterns** tab
+2. Select **File** --> **Add Pattern**
+3. **Name** the pattern,** 4 group scan** 
+4. Set the **Cue** to **yellow overlay**
+5. Select **Add** --> **Group**
+6. **Name** the group, **4 group**
+7. Select **Add** --> **Selector**
+8. Select **Add** --> **Group By**
+9. Choose **#group**
+10. Set the **Cue** to **red overlay**
+11. Select **Add** --> **Order By**
+12. Choose **#group**
 
-### **Step Four: Setting the scanning method.**
-1. Select **Add** --> **Method**
-1. Name the method, 2 step scan
-1. Select the Active box.
-1. Set the Pattern to 4 group scan
+<img width="962" height="473" alt="image" src="https://github.com/user-attachments/assets/d7d87772-2e6f-4474-9410-e59ec23f799e" />
 
-**Next, we’ll set the keyboard keys to function as the selectors (or switches) for our 2-step scanning.**
 
-### **Step Five: Set keyboard keys.**
+### **Step Four: Check the scanning method (No Editing Needed).**
+1. Go to the **Methods** tab
+2. Check the method, 2 step scan
 
-1. Select **Add** --> **Key Handler**
-1. Select **Key Up** (to indicate the key will be activated when it is released versus when it is first pressed).
-1. Select **Add** --> **Key Condition**
-1. In the **Keys** box, press **Enter/Return** on your keyboard to edit
-1. Select the **right arrow key** on your keyboard. This key will be used as the step 1 selector. 
-1. Select **Add** --> **Response**
-1. Choose **next**
-1. Select **Add** --> **Key Handler**
-1. Select **Key Up** (to indicate the key will be activated when it is released versus when it is first pressed).
-1. Select **Add** --> **Key Condition**
-1. In the **Keys** box, press **Enter/Return** on your keyboard to edit
-1. Select the **Space bar** on your keyboard. This key will be used as the step 2 selector. 
-1. Select **Add** --> **Response**
-1. Choose **activate**
+**We set the keyboard keys to function as the selectors (or switches) for our 2-step scanning.**
+
+<img width="1912" height="1445" alt="image" src="https://github.com/user-attachments/assets/93ad025e-a3c7-4117-85c8-9bb072023237" />
 
 **Test out the scan pattern and using the right arrow to move to the next, and the space bar 
 to activate.**

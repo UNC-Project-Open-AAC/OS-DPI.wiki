@@ -20,7 +20,7 @@ Researchers and designers are expected to mostly interact with the OS-DPI throug
 
 ## Prototypes and Demos
 
-Please visit Demo UIs section in the OS-DPI Documentation.
+Below are the links to some prototypes and demos in this documentation.
 - [[Single words]]
 - [[Single words with morphs]]
 - [[Keyboard with prediction]]

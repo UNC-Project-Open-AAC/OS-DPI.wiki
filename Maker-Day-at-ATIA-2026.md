@@ -353,7 +353,13 @@ _**Have an idea for new AAC features? Share your ideas on our [Ideas page](https
 3. Save the updated sheet.
 4. Load the updated sheet. **File** --> **Load Sheet**
 
-### **Step Six: Try the image and keyword prediction (User mode).**
+### **Step Six: Connect to the backend (AI).**
+1. Go to **Methods** tab.
+2. Copy and paste the URL https://shades-kurt-terry-alpha.trycloudflare.com into the socket.
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/a846a19f-58a7-48ff-885a-3513e33c767d" />
+
+
+### **Step Seven: Try the image and keyword prediction (User mode).**
 1. Switch to User Mode
 2. Click on the uploaded image and wait for 2-3 seconds
 3. Select a predicted keyword

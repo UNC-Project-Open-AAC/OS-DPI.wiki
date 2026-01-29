@@ -1,5 +1,7 @@
 The purpose of this [demonstration UI](https://unc-project-open-aac.github.io/OS-DPI/?fetch=https://github.com/user-attachments/files/24842157/grid_ASL_scan_zoom_speech_keyword_prediction.zip) is to demonstrate an example of an ASL core board with an AI plug-in for keyword prediction. You can download the file here: 
-[grid_ASL_scan_zoom_speech_keyword_prediction.zip](https://github.com/user-attachments/files/24842157/grid_ASL_scan_zoom_speech_keyword_prediction.zip)
+[grid_ASL_scan_zoom_speech_keyword_prediction.zip](https://github.com/user-attachments/files/24946295/grid_ASL_scan_zoom_speech_keyword_prediction.zip)
+diction. You can download the file here: 
+
 
 Step-by-step [instructions](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/How-to-interact-with-the-plugins#text-keyword-prediction ) are available for plugging in the AI feature on your board. 
 

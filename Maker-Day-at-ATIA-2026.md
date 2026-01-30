@@ -353,9 +353,11 @@ _**Have an idea for new AAC features? Share your ideas on our [Ideas page](https
 3. Save the updated sheet.
 4. Load the updated sheet. **File** --> **Load Sheet**
 
-### **Step Six: Connect to the backend (AI).**
-1. Go to the **Methods** tab.
-2. Copy and paste the URL https://shades-kurt-terry-alpha.trycloudflare.com into the **socket**.
+### **Step Six: Connect to the AI backend.**
+1. Click the **Methods** tab.
+2. Select **socket** from the left panel.
+3. In the URL field under **Socket Handler**, paste: https://shades-kurt-terry-alpha.trycloudflare.com/.
+4. Make sure **Active** is checked.
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/a846a19f-58a7-48ff-885a-3513e33c767d" />
 
 

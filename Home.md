@@ -35,7 +35,7 @@ Below are the links to some prototypes and demos on OS-DPI.
 - [[Core board with image upload and utterance prediction (AI plug‐in)]]
 
 ## Choose Your Own AAC Adventure -- Maker Day at ATIA 2026
-<img width="˙300" alt="Maker Day poster updated" src="https://github.com/user-attachments/assets/c7e28702-1602-43a8-86bd-2b9bea4e89cb" />
+<img width="˙100" alt="Maker Day poster updated" src="https://github.com/user-attachments/assets/c7e28702-1602-43a8-86bd-2b9bea4e89cb" />
 Here is the link to the page for [Maker Day at ATIA 2026](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Maker-Day-at-ATIA-2026).
 
 ## Contributing

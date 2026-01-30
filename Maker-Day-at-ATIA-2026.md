@@ -2,7 +2,7 @@
 
 Join us as we promote Makers' interactions with the open-source AAC research design/development platform called the Open-Source Design and Programmer Interface [(OS-DPI)](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/About-Project-Open), situated for use within an inclusive design community. 
 
-Everything you need to Choose Your Own AAC Adventure is here, whether you choose to start from scratch or work from an existing user interface (UI) design listed below.  Also, all aspects of the OS-DPI are available on our public [repository](https://github.com/UNC-Project-Open-AAC/OS-DPI) in GitHub for you to refer to any time after Maker Day.
+Everything you need to Choose Your Own AAC Adventure is here, whether you choose to start from scratch or work from an existing user interface (UI) design listed below.  Also, all aspects of the OS-DPI are available on our public repository in GitHub for you to refer to any time after Maker Day.
 
 _**Have an idea for a novel UI? [Post](https://github.com/UNC-Project-Open-AAC/OS-DPI/discussions/categories/ideas) and share it with the larger community!**_
 

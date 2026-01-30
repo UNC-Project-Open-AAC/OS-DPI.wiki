@@ -358,7 +358,7 @@ _**Have an idea for new AAC features? Share your ideas on our [Ideas page](https
 2. Select **socket** from the left panel.
 3. In the URL field under **Socket Handler**, paste: https://shades-kurt-terry-alpha.trycloudflare.com/.
 4. Make sure **Active** is checked.
-<img width="900" alt="image" src="https://github.com/user-attachments/assets/a846a19f-58a7-48ff-885a-3513e33c767d" />
+<img width="700" alt="image" src="https://github.com/user-attachments/assets/a846a19f-58a7-48ff-885a-3513e33c767d" />
 
 
 ### **Step Seven: Try the image and keyword prediction (User mode).**

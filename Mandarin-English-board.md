@@ -1,4 +1,4 @@
-The intent of this [demonstration UI](https://unc-project-open-aac.github.io/OS-DPI/#English_Mandarin_grid-2) is to simulate a dynamic display of a core word board that can toggle between Mandarin and English. Although Mandarin and English were selected for this demo, any languages can be simulated using the same design by simply editing the data to reflect desired languages. 
+The intent of this [demonstration UI](https://unc-project-open-aac.github.io/OS-DPI/?fetch=https://github.com/user-attachments/files/25000325/English_Mandarin_grid.zip) is to simulate a dynamic display of a core word board that can toggle between Mandarin and English. Although Mandarin and English were selected for this demo, any languages can be simulated using the same design by simply editing the data to reflect desired languages. 
 You can download the file here: [English_Mandarin_grid.zip](https://github.com/user-attachments/files/25000325/English_Mandarin_grid.zip).
 
 Note: In the demo, you can switch between the developer mode and full-screen user-interface pressing the **Alt** or **Option** key followed by the **D** key.

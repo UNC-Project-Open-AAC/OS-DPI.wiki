@@ -34,7 +34,3 @@ Note: In the demo, you can switch between the developer mode and full-screen use
 
 	
 https://github.com/user-attachments/assets/45156180-7985-43c3-9ad9-bc03bb961afe
-
-## Backlinks
-* [[Home]]
-	* [[Core word board with utterance prediction (AI plug‐in)]]

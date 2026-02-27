@@ -16,7 +16,7 @@
 - [[Visual scene display]]
 - [[Mandarin-English board]]
 - [[Contact-like system]]
-- [[Core word board with utterance prediction (AI plug‐in)]]
+- [[Core word board with utterance prediction]]
 - [[ASL core board with keyword prediction (AI plug‐in)]]
 - [[Core board with image upload and keyword prediction (AI plug‐in)]]
 - [[Core board with image upload and utterance prediction (AI plug‐in)]]

@@ -31,8 +31,8 @@ Below are the links to some prototypes and demos on OS-DPI.
 - [[Contact-like system]]
 - [[Core word board with utterance prediction]]
 - [[ASL core board with keyword prediction]]
-- [[Core board with image upload and keyword prediction (AI plug‐in)]]
-- [[Core board with image upload and utterance prediction (AI plug‐in)]]
+- [[Core board with image upload and keyword prediction]]
+- [[Core board with image upload and utterance prediction]]
 
 ## Choose Your Own AAC Adventure -- Maker Day at ATIA 2026
 <img width="˙50" alt="Maker Day poster updated" src="https://github.com/user-attachments/assets/c7e28702-1602-43a8-86bd-2b9bea4e89cb" />

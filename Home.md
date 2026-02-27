@@ -10,7 +10,7 @@ The Development Track will produce an Open-Source Design and Programmer Interfac
 
 The OS-DPI was built from the ground up to be a fully accessible development environment. The Project Open Design Community members are encouraged to report any accessibility challenges while using the available web-based tools.
 
-## Open-Source Design and Programmer Interface (OS-DPI) 
+## Open-Source Design and Programmer Interface (OS-DPI) .
 
 The purpose of the OS-DPI is to deliver a robust set of open-source design tools. These tools are being used by the Project Open team to develop and test unique AAC user interfaces as part of the research track of the overarching [Project Open](About-Project-Open). These tools will also be made available in the public domain to enable a larger and more diverse community of stakeholders to design and test AAC interfaces. Overall goals include (a) ​​increased efficiency (rate and volume) of research on AAC-T features that could improve in-person interaction for individuals with CCN; (b) increased involvement of persons with CCN in the design and development of AAC-T as a result of the accessible programmer and designer interface.
 

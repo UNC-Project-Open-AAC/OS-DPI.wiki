@@ -1,8 +1,7 @@
 The purpose of this [demonstration UI](https://unc-project-open-aac.github.io/OS-DPI/?fetch=https://github.com/user-attachments/files/24953454/grid_ex_utterance_prediction.zip) is to demonstrate an example of a core word communication board with an AI plug-in for utterance prediction. You can download the file here: [grid_ex_utterance_prediction.zip](https://github.com/user-attachments/files/24953454/grid_ex_utterance_prediction.zip).			
 
 	
-
-	
+		
 
 	
 
@@ -35,7 +34,3 @@ Note: In the demo, you can switch between the developer mode and full-screen use
 
 	
 https://github.com/user-attachments/assets/45156180-7985-43c3-9ad9-bc03bb961afe
-
-## Backlinks
-* [[Home]]
-	* [[Core word board with utterance prediction (AI plug‐in)]]

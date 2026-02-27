@@ -368,4 +368,4 @@ _**Have an idea for new AAC features? Share your ideas on our [Ideas page](https
 
 _**You did it! You’ve successfully added AI plugin features to your core board. Nice work! [Show off](https://github.com/UNC-Project-Open-AAC/OS-DPI/discussions/categories/show-and-tell) your work in GitHub!**_
 
-_**Have an idea for new AAC features? Share your ideas on our [Ideas page](https://github.com/UNC-Project-Open-AAC/OS-DPI/discussions/categories/ideas)!**_ 
+_**Have an idea for new AAC features? Share your ideas on our [Ideas page](https://github.com/UNC-Project-Open-AAC/OS-DPI/discussions/categories/ideas)!**_

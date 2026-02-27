@@ -15,4 +15,6 @@ Note: In the demo, you can switch between the developer mode and full-screen use
 
 https://github.com/user-attachments/assets/41b917c8-451a-4ef8-9f04-0146805fb32e
 
-
+## Backlinks
+* [[Home]]
+	* [[Core board with image upload and keyword prediction (AI plug‐in)]]

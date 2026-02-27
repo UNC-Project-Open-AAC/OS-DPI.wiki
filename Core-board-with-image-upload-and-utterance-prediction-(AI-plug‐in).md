@@ -15,4 +15,6 @@ Note: In the demo, you can switch between the developer mode and full-screen use
 
 https://github.com/user-attachments/assets/3307cd2c-442e-45bb-9635-e55928670481
 
-
+## Backlinks
+* [[Home]]
+	* [[Core board with image upload and utterance prediction (AI plug‐in)]]

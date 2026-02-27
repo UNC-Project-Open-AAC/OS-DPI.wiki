@@ -1,6 +1,6 @@
 ## Welcome to the Project Open Design Community Wiki!
 
-This space will provide access to working models, source code, and early documentation for the Open-Source Design and Programmer Interface (OS-DPI). The Project Open Team values your involvement. We look forward to your input and critical feedback as we iteratively develop a shared AAC research platform called the Open-Source Design and Programmer Interface. 
+This space will provide access to working models, source code, and early documentation for the Open-Source Design and Programmer Interface (OS-DPI). The Project Open Team values your involvement. We look forward to your input and critical feedback as we iteratively develop a shared AAC research platform called the Open-Source Design and Programmer Interface. ...
 
 **Project Open** is a joint effort between researchers at the University of North Carolina at Chapel Hill and the University at Buffalo. Funding is provided by a grant from the National Institute on Disability, Independent Living, and Rehabilitation Research (Award #90DPC0007). 
 

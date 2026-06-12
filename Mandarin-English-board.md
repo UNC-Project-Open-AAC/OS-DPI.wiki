@@ -12,6 +12,6 @@ Step-by-step [directions](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Ma
 - Message window in the [display](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Display)
 - Fully customizable (colors, fonts, symbols, etc.)
 - Data is managed in a [spreadsheet](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Using-Spreadsheets)
-- Translation using the [Google Translate function](https://workspacetips.io/tips/sheets/translate-languages-in-google-sheets/)
+- Translation using the [Google Translate function](https://github.com/UNC-Project-Open-AAC/OS-DPI/discussions/240)
 
 https://github.com/UNC-Project-Open-AAC/OS-DPI/assets/113473933/409cd6a9-0da0-42a5-9fc9-58ab31642bf9
